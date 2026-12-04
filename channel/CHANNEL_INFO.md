@@ -22,8 +22,10 @@ New videos every two to three days.
 
 ## Channel keywords (Settings → Channel → Basic info → Keywords)
 
+YouTube's limit is 500 characters, counted after it puts quotation marks around every keyword of two or more words. This list counts 445.
+
 ```
-military history, Cold War, Cold War history, World War II, WW2, aviation history, naval history, history documentary, Soviet Union, Berlin Airlift, Cuban Missile Crisis, SR-71
+military history, Cold War, Cold War history, World War II, WW2 history, Second World War, history documentary, aviation history, naval history, Soviet Union, Cuban Missile Crisis, Berlin Airlift, Berlin Wall, Space Race, nuclear arms race, espionage history, spy planes, SR-71 Blackbird, B-52 bomber, MiG-25, Typhoon class submarine, submarine history, aircraft carrier history, Battle of the Atlantic, military aircraft
 ```
 
 ## Basic settings
