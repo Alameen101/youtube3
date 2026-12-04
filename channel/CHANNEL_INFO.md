@@ -82,3 +82,29 @@ military history, Cold War, Cold War history, World War II, WW2, aviation histor
 | 9 | Inside a Typhoon-Class Submarine: The Largest Submarine Ever Built |
 | 11 | What America Found Inside the MiG-25 After a Soviet Pilot Defected |
 | 13 | The Battle of the Atlantic: Convoys, Codes and U-Boats |
+
+## Image prompts (for ChatGPT or another image generator)
+
+### Banner
+
+```
+Create a wide YouTube channel banner, 16:9 landscape, for a military history channel called "Steel and Strategy".
+
+Design: a stylised, flat map of Europe seen from above, on a dark charcoal-grey background. One bold, jagged vertical line runs north to south through the middle of Europe, splitting the map in two: the western side is tinted a cool steel blue, the eastern side a deep muted red. Thin, faint latitude and longitude grid lines over the whole map, like an old military planning map. Subtle paper texture. No flags, no weapons, no people, no symbols or emblems of any kind.
+
+Text, centred horizontally and vertically, inside the middle third of the image only:
+"STEEL AND STRATEGY" in large, bold, clean serif capital letters, off-white.
+Below it, smaller: "Military history, start to finish" in a simple sans-serif, light grey.
+
+Keep the left and right edges and the top and bottom free of text and important detail, because YouTube crops them on phones. Spell the text exactly as written. Serious, documentary style, high contrast, not cartoonish.
+```
+
+### Profile picture
+
+```
+Create a square logo for a YouTube channel called "Steel and Strategy", designed to be shown inside a circle.
+
+Design: the letters "S&S" in bold, clean serif capitals, off-white, centred on a solid dark navy-blue background. A thin deep-red horizontal line sits just under the letters. Minimal, flat, no gradients, no texture, no other shapes, no flags, no weapons, no symbols.
+
+Keep everything well inside the centre so nothing is cut off when cropped to a circle. Must stay readable at very small sizes. Spell it exactly "S&S".
+```
