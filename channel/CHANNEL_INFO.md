@@ -3,7 +3,7 @@
 ## Name and handle
 
 - **Channel name:** Steel and Strategy
-- **Handle:** @SteelAndStrategy (free on 3 December 2026)
+- **Handle:** @TheSteelAndStrategy (claimed 4 December 2026; @SteelAndStrategy was held by YouTube and unavailable)
 - **Backup names**, if the name is taken or trademarked:
   - The Whole Campaign
   - Flight Deck History

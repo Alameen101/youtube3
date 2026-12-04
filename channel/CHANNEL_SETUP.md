@@ -12,13 +12,13 @@ Prepared 4 December 2026. These steps need your Google account, so only you can 
   - IP Australia: search.ipaustralia.gov.au
   
   A live mark in entertainment or education services (classes 38 and 41) is a reason to pick a backup name.
-- [ ] The handle **@SteelAndStrategy** was free on 3 December 2026 (its page returned "not found"). Claim it as soon as the name checks are clear.
+- [x] Handle claimed: **@TheSteelAndStrategy**. (@SteelAndStrategy showed no channel page but YouTube would not release it: a page returning "not found" does not prove a handle is free.)
 
 ## 2. Create the channel
 
 1. Sign in to YouTube with the Google account that will own the channel. A dedicated account is better than a personal one.
 2. Profile picture → **Create a channel**. Choose a custom name (a Brand Account), so others can be given access later without your password.
-3. Name: **Steel and Strategy**. Handle: **@SteelAndStrategy**.
+3. Name: **Steel and Strategy**. Handle: **@TheSteelAndStrategy**.
 4. Turn on **2-Step Verification** for the Google account. The Partner Program requires it.
 5. YouTube Studio → Settings → Channel → **Feature eligibility**: verify the phone number. YouTube's help page says that by default videos can be up to 15 minutes long, and only verified accounts can upload longer ones. Every video on this channel is longer. Verification also covers custom thumbnails.
 6. Settings → Channel → Basic info: country **United States**, or your own country if you're elsewhere. Keywords: Cold War, military history, aviation history, naval history, World War II, history documentary.
