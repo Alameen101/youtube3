@@ -11,6 +11,7 @@ Rule from the brief: every date, number, name and quotation is checked against a
 | Part | Fact as narrated | OSH | WP |
 |---|---|---|---|
 | 0 | Gorbachev resigned 25 Dec 1991; Soviet flag lowered over the Kremlin that evening, Russian flag raised | collapse-soviet-union | Dissolution of the Soviet Union |
+| 0 | October 1962 was the closest the two came to nuclear war | cuban-missile-crisis ("the moment when the two superpowers came closest to nuclear conflict") | Cuban Missile Crisis ("the closest the Cold War came to escalating into full-scale nuclear war") |
 | 1 | Potsdam conference, July 1945 | berlin-airlift | Potsdam Conference (17 Jul to 2 Aug 1945) |
 | 1 | Germany and Berlin in four zones; Berlin deep inside the Soviet zone | berlin-airlift | Potsdam Conference; Berlin Wall |
 | 1 | 1946: Soviet troops stay in northern Iran; tension over Turkey; civil war in Greece | truman-doctrine | Truman Doctrine |
@@ -62,7 +63,7 @@ Rule from the brief: every date, number, name and quotation is checked against a
 | 4 | August 1991 coup failed within days; Yeltsin on a tank outside the Russian parliament | collapse-soviet-union | 1991 Soviet coup attempt |
 | 4 | Russia, Ukraine and Belarus formed the CIS, December 1991 | collapse-soviet-union | Dissolution of the Soviet Union |
 
-**Count:** 51 rows, every one confirmed by both sources at the precision the script uses. The closing (part 5) only sums up facts listed above.
+**Count:** 52 rows, every one confirmed by both sources at the precision the script uses. The closing (part 5) only sums up facts listed above.
 
 ## Discrepancies between sources, and how the script handles them
 
