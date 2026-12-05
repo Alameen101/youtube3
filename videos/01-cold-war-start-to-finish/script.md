@@ -38,7 +38,7 @@
 
 ## part2: A global contest, 1950 to 1962
 
-[V13] The next twelve years would carry the contest everywhere: into a real war in Korea, into space, and finally to the edge of nuclear war. It began with a secret paper. In April 1950, Truman's advisers handed him a secret paper called NSC-68. It argued that the United States had to build up its armed forces on a scale never seen in peacetime. At first it looked far too expensive. Then, in June 1950, North Korean forces crossed into South Korea.
+[V13] The next twelve years would carry the contest everywhere: into a real war in Korea, into space, and finally to the edge of nuclear war. In April 1950, Truman's advisers handed him a secret paper called NSC-68. It argued that the United States had to build up its armed forces on a scale never seen in peacetime. At first it looked far too expensive. Then, in June 1950, North Korean forces crossed into South Korea.
 
 [V14] Korea had been split in two at the end of the Second World War, along the 38th parallel. It was meant as a temporary line, so that American and Soviet forces could each oversee the surrender of Japanese troops in their half. But as relations between the two powers soured, neither would accept a united Korea on the other's terms, and the temporary line hardened into a border.
 

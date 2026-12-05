@@ -1,6 +1,6 @@
 # Video 1 voiceover: The Cold War From Start to Finish
 
-Total: 2896 words, about 19 minutes at a normal speaking pace.
+Total: 2890 words, about 19 minutes at a normal speaking pace.
 
 Record each part as its own audio file, named exactly as shown: `part0.mp3`, `part1.mp3`, and so on up to `part5.mp3`. Copy only the text inside each grey box (the copy button is at the top right of the box). There are no timestamps, cues or headings inside the boxes.
 
@@ -46,10 +46,10 @@ Then 1949 delivered three shocks. The United States, Canada and several Western 
 ```
 
 ## part2: A global contest, 1950 to 1962
-Save as **part2.mp3** · 995 words · about 6.6 minutes
+Save as **part2.mp3** · 989 words · about 6.6 minutes
 
 ```
-The next twelve years would carry the contest everywhere: into a real war in Korea, into space, and finally to the edge of nuclear war. It began with a secret paper. In April 1950, Truman's advisers handed him a secret paper called NSC-68. It argued that the United States had to build up its armed forces on a scale never seen in peacetime. At first it looked far too expensive. Then, in June 1950, North Korean forces crossed into South Korea.
+The next twelve years would carry the contest everywhere: into a real war in Korea, into space, and finally to the edge of nuclear war. In April 1950, Truman's advisers handed him a secret paper called NSC-68. It argued that the United States had to build up its armed forces on a scale never seen in peacetime. At first it looked far too expensive. Then, in June 1950, North Korean forces crossed into South Korea.
 
 Korea had been split in two at the end of the Second World War, along the 38th parallel. It was meant as a temporary line, so that American and Soviet forces could each oversee the surrender of Japanese troops in their half. But as relations between the two powers soured, neither would accept a united Korea on the other's terms, and the temporary line hardened into a border.
 
