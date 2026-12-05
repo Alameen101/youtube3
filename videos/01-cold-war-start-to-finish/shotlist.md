@@ -1,5 +1,7 @@
 # Video 1: shot list and picture sources
 
+> **Out of date.** The cue numbers here come from an earlier draft, and the pictures will now be AI illustrations rather than archive photos. The image prompt list for the final script will replace this file.
+
 ## Rules for every picture (from the brief, section 6)
 
 - **Real events use real archive material.** Never an AI image that could pass for a photograph or film.
