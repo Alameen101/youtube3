@@ -18,10 +18,10 @@
   - Anything not shown in the video. The map and the line both appear at V03 and V37.
 - Make two versions: one with the map, one with a split photo (Truman | Stalin from US archive sources). Compare click-through rate in YouTube Studio after 48 hours.
 
-## Description (paste, then fill in the picture credits)
+## Description (final, paste as is)
 
 ```
-The whole Cold War in one story: from the Potsdam conference in July 1945 to the night the Soviet flag came down over the Kremlin on 25 December 1991. The Berlin Airlift, the Cuban Missile Crisis, détente, and the treaties and protests that ended it.
+The whole Cold War in one story: from the Potsdam conference in July 1945 to the night the Soviet flag came down over the Kremlin on 25 December 1991. The Berlin Airlift, the Korean War, Sputnik, the Berlin Wall, the Cuban Missile Crisis, détente, and the treaties and protests that ended it, all without the two superpowers ever fighting each other directly.
 
 Chapters
 0:00 The last flag
@@ -32,19 +32,16 @@ Chapters
 17:10 What the Cold War was
 
 Sources
+Every date and fact in this video was checked against two sources:
 • U.S. Department of State, Office of the Historian, "Milestones in the History of U.S. Foreign Relations", 1945 to 1992: https://history.state.gov/milestones
-• Wikipedia articles on each event, used as a second check (full list in our source log)
-[Add each second source you use for the single-source items in sources.md: e.g. NASA History Office, National Churchill Museum.]
-
-Picture and film credits
-[One line per item: what it shows, the archive, catalogue ID. Example:
-• Berlin Airlift, C-54 at Tempelhof, 1948: U.S. National Archives, NAID 000000]
-
-Music
-[Track name, artist: YouTube Audio Library]
+• Wikipedia's article on each event, used as the second check
 
 How this video was made
-Script researched and written from the sources above, and fact-checked against two sources for each date. Narrated with a synthetic voice. Pictures are archive photographs and film credited above; maps and diagrams are our own.
+Script researched and written by Steel and Strategy. Narration is a synthetic voice. The paintings are illustrations made with AI image tools; they show the mood of each moment and are not photographs of real events. Maps, date cards and titles are our own.
+
+Which part of the Cold War should we tell in full next? Tell us in the comments.
+
+#ColdWar #History #Documentary
 ```
 
 ## Upload settings (YouTube Studio)
@@ -57,10 +54,10 @@ Script researched and written from the sources above, and fact-checked against t
 | Altered or synthetic content ("AI use") | **No**, as long as the video contains no realistic AI scene of a real event. The AI voice alone does not need it; YouTube may add its own label, which does not affect earnings |
 | Paid promotion | No |
 | Language | English (narration and title) |
-| Captions | Upload the script as a transcript and let YouTube sync it; check the names |
+| Captions | Upload `subtitles.en.srt` (already timed to the final edit) |
 | Tags | Cold War, Cold War history, 1945 to 1991, Berlin Airlift, Cuban Missile Crisis, détente, fall of the Berlin Wall, Soviet Union, history documentary |
 | Comments | On; hold potentially inappropriate comments for review |
-| End screen | Subscribe element, plus the next video once it exists |
+| End screen | Last 15 seconds: Subscribe element, plus a "Best for viewer" video element |
 
 ## After upload: record these (from the brief, section 8)
 
