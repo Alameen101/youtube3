@@ -149,7 +149,9 @@ def build():
     t = 0.0; nmove = 0
     def add(b, src, trans, ident, move=None, dur_hint=None):
         nonlocal nmove
-        if move is None:
+        if move is None and ident == '03_015':
+            move = 'in'          # added late: fixed move so the moves of all later shots stay as rendered
+        elif move is None:
             move = MOVES[nmove % len(MOVES)] if src.startswith('img:') else ('in_soft' if 'map_' in src else 'still_soft')
             nmove += 1
         items.append({'b': round(b, 3), 'src': src, 'trans': trans, 'id': ident, 'move': move})
