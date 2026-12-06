@@ -10,9 +10,13 @@ sys.path.insert(0, os.path.join(HERE, 'data'))
 from prompts import P
 
 IMG = os.path.join(VID, 'media', 'images')
-AUD = os.path.join(VID, 'media', 'audio')
+AUD = os.path.join(BUILD, 'voice')   # pacing-fixed voice from voicefix.py
 GFX = os.path.join(BUILD, 'gfx')
-DUR = {1: 69.72, 2: 240.30, 3: 348.71, 4: 179.64, 5: 167.21, 6: 45.90}
+def wav_len(p):
+    import wave
+    with wave.open(p) as w: return w.getnframes() / w.getframerate()
+FIXED = os.path.exists(os.path.join(AUD, '01.wav'))
+DUR = {s: wav_len(os.path.join(AUD, f'0{s}.wav')) for s in range(1, 7)} if FIXED else {}
 
 def toks(t):
     t = t.replace('é', 'e').replace('É', 'E')
@@ -25,7 +29,7 @@ def toks(t):
 
 AL = {}
 for s in range(1, 7):
-    a = json.load(open(os.path.join(HERE, 'data', f'align_0{s}.json')))
+    a = json.load(open(os.path.join(HERE, 'data', f'align_fixed_0{s}.json' if FIXED else f'align_0{s}.json')))
     AL[s] = a
 
 def find(s, phrase, nth=1, after=0):
@@ -44,7 +48,7 @@ PLACEHOLDER = {(1, 3): 'card_gorbachev', (2, 6): 'map_1946', (2, 23): 'map_europ
                (4, 2): 'card_testban', (4, 6): 'map_vietnam', (4, 11): 'card_china', (4, 14): 'card_moscow72',
                (5, 15): 'card_coup'}
 # Some pictures start on a different word than their prompt's cue line.
-RECUE = {(1, 5): 'For all that time', (1, 6): 'In October nineteen sixty-two', (2, 6): 'Events through nineteen forty-six',
+RECUE = {(1, 5): 'For all that time', (1, 6): 'In October nineteen sixty-two', (2, 6): 'Soviet troops stayed in northern Iran',
          (2, 23): 'signed the North Atlantic Treaty', (3, 4): 'It was meant as a temporary line',
          (3, 31): 'It was a word chosen with care', (4, 6): 'After clashes in the Gulf of Tonkin', (2, 9): 'His ideas reached the public'}
 # Extra shots: maps, and quick flashes in the cold open.
@@ -57,7 +61,9 @@ EXTRA = {
     2: [('Berlin was divided the same way', 'gfx:map_germany_zones', 'mix'),
         ("But on the bigger question", 'img:02_004', 'mix'),
         ("The only way into the city's western sectors", 'gfx:map_berlin_routes', 'mix'),
-        ('Germany had surrendered', 'img:01_009', 'mix')],
+        ('Germany had surrendered', 'img:01_009', 'mix'),
+        ('Events through nineteen forty-six', 'gfx:map_1946', 'mix'),
+        ('an attack on one member', 'gfx:map_europe49_nato', 'mix')],
     3: [('the thirty-eighth parallel', 'gfx:map_korea', 'mix'),
         ('Europe now had two military blocs', 'gfx:map_europe55', 'mix'),
         ('announced a naval quarantine of Cuba', 'gfx:map_cuba', 'mix'),
@@ -160,7 +166,7 @@ def build():
             vstart = 0.0; astart = 0.3
         else:
             vstart = t; astart = t + (1.4 if s == 2 else 1.5)
-        audio.append({'file': os.path.join(AUD, f'0{s}.mp3'), 'start': round(astart, 3)})
+        audio.append({'file': os.path.join(AUD, f'0{s}.wav'), 'start': round(astart, 3)})
         chapters.append((vstart, CHAPTER_NAMES[s]))
         shots = section_shots(s)
         last_b = None

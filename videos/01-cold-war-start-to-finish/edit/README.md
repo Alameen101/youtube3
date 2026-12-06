@@ -2,6 +2,8 @@
 
 How the finished video is built from the voice files and images. Run from this folder.
 
+0. `python3 voicefix.py BUILD` evens out the pauses in the voice (at least 0.4 s between sentences,
+   0.8 s between paragraphs) without touching any words, and moves the word times to match.
 1. `python3 graphics.py BUILD` makes the maps, title card, text cards and end screen.
    It needs Natural Earth 110m country outlines (public domain) in `BUILD/ne/`.
 2. `python3 timeline.py BUILD` places every picture on the word it illustrates
