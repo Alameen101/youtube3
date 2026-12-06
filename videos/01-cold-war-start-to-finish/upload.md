@@ -25,13 +25,11 @@ The whole Cold War in one story: from the Potsdam conference in July 1945 to the
 
 Chapters
 0:00 The last flag
-1:00 The line is drawn, 1945 to 1949
-5:30 A global contest, 1950 to 1962
-12:00 Learning to live with it, 1963 to 1979
-16:30 The ending, 1980 to 1991
-20:45 What the Cold War was
-
-(Update the chapter times to match the final edit.)
+1:15 The line is drawn, 1945 to 1949
+5:17 A global contest, 1950 to 1962
+11:08 Learning to live with it, 1963 to 1979
+14:10 The ending, 1980 to 1991
+17:00 What the Cold War was
 
 Sources
 • U.S. Department of State, Office of the Historian, "Milestones in the History of U.S. Foreign Relations", 1945 to 1992: https://history.state.gov/milestones
