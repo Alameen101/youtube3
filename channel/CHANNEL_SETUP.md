@@ -29,7 +29,7 @@ Prepared 4 December 2026. These steps need your Google account, so only you can 
 ```
 Steel and Strategy tells one complete story from military history in each video: a Cold War crisis, a Second World War campaign, or a machine like the SR-71 or the B-52, from beginning to end.
 
-How the videos are made: every script is researched and written by us from published histories and government archives, and every date and number is checked against at least two sources. The pictures are real archive photographs and film, credited in each description, with maps and diagrams we draw ourselves. Narration is by a synthetic voice.
+How the videos are made: every script is researched and written by us from published histories and government archives, and every date and number is checked against at least two sources. The pictures are paintings made with AI image tools, which show the mood of each moment and are not photographs of real events, together with maps and diagrams we draw ourselves. Narration is by a synthetic voice.
 
 We focus on strategy, machines, logistics, espionage and diplomacy. We don't show graphic violence, and we don't cover ongoing conflicts.
 
