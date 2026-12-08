@@ -40,10 +40,10 @@ def have(s, k): return os.path.exists(os.path.join(IMG, f'{s:02d}_{k:03d}.jpg'))
 # except where the current file is known to be wrong (REPLACE).
 PLACEHOLDER = {(3, 3): 'gfx:card_heat', (3, 11): 'img:01_010', (3, 18): 'img:04_014',
                (6, 12): 'img:06_001', (6, 13): 'img:06_009'}
-REPLACE = {(2, 1): 'img:05_008', (4, 8): 'img:01_006'}   # current files are wrong; remove each once its redo arrives
-RECUE = {(2, 3): 'And the American Air Force already understood', (5, 2): 'during the Vietnam War', (5, 7): 'SR-71s flew over the country', (6, 7): 'setting new speed records',
+REPLACE = {}   # (s, k): 'img:NN_NNN' when a delivered picture is wrong and a stand-in must cover it
+RECUE = {(2, 3): 'And the American Air Force already understood', (5, 8): 'to photograph the results', (5, 9): 'A Blackbird set world records', (5, 2): 'during the Vietnam War', (5, 7): 'SR-71s flew over the country', (6, 7): 'setting new speed records',
          (6, 14): 'And it answered every missile'}
-DROP = {(5, 8)}                       # 05_008 stands in for 02_001
+DROP = set()
 EXTRA = {
     2: [('A U-2 flown by Francis Gary Powers', 'gfx:map_u2', 'mix')],
     4: [('But the Blackbird actually got its best', 'img:01_001', 'mix'),
@@ -67,7 +67,7 @@ DATES = {
     6: [('In January 1990', 'JANUARY 1990'),
         ('On the sixth of March, 1990', '6 MARCH 1990'),
         ('In 1995, Congress', '1995'),
-        ('until 1999', 'NASA  ·  1999')],
+        ('NASA kept flying Blackbirds', 'NASA  ·  UNTIL 1999')],
 }
 CHAPTERS = {2: ('PART ONE', 'Why speed', '1950s – 1968'), 3: ('PART TWO', 'Built for heat', ''),
             4: ('PART THREE', 'How it flew', ''), 5: ('PART FOUR', 'On mission', '1968 – 1989'),
