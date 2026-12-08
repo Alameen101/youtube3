@@ -9,9 +9,9 @@
 
 ## Thumbnail
 
-- Picture: T1 from `thumbnail_prompts.md` (the Blackbird outrunning a missile trail).
-- Text: **IT OUTRAN MISSILES** in large type, with a small **SR-71** tag. Nothing else.
-- Make the text version once your Flow picture is in. Keep T2 or T3 as the spare.
+- **Use `thumbnail/thumbnail_A.jpg`** (1280x720): the Blackbird above the Earth, the missile trail falling short below it, "IT OUTRAN MISSILES" with "SR-71 BLACKBIRD" underneath.
+- Spare: `thumbnail/thumbnail_B.jpg` (same text, second Flow picture). If video 2's click-through rate is low after a week, switch to B.
+- Text is added by `edit/thumbnail.py` on the Flow pictures in `thumbnail/source_T1a.png` and `source_T1b.png`.
 
 ## Description (paste as is)
 
