@@ -9,9 +9,12 @@
 
 ## Thumbnail
 
-- **Use `thumbnail/thumbnail_A.jpg`** (1280x720): the Blackbird above the Earth, the missile trail falling short below it, "IT OUTRAN MISSILES" with "SR-71 BLACKBIRD" underneath.
-- Spare: `thumbnail/thumbnail_B.jpg` (same text, second Flow picture). If video 2's click-through rate is low after a week, switch to B.
-- Text is added by `edit/thumbnail.py` on the Flow pictures in `thumbnail/source_T1a.png` and `source_T1b.png`.
+Order to use them in (YouTube's A/B testing is not available on this channel yet, so change it by hand):
+1. **First: `thumbnail/thumbnail_GPT3_nothing_caught_it.jpg`** ("NOTHING CAUGHT IT", SR-71). It adds something the title doesn't say, and the picture tells the story: missiles fired, all falling short.
+2. **If the click-through rate is under about 4% after 7 days:** switch to `thumbnail/thumbnail_GPT2_600F.jpg` ("600°F AT MACH 3"). The glow and flames are exaggerated for drama; the 600 °F figure itself is in the video.
+3. Spare: `thumbnail/thumbnail_GPT1_outran_missiles.jpg`. It repeats the title's words, so it adds the least.
+
+Older versions made here: `thumbnail_A.jpg`, `thumbnail_B.jpg` (text added by `edit/thumbnail.py`).
 
 ## Description (paste as is)
 
