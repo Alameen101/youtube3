@@ -108,3 +108,32 @@ Niche level (TubeMind's public "War" niche page, data as of 9 December 2026, bui
 **Conclusion so far:** all three topics are already covered on YouTube, and none is open ground. Which one is *less* crowded per view of demand still needs numbers. Two ways to get them:
 1. **Quick, no setup:** the owner types each topic into TubeMind's free niche checker (tubemind.io/tools/niche-checker; 20 free previews a day, no account) in a browser and sends screenshots.
 2. **Full:** a YouTube Data API key, as above.
+
+## Update: TubeMind results sent by the owner (9 December 2026)
+
+**Niche finder, "Cuban Missile Crisis", last 90 days, all languages, any size:**
+- 13 videos from 13 channels in TubeMind's index;
+- typical views 1,300 (average 45,000);
+- breakouts 0% (no video at 2× its channel's usual or more);
+- 69% from channels under 50,000 subscribers; Shorts 31%; long videos average 22:44;
+- uploads +225% against the 90 days before (the October anniversary);
+- TubeMind's verdict: "low data";
+- best: "The ENTIRE History of the Cuban Missile Crisis in 11 Minutes" (Archive in Minutes, 29,000 subscribers, 63,000 views, 1.3×).
+
+**Channel pages:**
+- **Forks of War:** 59 days old, 2,300 subscribers, 18 uploads, typical video 5,700 views. Its hits are all "What if" videos about real decisions:
+  - "What If Hitler Had Listened to His Generals?": 354,000 views (66.8×)
+  - "…Listened to Rommel?": 203,000 (38.4×)
+  - "…Never Invaded the Soviet Union?": 68,000 (12.8×)
+  - Its newest uploads are below its usual.
+- **Rewind X:** 46 days old, 658 subscribers, typical video 714 views. Map-heavy "How America…" battle videos; best 5,200 views.
+- **The Black Dossier:** 1,900 subscribers, typical video 11 views. "The Spy Who Helped Kennedy Through the Cuban Missile Crisis": 16 views.
+
+**Channel search, "Able Archer":** no channel in the index. Live searches used up for the day.
+
+**Reading so far:**
+- A plain Cuban Missile Crisis video shows no breakout signal.
+- The "What if" format about real decisions is breaking out on a new channel (one channel only, so treat it as a signal).
+- Candidate angle to test: what would have happened if Kennedy had followed his military chiefs. It would be sourced from the JFK Library recordings, declassified documents and later Soviet disclosures, and kept non-graphic.
+
+**Still to run** (free niche finder, tubemind.io/tools/youtube-niche-explorer): "MiG-25", "Able Archer", "Cuban Missile Crisis what if".
