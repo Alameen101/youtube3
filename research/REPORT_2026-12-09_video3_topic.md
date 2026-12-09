@@ -198,3 +198,35 @@ Reading: the "what if" title on this crisis already exists, but the videos found
 - [National Security Archive, "Nuclear Crisis Lasted 59 Days, Not Just 13"](https://nsarchive.gwu.edu/briefing-book-special-exhibit/cuba-cuban-missile-crisis-russia-programs/2022-10-04/cuban-missile)
 - [National Security Archive, "The Underwater Cuban Missile Crisis at 60"](https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis); [PBS, "The Man Who Saved the World"](https://www.pbs.org/wnet/secrets/the-man-who-saved-the-world-about-this-episode/871/)
 - YouTube search results: [What If Kennedy Had Invaded Cuba? (Short)](https://www.youtube.com/shorts/VJ-o3w4DJbE), [What if the Cuban Missile Crisis led to war?](https://www.youtube.com/watch?v=LEBAErDMmyQ), [What if the Cuban Missile Crisis Went Nuclear?](https://www.youtube.com/watch?v=A6ElfS0a-eY), [What If the Cold War Turned Hot?](https://www.youtube.com/watch?v=ZbutQ-Dvh0c)
+
+## Update 3: niche scores sent by the owner (vidIQ free Niche Finder, 9 December 2026)
+
+The owner ran the four checks in vidIQ's free niche finder instead of TubeMind's. vidIQ's scores are its own modelled estimates out of 100, not measured view counts. They are useful for comparing the four against each other, but not comparable with TubeMind's numbers above.
+
+| Search | Overall | Competition | Growth | Search demand | Related searches (demand) |
+|---|---|---|---|---|---|
+| **Cuban Missile Crisis what if** | **52** "Mixed but promising" | 58 moderate | **63 steady** | **77 high** | cold war 96, history explained 95 |
+| Arkhipov | 52 "Mixed but promising" | 56 moderate | 60 steady | 71 high | history documentary 100, cold war 96 |
+| Able Archer | 50 "Mixed but promising" | 53 moderate | 52 steady | 55 moderate | **what if 100**, cold war 96 |
+| MiG-25 | 49 "Limited overall potential" | 44 moderate | 41 slower | **28 low** | speed comparison 81, MiG-25 76 |
+
+All four show the same money estimate ($2–5 per 1,000 views, 5/10), so it doesn't separate them. The "channels covering this niche" lists include unrelated channels (for example a welding channel under MiG-25), which suggests vidIQ matches loosely; those lists were not used.
+
+### Decision
+
+1. **MiG-25: dropped for now.** It has the lowest search demand and the slowest growth of the four, and the top title angle is already taken (see Update 1).
+2. **"Cuban Missile Crisis what if" scores highest** on search demand and growth. The "what if" phrasing also shows up as a top related search (100) under Able Archer.
+3. **Arkhipov scores almost the same** and is the same story: the B-59 submarine on 27 October. He becomes part of the video, not a separate one.
+
+**Recommendation for video 3: "What if Kennedy had listened to his generals?"** It covers the Cuban Missile Crisis through the documented plan of the Joint Chiefs (air strike, then invasion). It then shows what we now know was waiting: Soviet short-range nuclear weapons that the US didn't know about until 1992, and the B-59 submarine with its nuclear torpedo. It is built only from declassified records and keeps to the cautions in the source table in Update 2. The ending: why it didn't happen.
+
+The evidence for it:
+- highest vidIQ demand and growth of the four;
+- a "what if" breakout on a new channel (Forks of War, 66.8×);
+- the plain version of the topic shows no breakouts on TubeMind;
+- the existing "what if" videos on this crisis are speculation, while ours rests on documents;
+- the topic has the strongest official sources and real archive photographs.
+
+**Second choice:** Able Archer 83 told as a "what if", later.
+
+Production waits for the owner's go-ahead.
