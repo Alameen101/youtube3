@@ -74,7 +74,7 @@ But the military plans did not go away. American forces moved to a higher state 
 ```
 
 ## 03: What was waiting
-Save as **03.mp3** · 730 words · about 4.5 minutes
+Save as **03.mp3** · 731 words · about 4.5 minutes
 
 ```
 So what did the American planners think their forces would face?
