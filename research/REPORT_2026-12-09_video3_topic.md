@@ -92,3 +92,19 @@ Measuring YouTube needs a YouTube Data API key; this is step 2 of the brief's "S
 - [archives.gov, PFIAB "The Soviet 'War Scare'" (ISCAP release)](https://www.archives.gov/files/declassification/iscap/pdf/2013-015-doc1.pdf); [FRUS 1981–88 vol. IV, editorial note 135](https://history.state.gov/historicaldocuments/frus1981-88v04/d135)
 - [National Archives, Milestone Documents: aerial photograph of missiles in Cuba](https://www.archives.gov/milestone-documents/aerial-photograph-of-missiles-in-cuba); [JFK Library artifacts, Cuban Missile Crisis](https://jfk.artifacts.archives.gov/collections/13194/cuban-missile-crisis-october-1628-1962/objects/images)
 - Web searches for recent YouTube coverage: no measured view counts found, only blogs such as [Glock Media](https://www.glockmedia.com/Glock-Media-Blog/faceless-youtube-niches-breaking-out-november-2026) and [CTRmaxxing](https://ctrmaxxing.com/blog/best-faceless-history-niches)
+
+## Update, same day: competition check without an API key
+
+Method: web search limited to youtube.com, one search per candidate, top 10 results each. This shows which videos exist. It does **not** show view counts, upload dates or channel sizes, so it cannot say how crowded a topic is in numbers.
+
+| Candidate | What already exists (top 10 search results) | Reading |
+|---|---|---|
+| Cuban Missile Crisis, day by day | A "Cuban Missile Crisis Day by Day" playlist (and an older version of it), a US Navy documentary "13 Days That Almost Ended the World", several "13 Days" explainers, a Spanish day-by-day video | Crowded with "13 days" and day-by-day versions; the day-by-day angle is **not** new |
+| MiG-25 defection | At least 8 English videos, including "The Jet That Terrified The Pentagon (Until They Opened It)", "Soviet Command Was Horrified When Their Top Pilot Defected…", "The Pilot Who Stole a Secret Soviet Fighter Jet" | Crowded, and one title takes almost exactly the brief's angle ("what America found inside") |
+| Able Archer 83 | At least 8 videos, including "The Week the World Nearly Went Nuclear" and "The NATO Exercise That Nearly Started Nuclear War" | Covered, but less than the other two |
+
+Niche level (TubeMind's public "War" niche page, data as of 9 December 2026, built from the YouTube Data API): verdict "Enter now", score 71/100; 26 channels under 10,000 subscribers had a video at 5× their usual views in the last 30 days; winning videos run about 28 minutes. This is the whole war niche, not our three topics.
+
+**Conclusion so far:** all three topics are already covered on YouTube, and none is open ground. Which one is *less* crowded per view of demand still needs numbers. Two ways to get them:
+1. **Quick, no setup:** the owner types each topic into TubeMind's free niche checker (tubemind.io/tools/niche-checker; 20 free previews a day, no account) in a browser and sends screenshots.
+2. **Full:** a YouTube Data API key, as above.
