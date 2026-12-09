@@ -230,3 +230,43 @@ The evidence for it:
 **Second choice:** Able Archer 83 told as a "what if", later.
 
 Production waits for the owner's go-ahead.
+
+## Update 4: back-test of the pick (9 December 2026)
+
+The pick is tested against the measured rules in `CHANNEL_BRIEF.md` (3,240 channels, 3 December) and today's evidence.
+
+| Test | Measured rule or evidence | Result |
+|---|---|---|
+| Era | Cold War titles pass 10,000 views 12.6% of the time, against 8.3% for WWII | Pass |
+| Demand | Wikipedia 1,935 readers a day; vidIQ search demand 77 (highest of four); Arkhipov and LeMay draw readers on their own | Pass |
+| Plain version of the topic | TubeMind: 13 recent videos, 0% breakouts, typical 1,300 views | **Fail for a plain telling.** The angle is required |
+| Format | "What if" about a real decision: Forks of War 66.8×, 38.4×, 12.8× | Pass, but one channel only, and its newest uploads are below its usual. **Weak evidence** |
+| Title family | "What if" is not measured in the brief. "The other side's view" is measured at 18% (twice the 9.2% average), only with declassified sources | **Use the other side's view as the main frame:** what the Soviets had waiting. Sources exist (Gribkov 1992, the B-59 accounts, Soviet order of battle) |
+| Unique angle | New search found **"The Real Reason JFK Refused His Generals' Plan to Invade Cuba"**: the same premise, told from the US side | The US-side "generals" premise is **taken**. Our difference must be the Soviet side. The title must not reuse "refused his generals" wording (rule 7) |
+| Opening word | Titles opening with "Why" pass 5.8% | Avoid "Why" |
+| Length | 15–25 minutes pass 10,000 views 12–13% of the time; under 15 minutes, 2.2% | **Videos 1 and 2 were about 10 minutes.** Video 3 must be **18–24 minutes** (about 2,800–3,600 words) |
+| Avoid list | Crises that ended without fighting; non-graphic | Pass, as long as there are **no images of nuclear destruction**. The "what if" stays on plans and decisions, not on imagined casualties |
+| Sources | Two per fact | Pass (Update 2 table, with its three cautions) |
+
+**Not tested:**
+- view counts of the existing similar videos (needs a YouTube Data API key);
+- a 10-year Wikipedia trend (the long-range pageview service, wikimedia.org, is not on this environment's allowed hosts; not worked around).
+
+### Verdict
+
+**Video 3 passes the back-test on three conditions:**
+1. Frame it as the other side's view: what the Soviet forces had waiting if the invasion the Joint Chiefs wanted had gone ahead.
+2. 18–24 minutes long.
+3. A title that is new wording, searched before use.
+
+**Working title options (to be searched again before publishing):**
+- "What Was Waiting in Cuba If Kennedy Had Invaded"
+- "The Invasion Kennedy Turned Down, and What the Soviets Had Waiting"
+- "What the Soviet Army in Cuba Was Ready to Do in October 1962"
+
+### Sources (update 4)
+
+- `CHANNEL_BRIEF.md` sections 5 and 9
+- [The Real Reason JFK Refused His Generals' Plan to Invade Cuba (YouTube)](https://www.youtube.com/watch?v=SVBXpSfYhrE)
+- [The Soviet Submarine that Saved the World… (YouTube)](https://www.youtube.com/watch?v=Jz4l2sydd4E)
+- [The 40,000-Man Soviet Army That Vanished… (YouTube)](https://www.youtube.com/watch?v=Gu6ytqCuHKs)
