@@ -2,15 +2,15 @@
 
 Total: 3003 words, about 19 minutes at the pace of video 2.
 
-Record each part as its own audio file, named exactly as shown: `01.mp3` up to `08.mp3`. Copy only the text inside each grey box. There are no headings or cues inside the boxes.
+Record each part as its own audio file, named exactly as shown: `01.mp3` up to `06.mp3` (the same names as videos 1 and 2). Copy only the text inside each grey box. There are no headings or cues inside the boxes.
 
 Tips for the voice app:
 - Use the same voice and the same settings as videos 1 and 2.
 - Keep the speed normal; slightly slow is better than fast.
-- Words to listen for: Anadyr (AN-a-dir), Indigirka (in-di-GEER-ka), Beloborodov (bye-lo-bo-RO-dov), Pliyev (PLEE-yev), Gribkov (grib-KOFF), Savitsky (sa-VEET-ski), Arkhipov (ar-KHEE-pov), Dobrynin (do-BREE-nin), Ilyushin (il-YOO-shin), Mariel (mar-YELL), Guantanamo, ExComm (EX-com), F-K-R (said as letters). If one comes out wrong, tell me which and I will respell it in the text.
+- Words to listen for: Anadyr (AN-a-dir), Indigirka (in-di-GEER-ka), Beloborodov (bye-lo-bo-RO-dov), Pliyev (PLEE-yev), Gribkov (grib-KOFF), Savitsky (sa-VEET-ski), Arkhipov (ar-KHEE-pov), Dobrynin (do-BREE-nin), Ilyushin (il-YOO-shin), Mariel (mar-YELL), ExComm (EX-com), F-K-R (said as letters). If one comes out wrong, tell me which and I will respell it in the text.
 
-## 01: Cold open
-Save as **01.mp3** · 210 words · about 1.3 minutes
+## 01: Cold open and the secret
+Save as **01.mp3** · 503 words · about 3.1 minutes
 
 ```
 Saturday, the twenty-seventh of October, 1962. At the Pentagon, America's top military commanders are meeting. Their advice to the President has not changed in eleven days. Bomb the Soviet missile sites in Cuba. Then invade.
@@ -26,12 +26,7 @@ The Americans would not learn the full truth for thirty years.
 So what would have happened if President Kennedy had listened to his generals? Nobody can know for certain. But today, thanks to documents released on both sides, we can see the whole board: the American plan, and what the Soviet forces had ready to meet it.
 
 This is the story of the invasion that never happened, and what was waiting for it.
-```
 
-## 02: The secret
-Save as **02.mp3** · 293 words · about 1.8 minutes
-
-```
 To understand why Soviet missiles were in Cuba at all, we have to go back eighteen months.
 
 In April 1961, a force of Cuban exiles, trained and backed by the American CIA, landed at the Bay of Pigs. They hoped to overthrow Cuba's new leader, Fidel Castro. Within days, the landing had failed.
@@ -49,8 +44,8 @@ Then, on the fourteenth of October, an American U-2 spy plane flew over western 
 The crisis had begun. And from its very first day, the President's military commanders knew exactly what they wanted to do.
 ```
 
-## 03: The generals' plan
-Save as **03.mp3** · 574 words · about 3.5 minutes
+## 02: The generals' plan
+Save as **02.mp3** · 574 words · about 3.5 minutes
 
 ```
 Kennedy gathered a small group of advisers, later known as the Executive Committee, or ExComm. They met in secret, day after day, searching for the right answer.
@@ -78,8 +73,8 @@ The next evening, the twenty-second of October, Kennedy went on television. He t
 But the military plans did not go away. American forces moved to a higher state of readiness, and preparations for an attack sped up. The air strikes had their own plan number. So did the invasion. Both were ready.
 ```
 
-## 04: What America thought was there
-Save as **04.mp3** · 209 words · about 1.3 minutes
+## 03: What was waiting
+Save as **03.mp3** · 722 words · about 4.5 minutes
 
 ```
 So what did the American planners think their forces would face?
@@ -95,12 +90,7 @@ The second mistake was far more dangerous. Senior American officials, including 
 They were wrong. The first nuclear warheads had been on the island since the fourth of October, ten days before the U-2 took its famous photographs. And American intelligence never detected them, not once, in all the time they were in Cuba.
 
 To the men planning the invasion, Cuba was a target with missiles on it. From the Soviet side, the picture looked completely different.
-```
 
-## 05: What was really waiting
-Save as **05.mp3** · 513 words · about 3.2 minutes
-
-```
 On the fourth of October, a Soviet cargo ship called the Indigirka arrived at the port of Mariel, just west of Havana. In its hold were ninety nuclear warheads.
 
 The officer responsible for them was a Soviet colonel named Nikolai Beloborodov. He later wrote about the difficulties of keeping nuclear weapons safe on a hot tropical island. His men even used ice, produced in large quantities for Cuban food factories, to keep the warheads cool.
@@ -128,8 +118,8 @@ Beloborodov, the officer who guarded the warheads, later wrote about what would 
 And then he added: "But that would be the beginning of the end. Only madmen could unleash a nuclear war."
 ```
 
-## 06: Saturday, October 27
-Save as **06.mp3** · 609 words · about 3.8 minutes
+## 04: Saturday, October 27
+Save as **04.mp3** · 609 words · about 3.8 minutes
 
 ```
 Which brings us back to Saturday, the twenty-seventh of October: the day historians now call the most dangerous day of the crisis.
@@ -165,8 +155,8 @@ Also on board was Vasily Arkhipov, the chief of staff of the submarine brigade. 
 At ten to nine that evening, the B-59 came to the surface, surrounded by American warships.
 ```
 
-## 07: The way out
-Save as **07.mp3** · 267 words · about 1.6 minutes
+## 05: The way out
+Save as **05.mp3** · 267 words · about 1.6 minutes
 
 ```
 That night, President Kennedy made his choice. He ignored Khrushchev's second, harder message, and replied to the first. The Soviet missiles would be removed under United Nations supervision, and the United States would promise not to invade Cuba.
@@ -186,8 +176,8 @@ Counting from the day the first warheads arrived, the crisis had not lasted thir
 Afterwards, Washington and Moscow set up a direct line of communication between the two leaders, known as the Hotline, so that a crisis like this could be talked through more quickly next time.
 ```
 
-## 08: What we learned in 1992
-Save as **08.mp3** · 328 words · about 2.0 minutes
+## 06: What we learned in 1992
+Save as **06.mp3** · 328 words · about 2.0 minutes
 
 ```
 For thirty years, the American side believed it understood the crisis. The officials who had lived through it wrote their memoirs. Historians listened to the tapes.
