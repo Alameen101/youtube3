@@ -1,5 +1,12 @@
 # Video 1: title, thumbnail, description and upload settings
 
+## Published
+
+- Live: https://youtu.be/VVeMnqdgQUg
+- Thumbnail changed by hand to C (iron curtain); A/B testing not available on the channel.
+- 48 hours: 71 views, 6.9 h watch time, 2.8K impressions, 1.1% click-through rate, 0 subscribers.
+- By 9 December 2026: 113 views. Title changed by the owner to one starting "The Cold War Ended…". Leave title and thumbnail unchanged until about 15 December, then compare click-through rate before and after.
+
 ## Title
 
 **The Cold War From Start to Finish: 1945 to 1991**

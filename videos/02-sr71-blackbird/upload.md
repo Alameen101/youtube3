@@ -1,5 +1,12 @@
 # Video 2: title, thumbnail, description and upload settings
 
+## Published
+
+- Live: https://youtu.be/5xj9ngxY9xo (published 9 December 2026)
+- Thumbnail in use: `thumbnail/thumbnail_GPT3_nothing_caught_it.jpg`
+- First check: 9 views, 1 like after about 6 hours.
+- Next: 48-hour Reach stats on 11 December; consider the thumbnail switch on 16 December (7 days).
+
 ## Title
 
 **Inside the SR-71 Blackbird: The Jet Built to Outrun Missiles**
