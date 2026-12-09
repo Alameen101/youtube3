@@ -137,3 +137,64 @@ Niche level (TubeMind's public "War" niche page, data as of 9 December 2026, bui
 - Candidate angle to test: what would have happened if Kennedy had followed his military chiefs. It would be sourced from the JFK Library recordings, declassified documents and later Soviet disclosures, and kept non-graphic.
 
 **Still to run** (free niche finder, tubemind.io/tools/youtube-niche-explorer): "MiG-25", "Able Archer", "Cuban Missile Crisis what if".
+
+## Update 2: the "what if" angle checked (9 December 2026, evening)
+
+### Interest in the articles around the crisis (Wikipedia, per day, last 60 days)
+
+| Article | Per day | Last 14 days vs before | Peak |
+|---|---|---|---|
+| Bay of Pigs Invasion | 1,653 | **+3%** (no anniversary dip) | 2,315 on 2 Dec |
+| Vasily Arkhipov (the B-59 submarine officer) | 699 | −27% | 3,570 on 27 Oct |
+| Curtis LeMay (Air Force chief who pushed to attack) | 643 | −4% | 885 |
+| Operation Northwoods | 632 | −21% | 2,104 |
+| Nuclear warfare | 512 | −29% | 1,386 |
+| Thirteen Days (film) | 461 | −25% | 1,310 |
+| Rudolf Anderson (U-2 pilot shot down, 27 Oct) | 208 | −32% | 1,310 on 27 Oct |
+| Operation Mongoose | 195 | +11% | 315 |
+| Soviet submarine B-59 | 176 | −15% | 565 on 27 Oct |
+| Operation Anadyr / EXCOMM | 34 / 33 | — | — |
+
+Reading: the people in the story (Arkhipov, LeMay) draw real interest on their own, and both peak on 27 October, the most dangerous day. The Bay of Pigs holds steady with no anniversary behind it. However, it was a battle with deaths, so it falls outside the brief's "crises that ended without fighting" rule. It is noted here, not proposed.
+
+### Competition for "what if" on YouTube (youtube.com search, top 10)
+
+- "What if Kennedy invaded Cuba": two Shorts ("What If Kennedy Had Invaded Cuba?", "What If the Cuban Missile Crisis Went Nuclear?"). Long videos: "What if the Cuban Missile Crisis led to war?" and "What if the Cuban Missile Crisis Went Nuclear?". The rest are plain history and lectures.
+- "What if the Cold War turned hot": at least 6 long videos, mostly full World War III fantasies.
+
+Reading: the "what if" title on this crisis already exists, but the videos found are pure speculation ("went nuclear"). None of the titles promises the **documented** version: what the military actually planned, and what we now know was waiting on the island. That gap is our angle.
+
+### Source check for the angle (two sources per fact)
+
+| Fact | Sources | Status |
+|---|---|---|
+| All the Joint Chiefs pushed for an air strike followed by invasion | State Dept Office of the Historian, Milestones; FRUS 1961–63 vol. XI doc. 34 (NSC meeting, 20 Oct); FRUS supplement doc. 320 (JCS meeting, 16 Oct) | Confirmed |
+| The Chiefs' planned strike: 800 sorties | FRUS vol. XI doc. 34; JFK Library copy of the same minutes | One document in two archives. Use it as "the minutes record" |
+| The Chiefs wanted to attack no later than 29 October | FRUS supplement doc. 428 (JCS notes, 27 Oct) | Need a second source before use |
+| US planners did not know Soviet tactical nuclear weapons were in Cuba; revealed by General Gribkov at the Havana conference, January 1992 | National Security Archive; Wilson Center (CWIHP) | Confirmed |
+| 12 Luna short-range missile warheads (about 2 kilotons each) on the island | Wilson Center, Norris "Nuclear Order of Battle" (2012); National Security Archive | Confirmed. **Numbers vary between sources** (9, 12, "about 100" tactical in total). Use "a dozen" and name the source |
+| Use needed Khrushchev's personal authorization | Wilson Center; National Security Archive | Confirmed. **Must be said in the video:** it stops the "local generals could fire at will" myth |
+| B-59, 27 October: the captain readied a nuclear torpedo; launch did not happen | National Security Archive (Savranskaya); PBS | Confirmed. **Accounts differ on whether Arkhipov talked the captain down.** Say "according to later accounts" and do not invent dialogue |
+
+### Updated reading
+
+1. **A plain Cuban Missile Crisis video:** crowded and showing no breakouts (TubeMind: 0%). Not recommended in that form.
+2. **"What if Kennedy had listened to his generals":** a format breaking out on a new channel (Forks of War, 66.8×). Existing versions on this crisis are speculative; ours would rest on declassified documents. It is the strongest option so far, but one channel is only a signal, so confirm it with the niche explorer below.
+3. **The MiG-25 and Able Archer:** still waiting on the niche explorer.
+
+**Still to run by the owner** (tubemind.io/tools/youtube-niche-explorer, Last 90 days, All languages, Any size):
+- "MiG-25"
+- "Able Archer"
+- "Cuban Missile Crisis what if"
+- add "Arkhipov" (new: the person-led version of the same story)
+
+### Sources read (update 2)
+
+- Wikipedia pageviews API, 60 days to 8 December 2026
+- [Office of the Historian, Milestones: Cuban Missile Crisis](https://history.state.gov/milestones/1961-1968/cuban-missile-crisis)
+- [FRUS 1961–63 vol. XI, doc. 34, 505th NSC meeting](https://history.state.gov/historicaldocuments/frus1961-63v11/d34); [JFK Library copy](https://microsites.jfklibrary.org/cmc/oct20/doc1.html)
+- [FRUS supplement doc. 320, JCS meeting 16 Oct](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d320); [doc. 428, JCS meetings 27 Oct](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d428)
+- [Wilson Center, Norris, "The Cuban Missile Crisis: A Nuclear Order of Battle"](https://www.wilsoncenter.org/sites/default/files/media/documents/event/2012_10_24_Norris_Cuban_Missile_Crisis_Nuclear_Order_of_Battle.pdf)
+- [National Security Archive, "Nuclear Crisis Lasted 59 Days, Not Just 13"](https://nsarchive.gwu.edu/briefing-book-special-exhibit/cuba-cuban-missile-crisis-russia-programs/2022-10-04/cuban-missile)
+- [National Security Archive, "The Underwater Cuban Missile Crisis at 60"](https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis); [PBS, "The Man Who Saved the World"](https://www.pbs.org/wnet/secrets/the-man-who-saved-the-world-about-this-episode/871/)
+- YouTube search results: [What If Kennedy Had Invaded Cuba? (Short)](https://www.youtube.com/shorts/VJ-o3w4DJbE), [What if the Cuban Missile Crisis led to war?](https://www.youtube.com/watch?v=LEBAErDMmyQ), [What if the Cuban Missile Crisis Went Nuclear?](https://www.youtube.com/watch?v=A6ElfS0a-eY), [What If the Cold War Turned Hot?](https://www.youtube.com/watch?v=ZbutQ-Dvh0c)
