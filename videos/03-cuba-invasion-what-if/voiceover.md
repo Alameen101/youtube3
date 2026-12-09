@@ -74,7 +74,7 @@ But the military plans did not go away. American forces moved to a higher state 
 ```
 
 ## 03: What was waiting
-Save as **03.mp3** · 722 words · about 4.5 minutes
+Save as **03.mp3** · 730 words · about 4.5 minutes
 
 ```
 So what did the American planners think their forces would face?
@@ -99,7 +99,7 @@ A second ship arrived on the twenty-third of October with more. By the time Kenn
 
 Some were for the big missiles that the Americans had photographed: thirty-six medium-range missiles, with twenty-four launchers, each missile carrying a warhead of about one megaton, able to reach Washington. Even bigger missiles, with a longer range, were also on their way. They never arrived. The ships carrying them were still at sea when the quarantine began.
 
-But many were not. And this is the part of the story that the American planners never saw.
+But many of the warheads were not for the big missiles at all. And this is the part of the story that the American planners never saw.
 
 The Soviet plan included eighty nuclear warheads for short-range cruise missiles, known by the Russian letters F-K-R. These were small winged missiles, each carrying a warhead of about fourteen kilotons, close to the power of the bomb used on Hiroshima.
 
