@@ -7,6 +7,12 @@
 - Checks to do: about 24 hours (11 December) and 48 hours (12 December) from Studio screenshots; 7 days on 17 December.
 - Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T4 (Kennedy photo, "THEY NEVER KNEW"), or test T1, T4 and T3 together with "Test & compare" if Studio offers it; 2% or more → keep; under 1,000 impressions → wait.
 
+### Stats log
+
+| When | Impressions | CTR | Views | Avg view duration | Notes |
+|---|---|---|---|---|---|
+| 10 Dec, 18:11 (~5 h) | 1 | 0.0% | 1 (External) | 1:39 (8%) | YouTube not yet showing it in Browse/Suggested; retention "not enough data" |
+
 ## Title
 
 **What Was Waiting in Cuba If Kennedy Had Invaded**
