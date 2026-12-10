@@ -9,7 +9,10 @@
 
 ## Thumbnail
 
-Prompts: `thumbnail_prompts.md`. Start with T1 ("THEY NEVER KNEW"). It adds what the title doesn't say: the Americans never knew about the short-range nuclear weapons.
+Order to use them in (change by hand; A/B testing is not available on this channel yet):
+1. **First: `thumbnail/thumbnail_T1_they_never_knew.jpg`** ("THEY NEVER KNEW", CUBA 1962). Strongest at phone size: bright orange sky against dark hills, and the words add what the title doesn't say.
+2. **If click-through rate is under about 2% after 48 hours with 1,000+ impressions:** switch to `thumbnail/thumbnail_T3_hidden_in_cuba.jpg` ("HIDDEN IN CUBA", 1962).
+3. Spare: `thumbnail/thumbnail_T2_what_was_waiting.jpg`. It repeats the title, and the island on the map table is not Cuba's real shape.
 
 ## Description (paste as is)
 
