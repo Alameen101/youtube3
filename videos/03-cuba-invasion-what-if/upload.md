@@ -12,6 +12,7 @@
 | When | Impressions | CTR | Views | Avg view duration | Notes |
 |---|---|---|---|---|---|
 | 10 Dec, 18:11 (~5 h) | 1 | 0.0% | 1 (External) | 1:39 (8%) | YouTube not yet showing it in Browse/Suggested; retention "not enough data" |
+| 10 Dec, 21:23 (~8 h) | 2 | 0.0% | 1 (External) | – | Still not being shown; 0 views in last 60 min |
 
 ## Title
 
