@@ -1,5 +1,12 @@
 # Video 3: title, thumbnail, description and upload settings
 
+## Published
+
+- Live: https://youtu.be/1JQPdkJsqYs (published 10 December 2026)
+- Thumbnail in use: `thumbnail/thumbnail_T1_they_never_knew.jpg`
+- Checks to do: about 24 hours (11 December) and 48 hours (12 December) from Studio screenshots; 7 days on 17 December.
+- Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T3 ("HIDDEN IN CUBA"); 2% or more → keep; under 1,000 impressions → wait.
+
 ## Title
 
 **What Was Waiting in Cuba If Kennedy Had Invaded**
