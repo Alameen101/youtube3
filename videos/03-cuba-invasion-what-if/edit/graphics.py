@@ -446,7 +446,7 @@ if __name__ == '__main__':
     fact_card('card_800', '02_004', '800 SORTIES', "THE JOINT CHIEFS' AIR STRIKE, 20 OCTOBER")
     fact_card('card_90', '02_002', '90%', 'OF THE KNOWN MISSILES, AT BEST')
     fact_card('card_60', '03_006', '60%', 'OF THE MISSILES HAD BEEN FOUND, AT MOST')
-    compare_card('card_troops', '01_004', '16,000', 'U.S. ESTIMATE', '42,000', 'NEARLY, IN REALITY', 'SOVIET TROOPS IN CUBA, 24 OCTOBER 1962')
+    compare_card('card_troops', '01_004', '16,000', 'U.S. ESTIMATE, NOV. 1962', '42,000', 'NEARLY, ON 24 OCTOBER', 'SOVIET TROOPS IN CUBA')
     fact_card('card_150', '03_002', '150+', 'SOVIET NUCLEAR WARHEADS IN CUBA')
     fact_card('card_indigirka', '03_003', '90', 'WARHEADS ON THE INDIGIRKA, 4 OCTOBER')
     triple_card('card_tactical', '03_007', 'NUCLEAR WEAPONS AIMED AT AN INVASION',
