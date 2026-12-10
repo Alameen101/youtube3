@@ -5,7 +5,7 @@
 - Live: https://youtu.be/1JQPdkJsqYs (published 10 December 2026)
 - Thumbnail in use: `thumbnail/thumbnail_T1_they_never_knew.jpg`
 - Checks to do: about 24 hours (11 December) and 48 hours (12 December) from Studio screenshots; 7 days on 17 December.
-- Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T3 ("HIDDEN IN CUBA"); 2% or more → keep; under 1,000 impressions → wait.
+- Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T4 (Kennedy photo, "THEY NEVER KNEW"), or test T1, T4 and T3 together with "Test & compare" if Studio offers it; 2% or more → keep; under 1,000 impressions → wait.
 
 ## Title
 
@@ -18,7 +18,7 @@
 
 Order to use them in (change by hand; A/B testing is not available on this channel yet):
 1. **First: `thumbnail/thumbnail_T1_they_never_knew.jpg`** ("THEY NEVER KNEW", CUBA 1962). Strongest at phone size: bright orange sky against dark hills, and the words add what the title doesn't say.
-2. **If click-through rate is under about 2% after 48 hours with 1,000+ impressions:** switch to `thumbnail/thumbnail_T3_hidden_in_cuba.jpg` ("HIDDEN IN CUBA", 1962).
+2. **If click-through rate is under about 2% after 48 hours with 1,000+ impressions:** switch to `thumbnail/thumbnail_T4_jfk_they_never_knew.jpg` (real public-domain photo of Kennedy signing the quarantine order, 23 Oct 1962, Cecil Stoughton/White House; built by `edit/thumbnail_jfk.py`). T3 `thumbnail/thumbnail_T3_hidden_in_cuba.jpg` ("HIDDEN IN CUBA") is the next spare.
 3. Spare: `thumbnail/thumbnail_T2_what_was_waiting.jpg`. It repeats the title, and the island on the map table is not Cuba's real shape.
 
 ## Description (paste as is)
