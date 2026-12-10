@@ -12,7 +12,7 @@
 3. **Pictures** (in parallel with step 2):
    - **Real archive photos** (Claude finds and downloads them): U.S. government works, which are public domain. Examples: the October 1962 U-2 and low-level Navy reconnaissance photos, Kennedy's 22 October address, ExComm meeting photos by the White House photographer, official portraits of LeMay, Taylor and McNamara, Navy photos of the B-59 on the surface, the original documents shown as on-screen pages. Each photo's rights note is checked before use; anything marked as copyrighted is skipped.
    - **Maps and cards** (Claude makes them): Caribbean and Cuba maps, missile range rings, the quarantine line, the cruise-missile position above Guantanamo, the submarines' route from the Arctic, the B-59 position in the Sargasso Sea; number cards (800 sorties, 90%, 16,000 vs 42,000, 150+ warheads, 59 days); quote cards (LeMay, Taylor, Khrushchev, Beloborodov); date cards.
-   - **Flow images** (owner): only for scenes no camera recorded. These include inside the B-59, Soviet crews in the Cuban hills at night, the warhead vans, the Indigirka at sea, and the Pentagon meeting room. The target is about 25–30 prompts, against 91 for video 2.
+   - **Flow images** (owner): only for scenes no camera recorded. These include inside the B-59, Soviet crews in the Cuban hills at night, the warhead vans, the Indigirka at sea, and the Pentagon meeting room. The final list is 56 prompts (in `image_prompt_parts/`), against 91 for video 2, which was half as long. Real people appear only in real photos; in Flow scenes, faces are kept in shadow.
 4. **Build** (Claude): same pipeline as video 2. Chapters follow the 6 parts.
 5. **Thumbnail and upload notes** (Claude writes the prompts; the owner makes them in ChatGPT).
 
