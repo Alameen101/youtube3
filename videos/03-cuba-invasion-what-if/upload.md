@@ -1,0 +1,68 @@
+# Video 3: title, thumbnail, description and upload settings
+
+## Title
+
+**What Was Waiting in Cuba If Kennedy Had Invaded**
+
+- Searched on 9 December 2026: no video used this wording. Search the exact title on YouTube in quotes again on the day you publish; if the same wording has appeared, tell me and I'll change it.
+- Length of the finished video: about 18½ minutes (inside the 18–24 minute range from the research brief).
+
+## Thumbnail
+
+Prompts: `thumbnail_prompts.md`. Start with T1 ("THEY NEVER KNEW"). It adds what the title doesn't say: the Americans never knew about the short-range nuclear weapons.
+
+## Description (paste as is)
+
+```
+In October 1962, America's top generals urged President Kennedy to bomb the Soviet missile sites in Cuba and then invade. What they did not know was what was waiting for them: more than 150 Soviet nuclear warheads, including short-range nuclear cruise missiles in the hills above Guantanamo Bay, built for one job, to stop an invasion. Using declassified records from both sides, this is the story of the invasion that never happened: the Joint Chiefs' plan, the Soviet forces hidden on the island, the most dangerous day of the crisis, and what the world only learned in 1992.
+
+Chapters
+0:00 The invasion that never happened
+3:11 The generals' plan
+6:33 What was waiting
+10:59 Saturday, October 27
+14:44 The way out
+16:24 What we learned in 1992
+
+Sources
+Every date, number and quotation in this video was checked against at least two sources, or against the original document itself:
+• U.S. Department of State, Office of the Historian, "The Cuban Missile Crisis, October 1962": https://history.state.gov/milestones/1961-1968/cuban-missile-crisis
+• Foreign Relations of the United States, 1961–1963, Vol. XI (NSC minutes of 20 October; McNamara's notes of 21 October): https://history.state.gov/historicaldocuments/frus1961-63v11
+• Joint Chiefs of Staff meeting notes, 16 and 27 October 1962 (FRUS microfiche supplement): https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d428
+• National Security Archive, "The Cuban Missile Crisis @ 60: Nuclear Crisis Lasted 59 Days, Not Just 13": https://nsarchive.gwu.edu/briefing-book-special-exhibit/cuba-cuban-missile-crisis-russia-programs/2022-10-04/cuban-missile
+• National Security Archive, "The Underwater Cuban Missile Crisis at 60": https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis
+• Robert S. Norris, "The Cuban Missile Crisis: A Nuclear Order of Battle" (Wilson Center, 2012): https://www.wilsoncenter.org/sites/default/files/media/documents/event/2012_10_24_Norris_Cuban_Missile_Crisis_Nuclear_Order_of_Battle.pdf
+• Miller Center, University of Virginia, JFK meeting tape of 19 October 1962: https://millercenter.org/listening-to-the-presidency/bad-appeasement-munich
+
+How this video was made
+Script researched and written by Steel and Strategy. Narration is a synthetic voice. The photographs are archive photos from the U.S. government (White House, Department of Defense, U.S. Navy, U.S. Air Force, CIA and National Archives), all in the public domain. The paintings are illustrations made with AI image tools; they are not photographs, and the people and equipment in them are artist's impressions. Maps, cards and titles are our own.
+
+Should we cover another moment when the Cold War came close to going hot? Tell us in the comments.
+
+#CubanMissileCrisis #ColdWar #JFK
+```
+
+## Upload settings (YouTube Studio)
+
+| Setting | Value |
+|---|---|
+| Visibility | Public, at the scheduled time |
+| Audience | No, it's not made for kids |
+| Category | Education |
+| Altered or synthetic content | No (the paintings are clearly illustrations, not realistic footage of real events, and real people appear only in real photos) |
+| Paid promotion | No |
+| Language | English |
+| Captions | Upload `subtitles.en.srt` (timed to the final edit) |
+| Tags | Cuban Missile Crisis, Cuba 1962, Kennedy, Khrushchev, invasion of Cuba, Joint Chiefs, Curtis LeMay, tactical nuclear weapons, B-59, Vasily Arkhipov, Operation Anadyr, Cold War, history documentary |
+| Comments | On; hold potentially inappropriate comments for review |
+| End screen | Last 15 seconds: Subscribe element, plus video 1 (the Cold War) as the video element |
+
+Check the chapter times above against `chapters.txt` after the final render.
+
+## After upload: record these
+
+| Measure | 48 hours | 7 days |
+|---|---|---|
+| Views | | |
+| Impressions click-through rate | | |
+| Average view duration | | |
