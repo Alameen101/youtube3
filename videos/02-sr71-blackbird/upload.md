@@ -6,6 +6,7 @@
 - Thumbnail in use: `thumbnail/thumbnail_GPT3_nothing_caught_it.jpg`
 - First check: 9 views, 1 like after about 6 hours.
 - About 12.5 hours (9 Dec, 12:03 pm): 22 views, 1.7 h watch time, 0 subscribers, 492 impressions, 1.2% click-through rate, average view duration 3:57 (38%). Traffic: suggested videos 14, other YouTube features 7, other 1.
+- About 30 hours (10 Dec, 5:56 am): 53 views, 2.6 h watch time, 0 subscribers, 704 impressions, 1.7% click-through rate, average view duration 4:25 (43%). Traffic: browse features 28, suggested videos 17, other 8. CTR and retention both up since 12.5 hours; browse features (home page) now the top source.
 - Next: 48-hour Reach stats on 11 December; consider the thumbnail switch on 16 December (7 days).
 
 ## Title
