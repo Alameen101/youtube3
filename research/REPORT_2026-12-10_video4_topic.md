@@ -116,3 +116,86 @@ This shows which videos exist, not their view counts.
 1. **Owner (best data source):** in YouTube Studio → Research, type each candidate into "Search for topics" and send screenshots: "Typhoon submarine", "Project Azorian", "Apollo 8", "Soviet submarine", "Cold War navy". This shows what viewers search for and which searches have few good videos ("content gaps").
 2. **Me:** finish the Wikipedia numbers for the remaining articles, then check sources (two per fact, official where possible) and archive pictures for the top two.
 3. Then a back-test against the brief's rules, as for video 3, and a final pick for the owner to approve.
+
+## Update 1: YouTube Studio "Research → Search for topics" (screenshots from the owner, 11 December 2026)
+
+YouTube's own search results inside Studio, with its outlier marks (views compared with the channel's usual). Ages are as shown on the day.
+
+### "Typhoon submarine"
+
+| Mark | Views | Age | Channel (subscribers) | Title |
+|---|---|---|---|---|
+| >100x | 4.2M | 1 year | SLICE History (305K) | Inside Russia's Typhoon Submarine in the Early 2000s |
+| **46x** | **232K** | **4 months** | **Rulah (15.4K)** | **The Soviet Union's Largest Submarine… What the CIA Found…** |
+| 8x | 2.7M | 3 months | SYG DESIGNWORKS (94.3K) | Inside the World's Largest Nuclear Submarine: The Typhoon-Class |
+| 6x | 1.7M | 5 years | VISION (840K) | Inside Russia's $5 Billion Typhoon Submarine |
+| 5x | 8M | 4 years | Learn from the base (574K) | How does a Submarine work? / Typhoon-class |
+| 2x | 4.4M | 3 years | Not What You Think (3.48M) | Why The Largest Submarine In The World Wasn't Big Enough |
+| – | 236K | 3 months | Warship Designs (90K+) | The USSR's Incredible Cold War Subs: Alfa and Typhoon |
+| – | 14K | 1 year | Blue Trail Paws (259) | Typhoon vs. Ohio: Why is the Russian Submarine TWICE as Big? |
+
+### "Soviet submarine"
+
+Outlier marks: SLICE History 55x ("Project 949: Inside Soviet's Secret Submarine"), The Timeline (5.63K) 11x (Kursk), Spark 8x ("What Happened To Russia's Cold War Nuclear Submarines?"), Designed vs Used (21.6K) 5x ("Every Soviet Submarine Class Ever Built"), Oceanliner Designs 3x ("Soviet Submarines Were Unhinged", 841K), Megaprojects 3x (Kursk, 1M). Mustard: "America's Nightmare: The 47mph Monster" (Alfa class), 4.3M.
+
+### "Cold War navy"
+
+Outlier marks: Today I Found Out 9x ("The Greatest Naval Espionage Mission in History", 157K), Designed vs Used 5x, Naval History with Dr Alex (24.5K) 5x, Not A Pound For Air To Ground 3x (Soviet aircraft cruiser, 245K), The Cold War (457K) 2x ("How the Soviet Navy Became a Threat to the West", 146K, 3 weeks). Recent: History of Everything, "The WEIRDEST Cold War Destroyer…", 292K in 2 weeks.
+
+### "Project Azorian"
+
+Very high demand, mostly old: fern 5.6M (2 years), The Infographics Show 4.3M 6x, Dark Docs 1.4M, Megaprojects 842K, Thoughty2 566K, Naval Report (9.65K subscribers) 490K (10 months), Librarian (12.8K) 273K (1 year). **The newest uploads are weak:** Waterline Stories (280K subscribers) 30K in 4 weeks; FORGOTTEN HISTORY (1.13M) 43K in 1 month. Reading: **saturated**; the audience has seen it.
+
+### "Apollo 8"
+
+Outlier marks: apollo11space (27.4K) 11x, 70K ("The Most Dangerous Voyage in Human History"); PBS NOVA 5x; Professor Dave 3x; The Vintage Space 2x, 167K ("Apollo 8's Christmas Miracle"); Ridddle 12x (Apollo missions generally). Most other results are NASA's own uploads. Reading: steady interest, moderate outliers, a Christmas peak; the Christmas angle is already taken.
+
+## Update 2: source check for the leading angle
+
+The leading angle: **the Typhoon class seen through US intelligence.** The Soviets built it to hide its missiles under the Arctic ice, out of reach of American attack submarines. This is the other side's view (brief title family 3, measured at 18%), built on declassified CIA estimates.
+
+| Fact | Sources | Status |
+|---|---|---|
+| Lead boat launched 1980 at Severodvinsk; 2 reactors; 20 SS-N-20 (D-19) solid-fuel MIRVed missiles | CIA special report on the Typhoon (1984, CIA reading room); FAS "941 Typhoon" | Two sources. Check the exact range figure (the OCR text reads "20,000 km", which is surely an OCR error; FAS gives about 8,300 km) |
+| US intelligence expected Typhoons to operate under the Arctic icecap or close to Soviet shores, where the Soviet Navy could protect them | CIA NIE, 25 April 1985 ("Soviet Capabilities for Strategic Nuclear Conflict"); CIA, 1 July 1987 ("Soviet Forces and Capabilities for Strategic Nuclear Conflict"), key judgments | Two CIA documents. Quote only the released wording |
+| The CIA expected eight Typhoons; six were completed | CIA 1987 key judgments (eight expected); Sevmash/FAS/GlobalSecurity (six built of seven planned) | Confirmed. **A good story beat:** what the CIA expected compared with what was built |
+| Displacement | Sources disagree: 48,000 t submerged is widely quoted (Wikipedia, National Interest); FAS/GlobalSecurity list lower figures | **Not settled.** Settle from two reference sources (e.g. FAS plus USNI) before scripting, or say "the largest submarines ever built" without a tonnage |
+| Typhoons retired (the 1999 USNI piece "Typhoon saga ends"; Dmitry Donskoy the last) | USNI Proceedings (Feb 1999); FAS | Get the final retirement dates from two sources |
+| Background: the CIA's history of its Soviet Navy analysis | CIA, "Soviet Navy: Intelligence and Analysis During the Cold War" (2017 collection) | Primary source |
+
+**Avoid list:** no Typhoon was lost, and there's no crew-death story. Keep Kursk, K-19, K-129 and Komsomolets out of the video (disasters), except perhaps a single line.
+
+**Archive pictures:** not checked yet. Commons returned "too many requests" twice; not hammered. Expected: US Navy and DoD photographs of Typhoons at sea (public domain as federal works) and the DoD "Soviet Military Power" reports (1981–1991) with Typhoon artwork. Verify each licence at production.
+
+## Recommendation (for the owner's approval)
+
+**Video 4: the Typhoon class from the American side: what US intelligence saw, feared and got wrong about the Soviet plan to hide nuclear missiles under the Arctic ice.**
+
+The evidence:
+1. **Naval is the strongest signal in YouTube's own niche feed** (4 of 5 small-channel history outliers), and the channel has no naval video yet.
+2. **Typhoon and Soviet-submarine searches are full of outliers**, including recent ones on small channels: Rulah (15.4K) 46x four months ago, Designed vs Used (21.6K) 5x, The Timeline (5.6K) 11x.
+3. **The intelligence angle is proven on a small channel** (Rulah 46x, "What the CIA Found"). Our version must be clearly different in wording and content: the Arctic-ice strategy and the CIA's own estimates, with the expected-versus-built story.
+4. **Steady reader interest** (892 a day, +5%), and it's in the brief's first ten (idea 5).
+5. **Primary sources exist:** CIA estimates from 1984, 1985 and 1987.
+6. **Low avoid-list risk.**
+
+**Dropped after this update:** Project Azorian (saturated: big channels got 30–43K on recent uploads). The B-52's "still flying" angle is taken, and it would be a second aircraft video.
+
+**Second choice:** Apollo 8 for Christmas (publish by 20–21 December). Interest is real but the Christmas angle is taken, and it isn't naval.
+
+**Working titles** (new wording, to be searched before use; avoid "What the CIA Found"):
+- "The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice"
+- "Why the Soviets Built a Submarine to Hide Under the Ice" (opens with "Why"; see the note on the niche feed)
+- "The Typhoon: The Submarine the CIA Expected Eight Of"
+
+**Conditions, as for video 3:** 18–24 minutes; real archive pictures with credits; maps for the Arctic, the bastions and the US submarine patrols; no invented quotes; every number from two sources.
+
+### Sources (updates 1 and 2)
+
+- YouTube Studio Research screenshots (owner, 11 December 2026)
+- [CIA, Soviet Capabilities for Strategic Nuclear Conflict (25 April 1985)](https://www.cia.gov/readingroom/docs/19850425.pdf)
+- [CIA, Soviet Forces and Capabilities for Strategic Nuclear Conflict (1 July 1987)](https://www.cia.gov/readingroom/docs/19870701A.pdf)
+- [CIA, Soviet Navy: Intelligence and Analysis During the Cold War](https://www.cia.gov/static/Soviet-Navy-Intelligence-and-Analysis-During-the-Cold-War.pdf)
+- [FAS, 941 Typhoon](https://nuke.fas.org/guide/russia/slbm/941.htm)
+- [USNI Proceedings, "Typhoon Saga Ends" (February 1999)](https://www.usni.org/magazines/proceedings/1999/february/world-naval-developments-typhoon-saga-ends)
+- [GlobalSecurity, Project 941 program](https://www.globalsecurity.org/wmd/world/russia/941-program.htm)
