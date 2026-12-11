@@ -199,3 +199,56 @@ The evidence:
 - [FAS, 941 Typhoon](https://nuke.fas.org/guide/russia/slbm/941.htm)
 - [USNI Proceedings, "Typhoon Saga Ends" (February 1999)](https://www.usni.org/magazines/proceedings/1999/february/world-naval-developments-typhoon-saga-ends)
 - [GlobalSecurity, Project 941 program](https://www.globalsecurity.org/wmd/world/russia/941-program.htm)
+
+## Update 3: back-test of the finalists (11 December 2026)
+
+Tested against the measured rules in `CHANNEL_BRIEF.md` and the evidence above, as for video 3.
+
+### Title and angle search (youtube.com, 11 December)
+
+Existing videos close to our angle:
+- "The Soviet Union's Largest Submarine... **What the CIA Found** Inside the Typhoon Was Terrifying" (Rulah, 46x). The same channel uses the same template for other ships ("…What the CIA Found on Its Deck Was Terrifying"): a templated, sensational series.
+- "Soviet Typhoon Was Unsinkable... Then NATO Found Its One Fatal Weakness" (makes an unsourced claim about USS Dallas in 1988)
+- "The Silent War: Nuclear Submarines Hidden Beneath Arctic Ice"
+
+Reading: the **under-the-ice idea and the CIA idea both exist**, but as dramatic, unsourced stories. Nobody found builds the story from the CIA's own released estimates (1984, 1985, 1987). That is our difference: the same gap that video 3 used ("what if" videos were speculation; ours used documents).
+
+### Typhoon (from the American side) vs Apollo 8 (Christmas)
+
+| Test | Rule or evidence | Typhoon | Apollo 8 |
+|---|---|---|---|
+| Era | Cold War passes 10K views 12.6% vs WWII 8.3% | Pass | Pass |
+| Reader demand | Wikipedia, per day | 892, +5%, slightly higher in winter (1,090 last Dec–Jan) | 415; peak only around 21–27 Dec |
+| YouTube demand | Studio topic search | Many outliers, recent ones on small channels (46x at 15K subscribers, 4 months ago) | Moderate outliers (11x at 27K subscribers, 1 year ago) |
+| Niche fit | YouTube's "recent uploads in my niche" | **Naval: the strongest signal** | Space is not in the feed |
+| Plain version of the topic | Existing videos | Plain tour crowded: **fail without an angle** | Plain retelling crowded, Christmas angle taken: **fail without an angle** |
+| Title family | "The other side's view" 18%, only with declassified sources | **Pass:** CIA estimates are declassified and in hand | No other-side source in hand (Soviet response to Apollo 8 not researched) |
+| Unique angle | Title rule 7: no copied wording | Pass if we avoid "What the CIA Found", "Unsinkable" and "Silent War" | Weak |
+| Opening word | "Why" passes 5.8% in the brief; the niche feed showed "Why" outliers, but only one day's sample | Avoid "Why" to be safe | — |
+| Length | 15–25 min passes 12–13%; under 15 min 2.2% | 18–24 min (about 2,800–3,600 words): enough material | Hard to fill without padding |
+| Variety | No two consecutive videos with the same outline | Video 3 was a crisis "what if"; video 4 is a machine plus intelligence story: different | Different |
+| Our own data | Video 2 (machine) is the only one YouTube pushed (704 impressions / 30 h, 43% retention) | Machine-led: matches | — |
+| Avoid list | No disasters, no graphic content, no current war | Pass: no Typhoon was lost. Keep Kursk, K-19, K-129 and K-27 out. **No nuclear-explosion images** (missile launches only) | Pass |
+| Sources, two per fact | — | Mostly pass. **Open:** displacement (48,000 t disputed) and missile range | Pass (NASA) |
+| Archive pictures | Real and credited | **Unverified** (Commons rate-limited three times; not hammered) | Pass: all NASA, public domain |
+| Timing | — | Not seasonal; publish when ready (target ~17–19 Dec) | Must be out by ~20 Dec; interest falls after 27 Dec |
+| Lifetime | — | Evergreen | Mostly seasonal |
+
+### Verdict
+
+**Video 4 = the Typhoon, told from the American side.** It passes on four conditions:
+1. Build it on the CIA's released estimates, and say so in the video and the description. No invented scenes, and no "NATO found its fatal weakness" claims without a source.
+2. Title in new wording. Avoid "What the CIA Found", "Unsinkable", "Silent War" and opening with "Why". Search again before publishing.
+3. Settle the displacement and the missile range from two reference sources, or leave the numbers out.
+4. Confirm real archive pictures (US Navy/DoD) at the start of production. If too few exist, use maps and diagrams, and never AI images that look like photographs.
+
+**Apollo 8 fails as video 4:** low demand outside one week, the Christmas angle is taken, and it's outside the niche signal. Keep it as a possible Christmas 2027 video.
+
+**Working title, first choice:** "The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice". Second: "The Typhoon: The Submarine the CIA Expected Eight Of".
+
+### Sources (update 3)
+
+- [What the CIA Found Inside the Typhoon Was Terrifying (Rulah)](https://www.youtube.com/watch?v=uUujLbw3uoU)
+- [Soviet Typhoon Was Unsinkable... Then NATO Found Its One Fatal Weakness](https://www.youtube.com/watch?v=s1I6MQ1aaEM)
+- [The Silent War: Nuclear Submarines Hidden Beneath Arctic Ice](https://www.youtube.com/watch?v=mIxbT6Y7InI)
+- [The Soviet Ship Built to Sink US Carriers... What the CIA Found on Its Deck Was Terrifying](https://www.youtube.com/watch?v=83_5ppys_eU)
