@@ -8,7 +8,7 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 
 1. YouTube Studio → **Create → Upload videos** → choose the file. Under 3 minutes and vertical, so YouTube makes it a Short automatically.
 2. Paste the **title** and **description** below.
-3. **Related video** (in the Short's details): pick the long video given below. This puts a link to the full video on the Short. It's the most important step.
+3. **Related video** (on the Video elements page): needs YouTube's "advanced features" verification. The owner chose to skip it for now; it unlocks by itself after about 2 months of channel history.
 4. Audience: **No, it's not made for kids.**
 5. Visibility: **Public.**
 6. **One Short per day**, in the order below. Not all at once.
@@ -16,6 +16,7 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 ## The six, in upload order
 
 ### 1. 12 December: `s01_outran_missiles.mp4` (48 s)
+- **Uploaded and scheduled:** https://youtube.com/shorts/A7b48gmnZzA (related-video link skipped: it needs YouTube's advanced-feature verification)
 - **Title:** The SR-71 Didn't Dodge Missiles. It Outran Them.
 - **Related video:** Inside the SR-71 Blackbird (https://youtu.be/5xj9ngxY9xo)
 - **Description:** When a missile was fired at the SR-71 Blackbird, the crew didn't dive or turn. They accelerated. Full story on the channel. #SR71 #ColdWar #aviation
