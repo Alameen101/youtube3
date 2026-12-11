@@ -14,6 +14,7 @@
 | 10 Dec, 18:11 (~5 h) | 1 | 0.0% | 1 (External) | 1:39 (8%) | YouTube not yet showing it in Browse/Suggested; retention "not enough data" |
 | 10 Dec, 21:23 (~8 h) | 2 | 0.0% | 1 (External) | – | Still not being shown; 0 views in last 60 min |
 | 11 Dec (~1 day, channel page) | – | – | 1 | – | Owner changed title to "Cuban Missile Crisis" and thumbnail to T3 "HIDDEN IN CUBA" (between 10 and 11 Dec) |
+| 11 Dec, 17:06 (~28 h) | 6 | 0.0% | 1 (External) | 1:39 (8%) | Still not being shown (video 2 had 492 impressions at 12.5 h). Settings, claims and restrictions to be checked |
 
 ## Title
 

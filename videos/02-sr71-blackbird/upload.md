@@ -7,6 +7,7 @@
 - First check: 9 views, 1 like after about 6 hours.
 - About 12.5 hours (9 Dec, 12:03 pm): 22 views, 1.7 h watch time, 0 subscribers, 492 impressions, 1.2% click-through rate, average view duration 3:57 (38%). Traffic: suggested videos 14, other YouTube features 7, other 1.
 - About 30 hours (10 Dec, 5:56 am): 53 views, 2.6 h watch time, 0 subscribers, 704 impressions, 1.7% click-through rate, average view duration 4:25 (43%). Traffic: browse features 28, suggested videos 17, other 8. CTR and retention both up since 12.5 hours; browse features (home page) now the top source.
+- About 65 hours (11 Dec, 5:07 pm): 98 views, 3.0 h watch time, 0 subscribers, 887 impressions, **2.2% click-through rate**, average view duration 4:05 (40%). Traffic: browse features 73, suggested videos 17, other 8. Retention curve flat after the first minute. **48-hour rule: CTR is 2% or more → keep the GPT3 thumbnail.**
 - Next: 48-hour Reach stats on 11 December; consider the thumbnail switch on 16 December (7 days).
 
 ## Title
