@@ -5,6 +5,8 @@
 
 **Angle:** the Typhoon class seen from the American side: what US intelligence saw, what it expected, and how the US Navy answered. Built on declassified CIA reports and US Navy records, not on dramatic claims.
 
+**Script:** `voiceover.md` (1,600 words, 6 parts), written 11 Dec 2026.
+
 **Length:** the owner's choice: **10–12 minutes** until the channel is monetized. At our narration pace (about 165 words a minute, measured on videos 2 and 3), that is **about 1,700–1,950 words**; target 1,800 in 6 voiceover parts.
 (Note for the record: the brief measured 15–25-minute videos passing 10,000 views more often. The owner decided on shorter videos for now; video 2, at 10 minutes, held 40% average retention.)
 
@@ -35,8 +37,10 @@
 | January 1986, Admiral Watkins: in a conventional war, US forces would attack Soviet missile submarines, pushing Soviet submarines back into their bastions | DTIC analysis of the Jan 1986 Proceedings "Maritime Strategy" supplement; Hattendorf, Newport Paper 19 (2004) | Confirmed |
 | US Cooperative Threat Reduction paid to dismantle Typhoons, from 1999 | Bellona (1999, 2002); GlobalSecurity ("Fate"); Carnegie (2003) | Confirmed. Hull numbers differ: don't name them |
 | Dmitry Donskoy: Bulava test ship from 2003 (first submerged Bulava launch 21 Dec 2005); decommissioned February 2023 | Naval News (Feb 2023); Barents Observer (Feb 2023); Wikipedia | Confirmed |
-| Two or more hulls inside one outer hull | Not yet confirmed from a design reference | **Check before use**, or say only "a hull unlike any other submarine" |
-| Ohio class: about 170 m long, about 13 m wide | US Navy fact file (to fetch) + one more | **To check** |
+| Two main pressure hulls side by side inside one outer hull, smaller compartments between and above | Wikipedia; Weapons and Warfare; The Collector | Confirmed in general terms (hull counts differ: script gives no number) |
+| Sauna and a small pool for a crew of about 160 | National Interest; The Collector; We Are The Mighty | Popular-press sources, consistent; script keeps it short |
+| Delta class (longer-range missiles) entered service in 1972 | FAS; Wikipedia | Confirmed |
+| Ohio class: 560 ft (170.7 m) long, 42 ft (12.8 m) wide | US Navy fact file "Ballistic Missile Submarines (SSBN)"; csp.navy.mil USS Ohio page | Confirmed |
 
 ## Pictures
 
