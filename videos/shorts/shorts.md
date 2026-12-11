@@ -1,0 +1,50 @@
+# Shorts: batch 1 (from videos 2 and 3)
+
+Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about -14 LUFS). Each is a complete mini-story cut from a finished video, with a hook title, big captions and a "Full story on the channel" end card. The pictures are the same as in the long videos (real archive photos, our maps, and Flow illustrations).
+
+**Why:** subscribers are the harder monetization threshold (1,000). Shorts don't count toward watch hours, but they bring subscribers, and each one links to the full video.
+
+## How to upload each one
+
+1. YouTube Studio → **Create → Upload videos** → choose the file. Under 3 minutes and vertical, so YouTube makes it a Short automatically.
+2. Paste the **title** and **description** below.
+3. **Related video** (in the Short's details): pick the long video given below. This puts a link to the full video on the Short. It's the most important step.
+4. Audience: **No, it's not made for kids.**
+5. Visibility: **Public.**
+6. **One Short per day**, in the order below. Not all at once.
+
+## The six, in upload order
+
+### 1. 12 December: `s01_outran_missiles.mp4` (48 s)
+- **Title:** The SR-71 Didn't Dodge Missiles. It Outran Them.
+- **Related video:** Inside the SR-71 Blackbird (https://youtu.be/5xj9ngxY9xo)
+- **Description:** When a missile was fired at the SR-71 Blackbird, the crew didn't dive or turn. They accelerated. Full story on the channel. #SR71 #ColdWar #aviation
+
+### 2. 13 December: `s04_generals_never_knew.mp4` (58 s)
+- **Title:** What Kennedy's Generals Never Knew About Cuba
+- **Related video:** Cuban Missile Crisis (https://youtu.be/1JQPdkJsqYs)
+- **Description:** On 27 October 1962, America's military chiefs again recommended bombing and invading Cuba. They didn't know what was waiting on the island. Full story on the channel. #CubanMissileCrisis #ColdWar #history
+
+### 3. 14 December: `s02_soviet_titanium.mp4` (52 s)
+- **Title:** The SR-71 Was Built With Soviet Titanium
+- **Related video:** Inside the SR-71 Blackbird (https://youtu.be/5xj9ngxY9xo)
+- **Description:** The Blackbird's skin reached about 600°F, so it was built from titanium. By one account, from Skunk Works chief Ben Rich, the metal was bought quietly from the Soviet Union. Full story on the channel. #SR71 #ColdWar #aviation
+
+### 4. 15 December: `s05_warheads_missed.mp4` (56 s)
+- **Title:** The Nuclear Warheads U.S. Intelligence Never Found
+- **Related video:** Cuban Missile Crisis (https://youtu.be/1JQPdkJsqYs)
+- **Description:** In 1962, American intelligence believed the nuclear warheads hadn't reached Cuba. They had been there since 4 October. Full story on the channel. #CubanMissileCrisis #ColdWar #history
+
+### 5. 16 December: `s03_leaked_fuel.mp4` (51 s)
+- **Title:** The Spy Plane That Leaked Fuel on the Runway
+- **Related video:** Inside the SR-71 Blackbird (https://youtu.be/5xj9ngxY9xo)
+- **Description:** The SR-71 grew several inches in flight, so its panels fitted loosely on the ground, and it leaked fuel before takeoff. Full story on the channel. #SR71 #ColdWar #aviation
+
+### 6. 17 December: `s06_b59.mp4` (1 min 43 s)
+- **Title:** The Soviet Submarine That Almost Fired a Nuclear Torpedo
+- **Related video:** Cuban Missile Crisis (https://youtu.be/1JQPdkJsqYs)
+- **Description:** 27 October 1962. American warships dropped signalling charges over the Soviet submarine B-59, which carried a nuclear torpedo. According to later accounts from its crew, the captain ordered it made ready. Full story on the channel. #CubanMissileCrisis #ColdWar #history
+
+## What to track
+
+After each Short: views at 48 hours, **"Subscribers gained"** (Short's Analytics), and clicks on the related-video link. Send screenshots on 15 and 18 December. If a Short does well, its long video should get more views too.
