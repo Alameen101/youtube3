@@ -22,3 +22,12 @@ Downloaded from Wikimedia Commons as thumbnails (up to 1,920 px wide), the size 
 - watkins: Adm. James D. Watkins official photo, 1982. Part 04.
 - bastion_dia1986: Defense Intelligence Agency artwork of a Soviet ballistic missile submarine base, 1986. Part 02.
 - Not downloaded (Wikimedia rate limit): official portraits of Sam Nunn and Richard Lugar. Retry later; if still refused, part 05 uses a name card instead.
+
+## CIA document pages (media/docs)
+| File | Source | Licence | Page used |
+|---|---|---|---|
+| nie85_cover.jpg | NIE 11-3/8-84/85, 25 Apr 1985, "Soviet Capabilities for Strategic Nuclear Conflict Through the Mid-1990s", Volume I-Summary. Commons: https://commons.wikimedia.org/wiki/File:NIE_11-3_8-84_85,_25_Apr_85,_Soviet_Capabilities_for_Strategic_Nuclear_Conflict_Through_the_Mid-1990s_-_Volume_I-Summary.pdf (from the U.S. National Archives) | Public domain (CIA, U.S. government work) | PDF page 1 (cover), rendered at 300 dpi |
+| nie85_p48.jpg | same document | Public domain | PDF page 53 (printed page 48): the paragraph on Arctic bastions and the Typhoon "built especially for such wartime operations" |
+
+- On screen in part 01 (the cover's "CIA Historical Review Program, release as sanitized 1997" stamp, highlighted at "declassified") and part 04 (cover title, then page 48 with the paragraph highlighted).
+- The 1987 estimate (NIE 11-3/8-87W, Jul 1987) could not be downloaded yet (Wikimedia rate limit), so no 1987 page is shown; part 04 shows a painting with the typed line "1987 ESTIMATE" instead.

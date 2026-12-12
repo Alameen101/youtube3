@@ -69,3 +69,18 @@ def drone(dur, base=55.0):
 def place(buf, snd, t, gain):
     s = int(t * SR); e = min(len(buf), s + len(snd))
     if s < len(buf): buf[s:e] += snd[:e - s] * gain
+
+def slide(dur=0.45):
+    """a print or sheet of paper sliding onto the desk"""
+    n = int(SR * dur); t = np.arange(n) / SR
+    x = fast_lowpass(highpass(rng.normal(0, 1, n), 700), 4200)
+    e = np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 1.5
+    x = x * e; return x / (np.abs(x).max() + 1e-9)
+
+def marker(dur=2.0):
+    """a highlighter drawn across paper: soft, slightly rough"""
+    n = int(SR * dur); t = np.arange(n) / SR
+    x = fast_lowpass(highpass(rng.normal(0, 1, n), 1500), 6000)
+    strokes = 0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 1.6 * t))
+    e = np.minimum(1, t / 0.05) * np.minimum(1, (dur - t) / 0.08).clip(0)
+    x = x * strokes * e; return x / (np.abs(x).max() + 1e-9)
