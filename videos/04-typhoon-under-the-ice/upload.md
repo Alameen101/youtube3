@@ -15,10 +15,10 @@
 
 ## Thumbnail
 
-Order to use them in (change by hand; A/B testing isn't available on this channel yet):
-1. **First: `thumbnail/thumbnail_T4_photo_built_to_hide.jpg`** (real 1985 U.S. Navy photo, "BUILT TO HIDE / UNDER THE ICE"). It's ready now, it's a real photograph (the niche rewards that), and the words add what the title doesn't: the boat was designed for this.
-2. **If click-through rate is under about 2% after 48 hours with 1,000+ impressions:** switch to the best of T1–T3 from `thumbnail_prompts.md` (T1 "THE CIA WAS WATCHING" first).
-3. Spares: T2 and T3.
+All four made (12 Dec) and checked at phone size (320 px). Order to use them in (change by hand; A/B testing isn't available on this channel yet):
+1. **First: `thumbnail/thumbnail_T1_cia_was_watching.jpg`** ("THE CIA WAS WATCHING / 1980s", giant submarine under the ice, a small one following). The title says the Soviet plan; the thumbnail adds the other side, the CIA angle that makes this video different. Words readable at phone size.
+2. **If click-through rate is under about 2% after 48 hours with 1,000+ impressions:** switch to `thumbnail/thumbnail_T3_expected_8.jpg` ("EXPECTED 8"). Strong curiosity, but "ONLY 6 WERE BUILT" is too small to read on a phone, so the "8" carries it alone.
+3. Spares: `thumbnail/thumbnail_T2_built_to_hide.jpg` (most colourful, but "hide" repeats the title) and `thumbnail/thumbnail_T4_photo_built_to_hide.jpg` (real 1985 Navy photo, same words).
 
 ## Description (paste as is)
 
