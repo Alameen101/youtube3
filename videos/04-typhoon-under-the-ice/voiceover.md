@@ -194,3 +194,11 @@ The owner made three voices in ElevenLabs Voice Design with the prompt above (Vo
 Chosen: **Voice 1.2**: cleanest pauses, most even volume, clearest words on phone speakers, least hiss, and the same depth as the old voice (131 Hz vs 128–139). No glitches seen in the spectrograms.
 
 With this voice: **keep the speed at 1.0** (it is already slower than the old voice). At 132 words a minute the 1,600-word script runs about 12 minutes; check the length on part 01 and cut lines if needed to stay under 12.
+
+## Check of part 01 (cloned voice in AI33 Pro), 12 Dec 2026
+
+- 89.1 s for 215 words: 154 words a minute including pauses. Whole script at this pace: about 10.4 minutes of voice, about 11 minutes once the pauses are evened out. Under the 12-minute limit, no cuts needed.
+- All words present in order (forced alignment). Pauses longest at paragraph breaks (0.93 s after "North Pole"). "1986" read as "nineteen eighty-six"; "941" most likely "nine forty-one" (best alignment score); confirm by ear at 0:53.
+- Voice match with Voice 1.2: same tone balance (clarity and hiss bands within 0.3 dB). The clone is a little deeper (121 Hz vs 132 Hz) and a little steadier in pitch. Acceptable.
+- Technical: 128 kbps, peak -0.5 dBFS, no clipping, background -84 dB, -15 LUFS. Fine.
+- Settings for parts 02–06: same cloned voice, same settings as part 01.
