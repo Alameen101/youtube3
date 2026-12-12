@@ -1,5 +1,12 @@
 # Video 4: title, thumbnail, description and upload settings
 
+## Published
+
+- Link: https://youtu.be/lwoW_ABSsaE (uploaded 12 December 2026)
+- Thumbnail in use: `thumbnail/thumbnail_T1_cia_was_watching.jpg`
+- Checks to do from Studio screenshots: about 24 hours (13 December), 48 hours (14 December), 7 days (19 December).
+- Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T3 "EXPECTED 8"; 2% or more → keep; under 1,000 impressions → wait.
+
 ## File
 - `Typhoon - video 4 (final).mp4`: 11:36, 1920×1080, 30 fps, 384 MB, sound −14.7 LUFS (peak −1.8 dB).
 - Subtitles: `subtitles.en.srt` (169 captions, timed to the final edit). Chapters: `chapters.txt`.
