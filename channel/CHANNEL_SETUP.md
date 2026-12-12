@@ -83,3 +83,9 @@ From the brief: seven videos in the first 14 days, one every two days, mixing st
 ## 8. What to send me after each upload
 
 The 48-hour and 7-day numbers in `upload.md`: views, click-through rate, average view duration and average percentage viewed. They replace the brief's 20% watch assumption and decide whether to change title style or thumbnails at the sixth-upload checkpoint.
+
+## Status check, 12 December 2026 (owner's screenshots)
+- Feature eligibility: Standard **enabled**, Intermediate **enabled**, Advanced **eligible, not turned on**. No strikes or warnings shown.
+- Audience: channel set to "not made for kids" (correct).
+- Subscribers: 2.
+- Advanced features would unlock the Shorts "Related video" link (sends Shorts viewers to the long video). Turning them on needs Google's own verification inside Studio (video selfie, ID, or enough channel history). Only ever do this inside YouTube Studio, never send it to anyone else.
