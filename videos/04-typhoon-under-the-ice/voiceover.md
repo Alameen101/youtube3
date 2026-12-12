@@ -215,3 +215,9 @@ With this voice: **keep the speed at 1.0** (it is already slower than the old vo
 All four: same voice as part 01 (pitch 119–124 Hz, same tone balance), no clipping, background about -83 dB, -14 to -15 LUFS. Short joins of digital silence (11–16 ms) sit inside pauses; they will not be heard.
 
 Parts 01–05 total 9:59. With part 06 (192 words, about 1:18) the voice comes to about 11:15, about 11:30 with evened-out pauses. Under 12 minutes.
+
+## Check of part 06, 12 Dec 2026
+
+1:17, 202/202 words in order, 158 wpm, no clipping, -14 LUFS. Pitch a little higher than parts 02–05 (133 Hz against 119–124; the questions at the start are the highest). Same voice; owner to listen to the join from part 05 into part 06 and regenerate 06 only if it sounds different.
+
+All six parts: 11:16 of voice.
