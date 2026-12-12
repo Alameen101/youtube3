@@ -46,6 +46,12 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 - **Related video:** Cuban Missile Crisis (https://youtu.be/1JQPdkJsqYs)
 - **Description:** 27 October 1962. American warships dropped signalling charges over the Soviet submarine B-59, which carried a nuclear torpedo. According to later accounts from its crew, the captain ordered it made ready. Full story on the channel. #CubanMissileCrisis #ColdWar #history
 
+### 7. From video 4: `s07_under_this_ice.mp4` (61 s), made 12 December
+- **Title:** 3 U.S. Submarines Broke Through the Ice at the North Pole
+- **Related video:** The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice (https://youtu.be/lwoW_ABSsaE)
+- **Description:** 6 May 1986: USS Ray, USS Archerfish and USS Hawkbill surfaced together at the North Pole. They were practising for a war under the ice, against the largest submarine ever built. Full story on the channel. #ColdWar #submarine #history
+- Cut from the first minute of video 4 (the cold open, ending on the TYPHOON stamp). On-screen hook: WHAT WAS HIDING / UNDER THIS ICE.
+
 ## Status from Studio (12 December 2026, owner's screenshot)
 
 | Short | Published | Views |

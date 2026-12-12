@@ -16,6 +16,7 @@ VIDEOS = os.path.dirname(HERE)
 SOURCES = {
     'v2': (SCRATCH + 'SR-71 Blackbird - video 2 (final).mp4', VIDEOS + '/02-sr71-blackbird/subtitles.en.srt'),
     'v3': (SCRATCH + 'What Was Waiting in Cuba - video 3 (final).mp4', VIDEOS + '/03-cuba-invasion-what-if/subtitles.en.srt'),
+    'v4': (SCRATCH + 'build4/Typhoon - video 4 (final).mp4', VIDEOS + '/04-typhoon-under-the-ice/subtitles.en.srt'),
 }
 TAIL = 2.0          # end card length, seconds
 FG_Y = 640          # top of the 16:9 picture
@@ -34,6 +35,8 @@ SHORTS = [
      'THEY NEVER FOUND', 'THE WARHEADS'),
     ('s06_b59', 'v3', 'At the beginning of October, four', 'surrounded by American',
      'THE SUBMARINE THAT', 'ALMOST FIRED'),
+    ('s07_under_this_ice', 'v4', 'The sixth of May', 'NATO gave it another name',
+     'WHAT WAS HIDING', 'UNDER THIS ICE'),
 ]
 
 
