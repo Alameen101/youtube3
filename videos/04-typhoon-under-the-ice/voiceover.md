@@ -180,3 +180,17 @@ Male documentary narrator, around 50 years old, with a deep, warm baritone and a
 ```
 
 Preview text to use in Voice Design: the first four paragraphs of part 01.
+
+## Decision, 12 Dec 2026: new voice "Voice 1.2"
+
+The owner made three voices in ElevenLabs Voice Design with the prompt above (Voice 1.1, 1.2, 1.3, all reading the same preview text). Measured:
+
+| | Pace | Background noise | Loudness evenness (LRA) | Clarity band 2–4 kHz | Hiss above 10 kHz | Pitch |
+|---|---|---|---|---|---|---|
+| 1.1 | 135 wpm | -78 dB (faint room noise in pauses) | 3.5 LU | -15.9 dB | -22.4 dB | 127 Hz |
+| **1.2** | 132 wpm | **-87 dB (clean)** | **2.1 LU** | **-11.7 dB** | **-29.2 dB** | 131 Hz |
+| 1.3 | 128 wpm | -88 dB | 2.6 LU | -14.7 dB | -23.3 dB | 138 Hz |
+
+Chosen: **Voice 1.2**: cleanest pauses, most even volume, clearest words on phone speakers, least hiss, and the same depth as the old voice (131 Hz vs 128–139). No glitches seen in the spectrograms.
+
+With this voice: **keep the speed at 1.0** (it is already slower than the old voice). At 132 words a minute the 1,600-word script runs about 12 minutes; check the length on part 01 and cut lines if needed to stay under 12.
