@@ -6,6 +6,7 @@
 - Thumbnail in use: `thumbnail/thumbnail_T1_cia_was_watching.jpg`
 - Checks to do from Studio screenshots: about 24 hours (13 December), 48 hours (14 December), 7 days (19 December).
 - 12 Dec (content list, same day): Public, 1 view, no notices.
+- 12 Dec, 7:44 pm (~8 h): 2 views, 0.1 h watch time, 0 subscribers, **1 impression**, 0.0% CTR. Traffic: browse features 1, YouTube search 1. Same pattern as video 3 (YouTube not showing it); video 2 had 492 impressions at 12.5 h.
 - Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T3 "EXPECTED 8"; 2% or more → keep; under 1,000 impressions → wait.
 
 ## File
