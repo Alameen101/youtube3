@@ -202,3 +202,16 @@ With this voice: **keep the speed at 1.0** (it is already slower than the old vo
 - Voice match with Voice 1.2: same tone balance (clarity and hiss bands within 0.3 dB). The clone is a little deeper (121 Hz vs 132 Hz) and a little steadier in pitch. Acceptable.
 - Technical: 128 kbps, peak -0.5 dBFS, no clipping, background -84 dB, -15 LUFS. Fine.
 - Settings for parts 02–06: same cloned voice, same settings as part 01.
+
+## Check of parts 02–05, 12 Dec 2026
+
+| Part | Length | Pace | Words in order | Notes |
+|---|---|---|---|---|
+| 02 | 2:10 | 145 wpm | 313/313 | "G-I-U-K" read as letters; years right |
+| 03 | 1:59 | 148 wpm | 292/292 | Ends right after the last word "time" (no silence after it); the word decays normally, silence will be added in the edit |
+| 04 | 2:24 | 149 wpm | 356/356 | "four-oh-two" and all years right |
+| 05 | 1:56 | 147 wpm | 284/284 | All years right, incl. "two thousand five" and "twenty twenty-three" |
+
+All four: same voice as part 01 (pitch 119–124 Hz, same tone balance), no clipping, background about -83 dB, -14 to -15 LUFS. Short joins of digital silence (11–16 ms) sit inside pauses; they will not be heard.
+
+Parts 01–05 total 9:59. With part 06 (192 words, about 1:18) the voice comes to about 11:15, about 11:30 with evened-out pauses. Under 12 minutes.
