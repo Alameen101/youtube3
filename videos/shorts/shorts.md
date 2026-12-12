@@ -63,6 +63,18 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 
 Shorts 4–6 not in the list yet (not uploaded or scheduled). New dates, one a day: 4 on 13 Dec, 5 on 14 Dec, 6 on 15 Dec.
 
+## Related video links to add once Advanced features are on
+
+| Short | Related video |
+|---|---|
+| The SR-71 Didn't Dodge Missiles. It Outran Them. | Inside the SR-71 Blackbird: https://youtu.be/5xj9ngxY9xo |
+| What Kennedy's Generals Never Knew About Cuba | Cuban Missile Crisis: https://youtu.be/1JQPdkJsqYs |
+| The SR-71 Was Built With Soviet Titanium | Inside the SR-71 Blackbird: https://youtu.be/5xj9ngxY9xo |
+| 3 U.S. Submarines Broke Through the Ice at the North Pole | The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice: https://youtu.be/lwoW_ABSsaE |
+| The Nuclear Warheads U.S. Intelligence Never Found | Cuban Missile Crisis: https://youtu.be/1JQPdkJsqYs |
+| The Spy Plane That Leaked Fuel on the Runway | Inside the SR-71 Blackbird: https://youtu.be/5xj9ngxY9xo |
+| The Soviet Submarine That Almost Fired a Nuclear Torpedo | Cuban Missile Crisis: https://youtu.be/1JQPdkJsqYs |
+
 ## What to track
 
 After each Short: views at 48 hours, **"Subscribers gained"** (Short's Analytics), and clicks on the related-video link. Send screenshots on 15 and 18 December. If a Short does well, its long video should get more views too.

@@ -89,3 +89,4 @@ The 48-hour and 7-day numbers in `upload.md`: views, click-through rate, average
 - Audience: channel set to "not made for kids" (correct).
 - Subscribers: 2.
 - Advanced features would unlock the Shorts "Related video" link (sends Shorts viewers to the long video). Turning them on needs Google's own verification inside Studio (video selfie, ID, or enough channel history). Only ever do this inside YouTube Studio, never send it to anyone else.
+- 12 Dec, later: owner submitted **video verification** inside Studio. Advanced features now **Pending** ("usually takes 24 hours"). When enabled: add the Related video link to every Short (list in `videos/shorts/shorts.md`), and use "Test & compare" (A/B testing of titles and thumbnails) on videos 3 and 4.
