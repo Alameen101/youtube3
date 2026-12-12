@@ -1,0 +1,810 @@
+1
+00:00:00,490 --> 00:00:05,620
+Sixteen miles above the ground,
+the sky is a deep, dark blue, almost black.
+
+2
+00:00:05,640 --> 00:00:08,350
+Far below, you can see
+the curve of the Earth.
+
+3
+00:00:08,370 --> 00:00:12,050
+In the back seat of a long
+black jet, a warning comes on.
+
+4
+00:00:12,070 --> 00:00:14,940
+Somewhere down there, a missile
+has just been launched at it.
+
+5
+00:00:15,740 --> 00:00:17,500
+The crew does not dive.
+
+6
+00:00:17,520 --> 00:00:19,170
+They do not turn to fight.
+
+7
+00:00:19,190 --> 00:00:20,710
+They push the throttles forward.
+
+8
+00:00:21,510 --> 00:00:23,320
+That was the standard answer.
+
+9
+00:00:23,340 --> 00:00:27,630
+If a missile launch was detected,
+this aircraft did not try to dodge it.
+
+10
+00:00:27,650 --> 00:00:30,110
+It simply accelerated, and outran it.
+
+11
+00:00:30,910 --> 00:00:35,750
+The aircraft was the Lockheed SR-71,
+better known as the Blackbird.
+
+12
+00:00:35,770 --> 00:00:37,870
+Only thirty-two were ever built.
+
+13
+00:00:37,890 --> 00:00:40,450
+Not one of them was lost to enemy fire.
+
+14
+00:00:40,470 --> 00:00:43,190
+And more than sixty years
+after its first flight,
+
+15
+00:00:43,210 --> 00:00:46,270
+no jet that has ever gone into
+service has flown faster.
+
+16
+00:00:47,070 --> 00:00:51,970
+It flew so fast that its skin heated to
+around six hundred degrees Fahrenheit.
+
+17
+00:00:51,990 --> 00:00:54,590
+It leaked fuel while it sat on the runway.
+
+18
+00:00:54,610 --> 00:00:57,050
+Its crews dressed like astronauts.
+
+19
+00:00:57,070 --> 00:00:59,700
+And it was retired while
+nothing else could catch it.
+
+20
+00:01:00,500 --> 00:01:05,520
+This is the story of how the Blackbird was
+built, how it flew, and why it stopped.
+
+21
+00:01:12,890 --> 00:01:15,630
+In the 1950s, the United
+States badly wanted to
+
+22
+00:01:15,650 --> 00:01:18,710
+know what the Soviet Union
+was building, and where.
+
+23
+00:01:18,730 --> 00:01:23,430
+Its answer was a spy plane called the U-2,
+built by the Lockheed company.
+
+24
+00:01:23,450 --> 00:01:28,430
+The U-2 flew very high, but it flew
+slowly, below the speed of sound.
+
+25
+00:01:28,450 --> 00:01:30,790
+And the American Air
+Force already understood
+
+26
+00:01:30,810 --> 00:01:33,740
+that slow aircraft would
+not stay safe for long.
+
+27
+00:01:33,760 --> 00:01:37,750
+Soviet fighters were getting better,
+and so were surface-to-air missiles.
+
+28
+00:01:38,550 --> 00:01:42,680
+On the first of May, 1960,
+that danger became real.
+
+29
+00:01:42,700 --> 00:01:45,870
+A U-2 flown by Francis
+Gary Powers was shot down
+
+30
+00:01:45,890 --> 00:01:49,360
+by a surface-to-air missile
+over the Soviet Union.
+
+31
+00:01:49,380 --> 00:01:51,800
+Powers survived, and was captured.
+
+32
+00:01:51,820 --> 00:01:53,790
+Flying high was no longer enough.
+
+33
+00:01:54,730 --> 00:01:56,420
+The next answer would be speed.
+
+34
+00:01:57,220 --> 00:02:00,800
+Lockheed had a secretive design
+team known as the Skunk Works,
+
+35
+00:02:00,820 --> 00:02:04,360
+led by a gifted engineer named
+Clarence "Kelly" Johnson.
+
+36
+00:02:04,380 --> 00:02:06,610
+His team set out to build
+an aircraft fast enough,
+
+37
+00:02:06,630 --> 00:02:11,050
+and high enough, to avoid
+both fighters and missiles.
+
+38
+00:02:11,070 --> 00:02:14,360
+It would cruise at more than
+three times the speed of sound.
+
+39
+00:02:14,380 --> 00:02:19,010
+The first customer was the CIA,
+which was already flying the U-2.
+
+40
+00:02:19,030 --> 00:02:21,410
+The new aircraft was called the A-12.
+
+41
+00:02:22,210 --> 00:02:27,040
+The A-12 first flew in April
+1962, in great secrecy.
+
+42
+00:02:27,060 --> 00:02:28,590
+It had a single seat.
+
+43
+00:02:28,610 --> 00:02:32,260
+It needed years of work before it was
+ready, and the CIA flew its first
+
+44
+00:02:32,280 --> 00:02:37,700
+real mission with it on the thirty-first
+of May, 1967, over North Vietnam.
+
+45
+00:02:38,500 --> 00:02:43,270
+While the A-12 was still being tested,
+the Air Force ordered a version of its own,
+
+46
+00:02:43,290 --> 00:02:46,470
+with a second crew member to
+run the cameras and sensors.
+
+47
+00:02:46,490 --> 00:02:49,290
+That aircraft became the SR-71.
+
+48
+00:02:49,310 --> 00:02:55,600
+It first flew on the twenty-second of December,
+1964, and joined the Air Force in 1966.
+
+49
+00:02:56,400 --> 00:03:00,890
+Running two fleets of almost the same
+aircraft was extremely expensive.
+
+50
+00:03:00,910 --> 00:03:05,490
+In 1968, after only about a
+year of operational missions,
+
+51
+00:03:05,510 --> 00:03:10,720
+the CIA's A-12s were retired, and the
+Air Force's SR-71s took over their work.
+
+52
+00:03:13,535 --> 00:03:16,635
+To understand the Blackbird,
+you have to understand the heat.
+
+53
+00:03:17,435 --> 00:03:20,035
+At more than three times
+the speed of sound,
+
+54
+00:03:20,055 --> 00:03:22,805
+the air does not flow
+gently around an aircraft.
+
+55
+00:03:22,825 --> 00:03:26,815
+It is squeezed and rubbed against
+the skin, and the skin heats up.
+
+56
+00:03:26,835 --> 00:03:31,475
+On the Blackbird, outside surfaces reached
+around six hundred degrees Fahrenheit,
+
+57
+00:03:31,495 --> 00:03:34,345
+about three hundred and
+sixteen degrees Celsius.
+
+58
+00:03:34,365 --> 00:03:37,845
+That is hot enough to badly weaken
+an ordinary aluminium airframe.
+
+59
+00:03:38,645 --> 00:03:43,795
+So Kelly Johnson's team built it almost
+entirely of titanium and titanium alloys.
+
+60
+00:03:43,815 --> 00:03:47,205
+Titanium keeps its strength at
+temperatures that would ruin aluminium.
+
+61
+00:03:48,005 --> 00:03:51,005
+There is an irony in where
+some of that metal came from.
+
+62
+00:03:51,025 --> 00:03:55,075
+Ben Rich, who later ran the Skunk Works,
+wrote in his memoir that the
+
+63
+00:03:55,095 --> 00:03:59,075
+metal was bought quietly, through
+third parties and dummy companies,
+
+64
+00:03:59,095 --> 00:04:02,915
+from one of the world's leading
+exporters of titanium: the Soviet Union.
+
+65
+00:04:03,715 --> 00:04:05,325
+The heat did something else.
+
+66
+00:04:05,345 --> 00:04:09,725
+Metal grows when it gets hot, and the
+Blackbird grew by several inches in flight.
+
+67
+00:04:09,745 --> 00:04:11,665
+So its panels were made to
+fit loosely on the ground,
+
+68
+00:04:11,685 --> 00:04:15,835
+and only came together properly
+once the airframe had heated up.
+
+69
+00:04:15,855 --> 00:04:18,955
+The result was one of the
+strangest sights in aviation.
+
+70
+00:04:18,975 --> 00:04:23,625
+On the ground, before takeoff, the world's
+most advanced spy plane leaked fuel.
+
+71
+00:04:24,425 --> 00:04:26,325
+The same thing happened in the air.
+
+72
+00:04:26,345 --> 00:04:30,125
+A typical mission needed several
+refuellings from a tanker aircraft.
+
+73
+00:04:30,145 --> 00:04:32,925
+Each time, the crew had to slow
+down below the speed of sound and
+
+74
+00:04:32,945 --> 00:04:37,455
+drop to the tanker's height,
+around twenty to thirty thousand feet.
+
+75
+00:04:37,475 --> 00:04:39,865
+As the jet slowed, it cooled.
+
+76
+00:04:39,885 --> 00:04:43,425
+The panels over its fuel tanks
+shrank, and fuel streamed out
+
+77
+00:04:43,445 --> 00:04:46,745
+behind it in a trail of vapour
+while the tanker filled it up.
+
+78
+00:04:46,765 --> 00:04:49,935
+Then the crew disconnected,
+lit the afterburners again,
+
+79
+00:04:49,955 --> 00:04:51,515
+and climbed back up to cruising height.
+
+80
+00:04:52,315 --> 00:04:54,255
+Even its shape was unusual.
+
+81
+00:04:54,275 --> 00:04:59,265
+Sharp edges ran along both sides of the body,
+and its two tail fins leaned inwards.
+
+82
+00:04:59,285 --> 00:05:02,465
+Those fins were made of a composite
+material rather than metal.
+
+83
+00:05:02,485 --> 00:05:05,335
+All of this was meant to make
+it harder to see on radar.
+
+84
+00:05:05,355 --> 00:05:09,485
+For an aircraft more than a hundred feet long,
+it was an early step towards stealth.
+
+85
+00:05:12,299 --> 00:05:15,859
+Two Pratt and Whitney J58
+engines drove the Blackbird.
+
+86
+00:05:15,879 --> 00:05:17,619
+They had a very hard job.
+
+87
+00:05:17,639 --> 00:05:19,869
+They had to work from the
+moment of takeoff all the way
+
+88
+00:05:19,889 --> 00:05:22,259
+up to more than two thousand
+two hundred miles an hour.
+
+89
+00:05:23,059 --> 00:05:27,259
+At those speeds, the air arrives far
+too fast for an engine to swallow it.
+
+90
+00:05:27,279 --> 00:05:31,309
+So in front of each engine sat a
+large pointed cone, called a spike.
+
+91
+00:05:31,329 --> 00:05:35,379
+As the aircraft accelerated,
+the spike moved, to keep the shock waves in
+
+92
+00:05:35,399 --> 00:05:39,519
+exactly the right place and slow the
+air down before it reached the engine.
+
+93
+00:05:40,319 --> 00:05:42,609
+When it worked, it was brilliant.
+
+94
+00:05:42,629 --> 00:05:45,789
+When it did not,
+the crew knew all about it.
+
+95
+00:05:45,809 --> 00:05:49,659
+If a shock wave slipped out of place,
+the inlet would "unstart".
+
+96
+00:05:49,679 --> 00:05:53,879
+The airflow to that engine collapsed,
+its afterburner would often go out,
+
+97
+00:05:53,899 --> 00:05:56,719
+and the aircraft would swing
+violently towards that side.
+
+98
+00:05:57,519 --> 00:05:59,939
+Here is something that
+surprises most people.
+
+99
+00:05:59,959 --> 00:06:04,269
+At cruising speed, the engines
+burned in afterburner all the time.
+
+100
+00:06:04,289 --> 00:06:05,829
+That sounds wasteful.
+
+101
+00:06:05,849 --> 00:06:08,939
+But the Blackbird actually
+got its best fuel economy
+
+102
+00:06:08,959 --> 00:06:11,399
+at more than three times
+the speed of sound.
+
+103
+00:06:11,419 --> 00:06:12,739
+It was built to live up there.
+
+104
+00:06:13,539 --> 00:06:14,939
+Two people flew it.
+
+105
+00:06:14,959 --> 00:06:16,739
+In the front sat the pilot.
+
+106
+00:06:16,759 --> 00:06:20,409
+Behind the pilot sat the
+reconnaissance systems officer,
+
+107
+00:06:20,429 --> 00:06:23,659
+the RSO, who navigated
+and ran the sensors.
+
+108
+00:06:23,679 --> 00:06:27,569
+Both wore full pressure suits,
+like those worn by astronauts,
+
+109
+00:06:27,589 --> 00:06:31,949
+to protect them if the cabin suddenly lost
+pressure at eighty-five thousand feet.
+
+110
+00:06:32,749 --> 00:06:34,939
+And the RSO had a lot to run.
+
+111
+00:06:34,959 --> 00:06:36,739
+High-resolution cameras.
+
+112
+00:06:36,759 --> 00:06:38,889
+A radar that looked out to the side.
+
+113
+00:06:38,909 --> 00:06:43,029
+Equipment to record the signals given
+off by enemy radars and communications.
+
+114
+00:06:43,749 --> 00:06:47,269
+And jamming systems, to confuse
+the radars that guided missiles.
+
+115
+00:06:48,069 --> 00:06:51,329
+But the Blackbird's real protection
+was simpler than any of that.
+
+116
+00:06:51,349 --> 00:06:53,439
+It was speed, and height.
+
+117
+00:06:53,459 --> 00:06:58,239
+It could cruise at Mach three point two,
+more than sixteen miles above the Earth.
+
+118
+00:06:58,259 --> 00:07:01,809
+And when a missile was launched,
+the crew did not need to out-think it.
+
+119
+00:07:01,829 --> 00:07:03,359
+They only needed to outrun it.
+
+120
+00:07:06,229 --> 00:07:10,429
+In March 1968, the first SR-71s
+arrived at Kadena Air Base,
+
+121
+00:07:10,449 --> 00:07:13,519
+on the Japanese island of Okinawa.
+
+122
+00:07:13,539 --> 00:07:16,159
+From there, they flew
+reconnaissance missions over
+
+123
+00:07:16,179 --> 00:07:18,659
+North Vietnam and Laos
+during the Vietnam War.
+
+124
+00:07:19,459 --> 00:07:24,019
+Over Vietnam, the Blackbird met exactly
+the threat it had been designed for.
+
+125
+00:07:24,039 --> 00:07:26,469
+Surface-to-air missiles were fired at it.
+
+126
+00:07:26,489 --> 00:07:27,689
+None of them hit.
+
+127
+00:07:27,709 --> 00:07:29,369
+It was the same story for
+the rest of its career:
+
+128
+00:07:29,389 --> 00:07:33,159
+not one Blackbird was ever
+brought down by an enemy.
+
+129
+00:07:33,959 --> 00:07:36,819
+For the next two decades,
+the Blackbird went wherever
+
+130
+00:07:36,839 --> 00:07:40,369
+the United States needed a fast,
+close look at a crisis.
+
+131
+00:07:40,389 --> 00:07:45,569
+In April 1986, after American
+aircraft struck targets in Libya,
+
+132
+00:07:45,589 --> 00:07:48,819
+SR-71s flew over the country
+to photograph the results.
+
+133
+00:07:49,619 --> 00:07:52,029
+Its records came almost by the way.
+
+134
+00:07:52,049 --> 00:07:55,369
+A Blackbird set world records
+for speed and for altitude in
+
+135
+00:07:55,389 --> 00:07:59,229
+sustained flight, at more than
+eighty-five thousand feet.
+
+136
+00:07:59,249 --> 00:08:01,099
+They still stand today.
+
+137
+00:08:01,119 --> 00:08:04,609
+No other jet built to go into
+service has flown faster or higher.
+
+138
+00:08:05,409 --> 00:08:07,819
+And yet it was never cheap to keep flying.
+
+139
+00:08:07,839 --> 00:08:10,749
+It needed its own specially
+modified tankers,
+
+140
+00:08:10,769 --> 00:08:14,199
+crews in pressure suits,
+and a great deal of care on the ground.
+
+141
+00:08:14,219 --> 00:08:16,869
+By the late 1980s, people
+in Washington were asking
+
+142
+00:08:16,889 --> 00:08:19,269
+whether the Blackbird was
+still worth the money.
+
+143
+00:08:21,921 --> 00:08:25,831
+By the late 1980s, satellites in
+orbit could watch large parts
+
+144
+00:08:25,851 --> 00:08:29,431
+of the world, and air defences
+on the ground were improving.
+
+145
+00:08:29,451 --> 00:08:31,911
+The Blackbird was expensive to fly.
+
+146
+00:08:31,931 --> 00:08:35,301
+In January 1990, the Air
+Force stopped flying it.
+
+147
+00:08:36,101 --> 00:08:38,321
+But one Blackbird had
+one more trip to make.
+
+148
+00:08:39,131 --> 00:08:42,551
+On the sixth of March, 1990,
+an SR-71 took off from
+
+149
+00:08:42,571 --> 00:08:45,641
+California for the last
+flight of its service career.
+
+150
+00:08:46,261 --> 00:08:49,031
+In the front seat was
+Lieutenant Colonel Ed Yeilding.
+
+151
+00:08:49,051 --> 00:08:53,191
+Behind him was his RSO,
+Lieutenant Colonel Joseph Vida.
+
+152
+00:08:53,211 --> 00:08:56,301
+They flew from Los Angeles to
+Washington, D.C., in one hour,
+
+153
+00:08:56,321 --> 00:09:01,141
+four minutes and twenty seconds,
+setting new speed records on the way.
+
+154
+00:09:01,161 --> 00:09:03,991
+They landed at Dulles International
+Airport, and handed the
+
+155
+00:09:04,011 --> 00:09:07,621
+aircraft over to the Smithsonian's
+National Air and Space Museum.
+
+156
+00:09:07,641 --> 00:09:08,671
+It is still there today.
+
+157
+00:09:09,471 --> 00:09:11,141
+That was not quite the end.
+
+158
+00:09:11,161 --> 00:09:15,551
+In 1995, Congress brought a few
+Blackbirds back into service.
+
+159
+00:09:15,571 --> 00:09:19,881
+Arguments over money continued, and a few
+years later they were retired for good.
+
+160
+00:09:19,901 --> 00:09:24,171
+NASA kept flying Blackbirds for
+high-speed research until 1999.
+
+161
+00:09:24,971 --> 00:09:27,611
+Today, the Blackbird's
+work is done by satellites
+
+162
+00:09:27,631 --> 00:09:30,421
+and by drones, and nobody
+has to sit inside them.
+
+163
+00:09:31,221 --> 00:09:33,561
+But think about what the Blackbird was.
+
+164
+00:09:33,581 --> 00:09:35,711
+It was designed more than sixty years ago.
+
+165
+00:09:36,311 --> 00:09:41,261
+It was made from metal bought, by one account,
+from the country it was built to watch.
+
+166
+00:09:41,281 --> 00:09:43,801
+It leaked on the ground,
+and only came together
+
+167
+00:09:43,821 --> 00:09:47,301
+properly at more than three
+times the speed of sound.
+
+168
+00:09:47,321 --> 00:09:48,851
+Thirty-two were built.
+
+169
+00:09:48,871 --> 00:09:50,961
+None was lost to enemy fire.
+
+170
+00:09:50,981 --> 00:09:54,001
+And it answered every missile
+fired at it in the same way.
+
+171
+00:09:54,801 --> 00:09:55,741
+It went faster.
+

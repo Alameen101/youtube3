@@ -1,0 +1,57 @@
+VIDEO 2 - PART 02: WHY SPEED, 1955 TO 1968  (18 images)
+Make each image in 16:9. Save it with the name shown, for example 02_001.png.
+Copy only the prompt text under each name.
+
+02_001   (line: "In the 1950s, the United States badly wanted...")
+A 1950s intelligence office, men in shirts and ties leaning over large black-and-white aerial photographs on a light table, magnifying glasses in hand, faces in shadow. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_002   (line: "Its answer was a spy plane called the U-2...")
+A slender grey high-altitude spy plane with very long, thin straight wings, like a jet-powered glider, no markings, flying very high above a sea of white clouds in morning light. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_003   (line: "Soviet fighters were getting better...")
+A row of silver swept-wing 1950s jet fighters parked on a snowy airfield in a pine forest, no markings, grey winter sky. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_004   (line: "and so were surface-to-air missiles...")
+A long slender missile on a launch rail in a forest clearing, a radar dish beside it, 1960, soldiers in greatcoats seen small in the distance, no markings. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_005   (line: "On the first of May, 1960...")
+A slender grey high-altitude spy plane with very long, thin straight wings, like a jet-powered glider, no markings, very high over a wide spring landscape of forests and plains, a thin smoke trail rising toward it from far below. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_006   (line: "Powers survived, and was captured....")
+A white parachute lying crumpled in a spring field near a small village of wooden houses, villagers walking toward it in the distance. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_007   (line: "Flying high was no longer enough....")
+A pilot's helmet resting on a desk under a lamp in a dark office, an open map beside it, quiet and somber. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_008   (line: "The next answer would be speed....")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, seen as a dark silhouette streaking across a bright pale sky, motion blur behind it. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_009   (line: "Lockheed had a secretive design team...")
+A plain windowless hangar in the California desert in the late 1950s, a few parked cars, a guard at the closed door, heat haze. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_010   (line: "led by a gifted engineer...")
+An engineer in a white shirt and tie seen from behind at a drafting table covered with large aircraft drawings, a slide rule and pencils, late 1950s office. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_011   (line: "His team set out to build an aircraft fast enough...")
+Engineers gathered around drafting tables with drawings of a long, flat, pointed aircraft seen from above, cigarette smoke and desk lamps, late 1950s. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_012   (line: "The first customer was the CIA...")
+Two hands, one signing a document and one holding it steady, on a dark wooden desk in a 1950s government office, a fountain pen, blank paper, no readable writing. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_013   (line: "The A-12 first flew in April 1962...")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, with a single cockpit, taking off from a remote dry lake-bed airstrip in the Nevada desert at dawn, bare mountains behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_014   (line: "It needed years of work before it was ready...")
+Mechanics in overalls working on a huge jet engine in a bright hangar, tools and ladders around it, early 1960s. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_015   (line: "and the CIA flew its first real mission...")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, very high above green jungle-covered mountains and winding rivers in Southeast Asia, clouds below. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_016   (line: "While the A-12 was still being tested...")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, with two separate cockpits one behind the other, parked in a hangar, a crew ladder against its side. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_017   (line: "It first flew on the twenty-second of December, 1964...")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, lifting off from a desert runway on a clear winter morning, a small group of engineers watching from beside the runway. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_018   (line: "In 1968, after only about a year...")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, being slowly towed into a dark hangar by a small tractor, the big doors half closed. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

@@ -1,0 +1,38 @@
+VIDEO 2 THUMBNAIL: PROMPTS FOR CHATGPT (picture and words together)
+
+Paste one prompt into ChatGPT. If a letter comes out wrong, reply: "Fix the text so it reads exactly: IT OUTRAN MISSILES / SR-71 BLACKBIRD. Change nothing else."
+
+
+THUMBNAIL 1: Outrunning the missile (recommended)
+
+Make a YouTube thumbnail, 16:9, 1280x720. A long, flat, matte-black Cold War spy plane, the Lockheed SR-71 Blackbird: very long thin body with a sharply pointed nose, sharp ridged edges running along both sides of the body, thin delta wings, two large round engines set far apart in the wings, each with a pointed cone at the front, and two black tail fins standing on top of the engines, leaning inwards. No markings. It races from left to right across the lower right of the frame at the edge of space, two bright orange afterburner flames behind it. Far below and behind it, a white missile smoke trail curves up and falls short. The curve of the blue Earth at the bottom, the sky deep blue fading to black at the top. High contrast, cinematic, painted illustration style.
+Text at the top of the image, in the dark sky, not covering the aircraft:
+Line 1, very large, heavy bold sans-serif capitals in cream white with a dark drop shadow: IT OUTRAN MISSILES
+Line 2, smaller, bold capitals in warm gold, centred under line 1: SR-71 BLACKBIRD
+No other words, numbers or logos anywhere in the image.
+
+
+THUMBNAIL 2: Glowing with heat
+
+Make a YouTube thumbnail, 16:9, 1280x720. Close-up, front three-quarter view of a long, flat, matte-black Cold War spy plane, the Lockheed SR-71 Blackbird, with a sharply pointed nose, sharp ridged edges along both sides, thin delta wings and two large engines with pointed cones at the front. No markings. It flies at the edge of space, the edges of its nose and wings glowing hot orange, heat haze shimmering around it, a deep dark-blue sky behind. The aircraft fills the right two-thirds of the frame; the left third is plain dark sky. High contrast, cinematic, painted illustration style.
+Text in the empty left third, stacked, not covering the aircraft:
+Line 1, very large, heavy bold sans-serif capitals in cream white with a dark drop shadow: 600°F
+Line 2, smaller, bold capitals in warm gold: AT MACH 3
+No other words, numbers or logos anywhere in the image.
+
+
+THUMBNAIL 3: Too fast to catch
+
+Make a YouTube thumbnail, 16:9, 1280x720. Seen from below and behind: several white missile smoke trails rising from a dark landscape and curving away, all falling short, while far above them a long, flat, matte-black spy plane, the Lockheed SR-71 Blackbird, with a sharply pointed nose and two black tail fins leaning inwards, streaks away with two bright orange afterburner flames. No markings. The jet sits in the upper right of the frame; the left third is clear dark sky. High contrast, cinematic, painted illustration style.
+Text in the empty left side, stacked, not covering the aircraft:
+Line 1, very large, heavy bold sans-serif capitals in cream white with a dark drop shadow: NOTHING
+Line 2, very large, same style: CAUGHT IT
+Line 3, smaller, bold capitals in warm gold: SR-71
+No other words, numbers or logos anywhere in the image.
+
+
+CHECK BEFORE USING
+- The words are spelled exactly right.
+- The jet has the long, thin, flat body with ridged edges, and the two tail fins sit on the engines (not a normal fighter).
+- No flags, insignia or extra words.
+- Every claim is in the video: it outran missiles (Parts 1, 4 and 5), 600 °F at Mach 3 (Parts 1 and 3), none lost to enemy fire (Parts 1, 5 and 6).
