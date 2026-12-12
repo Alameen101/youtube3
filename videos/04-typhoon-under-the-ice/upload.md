@@ -5,6 +5,7 @@
 - Link: https://youtu.be/lwoW_ABSsaE (uploaded 12 December 2026)
 - Thumbnail in use: `thumbnail/thumbnail_T1_cia_was_watching.jpg`
 - Checks to do from Studio screenshots: about 24 hours (13 December), 48 hours (14 December), 7 days (19 December).
+- 12 Dec (content list, same day): Public, 1 view, no notices.
 - Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T3 "EXPECTED 8"; 2% or more → keep; under 1,000 impressions → wait.
 
 ## File

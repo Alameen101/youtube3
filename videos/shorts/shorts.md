@@ -46,6 +46,16 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 - **Related video:** Cuban Missile Crisis (https://youtu.be/1JQPdkJsqYs)
 - **Description:** 27 October 1962. American warships dropped signalling charges over the Soviet submarine B-59, which carried a nuclear torpedo. According to later accounts from its crew, the captain ordered it made ready. Full story on the channel. #CubanMissileCrisis #ColdWar #history
 
+## Status from Studio (12 December 2026, owner's screenshot)
+
+| Short | Published | Views |
+|---|---|---|
+| 1. The SR-71 Didn't Dodge Missiles. It Outran Them. | 11 Dec | 29 |
+| 2. What Kennedy's Generals Never Knew About Cuba | 11 Dec | 309 |
+| 3. The SR-71 Was Built With Soviet Titanium | 12 Dec | 249 |
+
+Shorts 4–6 not in the list yet (not uploaded or scheduled). New dates, one a day: 4 on 13 Dec, 5 on 14 Dec, 6 on 15 Dec.
+
 ## What to track
 
 After each Short: views at 48 hours, **"Subscribers gained"** (Short's Analytics), and clicks on the related-video link. Send screenshots on 15 and 18 December. If a Short does well, its long video should get more views too.
