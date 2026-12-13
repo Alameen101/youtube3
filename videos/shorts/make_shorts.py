@@ -20,6 +20,8 @@ SOURCES = {
 }
 TAIL = 3.0          # end card length, seconds
 FG_Y = 640          # top of the 16:9 picture
+# cut a Short earlier than usual (source time, seconds) so the end card doesn't freeze on a crossfade
+END_AT = {'s03_leaked_fuel': 291.6}
 
 # id, source, first caption (starts with), last caption (starts with), title line 1, title line 2,
 # optional end-card question (the half of the story the Short leaves out)
@@ -103,6 +105,7 @@ def build(sid, src, first, last, t1, t2, *rest):
     start = max(subs[i0][0] - 0.25, 0)
     nxt = subs[i1 + 1][0] if i1 + 1 < len(subs) else subs[i1][1] + 1
     end = min(subs[i1][1] + 0.45, nxt - 0.1)
+    end = min(end, END_AT.get(sid, end))
     dur = end - start
     ass = [
         '[Script Info]', 'ScriptType: v4.00+', 'PlayResX: 1080', 'PlayResY: 1920', 'WrapStyle: 0', '',
