@@ -1,0 +1,27 @@
+VIDEO 5 - PART 06: SEVENTY YEARS  (8 images)
+Make each image in 16:9. Save it with the name shown, for example 06_001.png.
+Copy only the prompt text under each name.
+
+06_001   (line: "the United States and Canada joined their air defences...")
+Two late-1950s air force officers in American and Canadian uniforms studying a large wall map of North America together, seen from behind, an operations room around them. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_002   (line: "NORAD sent updates on Santa's position to radio stations...")
+A 1960s radio studio at night, a large microphone, a turntable with a vinyl record, a disc jockey seen from behind in headphones, a small Christmas tree on the desk. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_003   (line: "short films for television...")
+A 1970s radar operator in a dark room watching a round green radar scope with a single bright moving dot, seen from behind, the glow on his shoulders. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_004   (line: "fighter jets flying out to escort him...")
+Two 1970s fighter jets with no markings flying over a snowy northern forest at night under a full moon, wingtip lights glowing. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_005   (line: "Today, there are apps, social media...")
+A modern smartphone lying on a wooden table beside a lit Christmas tree, its screen glowing with a soft blue globe, no text on the screen, a mug of cocoa beside it. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_006   (line: "he received letters from people all over the world...")
+An old man's writing desk covered with envelopes and letters from many countries, colourful stamps, a reading lamp, an old Air Force cap on the shelf, the writing unreadable. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_007   (line: "The Soviet Union is gone. The bombers it built never came over the Pole....")
+An empty snow-covered Arctic airfield at dawn, an old radar tower standing alone, pale pink light on the snow, silence. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_008   (line: "once a year, it still makes room for a sleigh...")
+Snowy mountains on a clear Christmas Eve night, a radar dome glowing softly on a ridge, stars and faint northern lights over the peaks, a quiet town's lights in the valley below. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

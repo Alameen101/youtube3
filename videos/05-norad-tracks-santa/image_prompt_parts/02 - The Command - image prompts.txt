@@ -1,0 +1,27 @@
+VIDEO 5 - PART 02: THE COMMAND  (8 images)
+Make each image in 16:9. Save it with the name shown, for example 02_001.png.
+Copy only the prompt text under each name.
+
+02_001   (line: "Colorado Springs, 1955....")
+A small American city at the foot of snowy mountains on a winter night in 1955, streetlights, 1950s cars on a snowy street, the mountains pale under the moon. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_002   (line: "building long-range bombers...")
+Large 1950s long-range jet bombers with swept wings, silver with no markings, parked in a row on a snowy airfield at dusk, under a heavy grey sky. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_003   (line: "over the top of the world, across the North Pole...")
+An old 1950s desk globe tilted to show the North Pole and the Arctic from above, on a dark wooden desk, a lamp lighting the white polar cap. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_004   (line: "the Continental Air Defense Command...")
+A 1950s air defence operations centre, officers in US Air Force uniforms at long consoles with round radar screens, a balcony above, dim blue light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_005   (line: "a map of North America on a huge sheet of plexiglass...")
+A huge transparent plexiglass plotting board showing an outline map of North America, airmen standing behind it marking positions with grease pencils, glowing edges, seen from the room in front. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_006   (line: "Some of their numbers are unlisted...")
+A row of black 1950s desk telephones and one red telephone on a long operations desk, a duty log book and a coffee cup beside them. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_007   (line: "Colonel Harry Shoup...")
+A 1950s US Air Force colonel in a service uniform standing in an operations room, seen from behind, looking up at the big plotting board. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_008   (line: "one of those phones rang...")
+Close view of a red 1950s telephone ringing on a steel desk, the receiver trembling slightly, a hand reaching toward it from the edge of the frame. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
