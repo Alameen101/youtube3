@@ -81,3 +81,50 @@ Then: back-test against the brief's rules, check the top candidate's CIA documen
 - [CIA reading room, "Bonanza or Bust?" (1976)](https://www.cia.gov/readingroom/node/2070693)
 - [Wikipedia, Defection of Viktor Belenko](https://en.wikipedia.org/wiki/Defection_of_Viktor_Belenko)
 - Wikipedia pageviews: wikimedia.org REST API, per-article daily user views, 1 December 2025 to 12 December 2026
+
+## Update 1: the holiday season (owner's idea, 13 December 2026)
+
+The owner asked for a story tied to the holiday season, because people search more for these in December. Measured the same way (Wikipedia daily readers; "Feb–Oct" is the normal level, "15–31 Dec 2025" is last Christmas):
+
+| Article | Normal (Feb–Oct 2026) | 15–31 Dec 2025 | Jump | Peak last season | Fit |
+|---|---|---|---|---|---|
+| **NORAD Tracks Santa** | 56 | **5,826** | **×105** | **43,727 on 24 Dec** | **Cold War origin (1955 air-defence command); no violence** |
+| Christmas truce | 510 | 6,102 | ×12 | 24,257 on 25 Dec | First World War: outside the channel's scope |
+| Operation Linebacker II | 299 | 641 | ×2.1 | 1,289 on 18 Dec | Vietnam bombing: combat, casualties |
+| Battle of the Bulge | 3,095 | 5,883 | ×1.9 | 11,022 on 16 Dec | Mass-casualty battle: avoid list |
+| Gail Halvorsen (Berlin "Candy Bomber") | 99 | 126 | ×1.3 | 237 on 25 Dec | Small |
+| Soviet–Afghan War | 2,748 | 3,153 | ×1.1 | 3,921 on 3 Jan | War |
+| Berlin Blockade | 670 | 557 | ×0.8 | – | No December jump |
+| Apollo 8 | 1,315 | 994 | ×0.8 | 1,670 on 24 Dec | No December jump |
+
+Not measured (rate limit): Operation Christmas Drop, Earthrise, Siege of Bastogne, Arcadia Conference, Dissolution of the Soviet Union.
+
+**NORAD Tracks Santa is the clearest seasonal signal in the data by far.** Interest is already rising (438 a day so far this December, eight times normal) and peaks on 24 December.
+
+### Why it fits the channel
+
+- It began inside the **Continental Air Defense Command (CONAD)** in Colorado in 1955, a Cold War command whose job was to spot Soviet bombers coming over the Pole. It's the same "declassified file" world as videos 2 and 4, told from the other end.
+- **There's a real-records angle:** the popular version (a misprinted Sears ad, a call on Christmas Eve, a red phone) is disputed. Fact-checkers disagree on misprint versus misdial and on the date (30 November, 3 December or 24 December 1955 in different accounts). Contemporary 1955 wire stories exist (International News Service, 1 December 1955; Associated Press, 23 December 1955). The video can tell what the records actually show: "the real story", which fits the channel's style and its rule against invented quotes.
+- **Family-friendly, no violence**, which suits a December audience and advertisers.
+- **Real archive pictures:** the US National Archives has vintage NORAD Santa-tracking film (The Unwritten Record blog, 2015); US Air Force, National Guard and Smithsonian Air and Space pages cover the history. US government material is public domain (to verify per item).
+
+### Competition (web search)
+
+Many articles every December (Smithsonian, Military Times, ABC7, Fortune, Snopes, Gizmodo, Mental Floss); PBS NewsHour has a 3-minute clip and StoryCorps a short with Shoup's children. Web search found no full documentary that sets the legend against the 1955 records. YouTube's own numbers aren't measured (no Studio screenshot or API key).
+
+### Timing
+
+To catch the rise, the long video should be live by **19–20 December**, with Shorts from it on 21–24 December. That means script on 14 December, voice and Flow images on 15–16 December, edit on 17–18 December. Length 8–10 minutes.
+
+### Sources (update 1)
+
+- Wikipedia pageviews: wikimedia.org REST API, daily user views, 1 November 2025 to 12 December 2026
+- [Smithsonian National Air and Space Museum, "Why NORAD tracks Santa"](https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa)
+- [Military Times, "The real story of how NORAD began tracking Santa Claus" (24 December 2025)](https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/)
+- [National Guard, "Santa tracking all began as a newspaper ad error"](https://www.nationalguard.mil/News/Article-View/Article/1718698/santa-tracking-all-began-as-a-newspaper-ad-error/)
+- [National Archives, The Unwritten Record, "Vintage footage reveals how NORAD tracks Santa" (2015)](https://unwritten-record.blogs.archives.gov/2015/12/22/vintage-footage-shows-how-norad-tracks-santa/)
+- [Gizmodo, "How the U.S. military turned Santa Claus into a Cold War…"](https://gizmodo.com/how-the-u-s-military-turned-santa-claus-into-a-cold-wa-1664149776)
+- [Fortune, "NORAD's Santa tracker… started as a morale booster during the Cold War" (2024)](https://fortune.com/2024/12/24/norad-santa-tracker-history-cold-war/)
+- [Snopes, NORAD Santa](https://www.snopes.com/holidays/christmas/santa/norad.asp)
+- [VA News, "Harry Shoup, the Santa Colonel"](https://news.va.gov/98635/harry-shoup-the-santa-colonel/)
+- [PBS NewsHour, origins of NORAD's Santa tracker (2024)](https://www.pbs.org/newshour/show/on-christmas-eve-a-special-look-at-the-origins-of-norads-santa-tracker)
