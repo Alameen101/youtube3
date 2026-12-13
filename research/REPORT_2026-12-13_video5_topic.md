@@ -184,3 +184,18 @@ Tested against the rules in `CHANNEL_BRIEF.md`, the owner's standing rules and o
 - [Global News, NORAD's Santa tracker began in the Cold War](https://globalnews.ca/news/10932831/santa-claus-norad-tracker-history/)
 - [Mental Floss, how did NORAD start tracking Santa](https://www.mentalfloss.com/article/60770/how-did-norad-start-tracking-santa)
 - [National Guard, NORAD continues the 60-year tradition](https://www.nationalguard.mil/News/Article-View/Article/634038/norad-continues-the-60-year-tradition-of-tracking-santa)
+
+## Update 3: YouTube search screenshots (owner, 13 December 2026, evening)
+
+Four searches with a search tool's filters (Videos, any date, channels under 10K subscribers, outlier score shown): "NORAD Santa history", "NORAD Santa Cold War", "how NORAD started tracking Santa", and a fourth (Santa tracker history).
+
+**What's there:**
+- **NORAD's own channels** (NORADTracksSanta 33.9K, NORAD Tracks Santa 60.7K): yearly promos and clips, many old and big (3.8M "NORAD Tracks Santa in 2010", 1.2M, 892K, 696K). "History of NORAD Tracks Santa" (3:12) has 37K, 2x, 5 years ago.
+- **Local news clips** (KY3 11K, WTWO 13K, News10NBC 6.8K, KVOA 9.8K), 1–3 minutes.
+- **Small "history of the tracker" compilations that break out:** "History of Google Santa Tracker (2004–2023)" **97x, 94K** (3.32K subscribers); "History of Google Santa Tracker (2004–2026)" 9x, 16K; "Evolution of NORAD Tracks Santa Videos (1998–2023)" 6x, 12K; "NORAD Santa Tracker 2026" 6x, 10K, 1 month old; "The History of NORAD Santa Tracker (1948–2022)" 17K (1K subscribers).
+- **Other Christmas-history videos doing well now:** HatHistorian "A History of the Santa Hat", 25K in 12 days; Story Crow "Is Santa Odin?", 2x, 23K; Emily Rice "What NORAD Doesn't Tell You About Santa", 26K.
+- **Nothing tells the 1955 Cold War story as a documentary.** The closest are the 3-minute NORAD and news clips, and compilations of the tracker's videos and websites. Under "NORAD Santa Cold War", the results drift to unrelated Cold War videos: nobody owns that search.
+
+**Reading:** demand confirmed (big old official videos; outliers of 6x–97x on tiny channels for "history of the Santa tracker"), and **the Cold War origin story is an open gap**. Verdict unchanged: **video 5 = NORAD Santa, the Cold War story behind the legend.**
+
+**Owner's Short idea: "how to track Santa".** A practical Short for 23–24 December (website, app, phone line) fits the search demand. Conditions: frame it for parents, not children (to stay "not made for kids"); use our own map graphics, not footage from NORAD's tracker site (its animation and sponsor material may be copyrighted); check the phone number and website against two current sources before publishing.
