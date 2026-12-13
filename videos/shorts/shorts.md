@@ -75,6 +75,8 @@ Shorts 4–6 not in the list yet (not uploaded or scheduled). New dates, one a d
 
 ## Related video links to add once Advanced features are on
 
+**13 December: Advanced features enabled; owner linked the published Shorts.** Set the related video while uploading each new Short.
+
 | Short | Related video |
 |---|---|
 | The SR-71 Didn't Dodge Missiles. It Outran Them. | Inside the SR-71 Blackbird: https://youtu.be/5xj9ngxY9xo |
