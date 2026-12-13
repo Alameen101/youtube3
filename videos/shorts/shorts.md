@@ -55,6 +55,7 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 
 ### 8. From video 4: `s08_cia_predicted_eight.mp4` (about 1 min 39 s), made 13 December
 - **Upload:** 14 December (video 4 is the one YouTube is showing now, so its Short goes next).
+- **Published 13 December** (owner uploaded it a day early). At 5 h 8 min: **1.3K views, 23 likes**, 0 comments: our best Short so far by far (Kennedy's Generals had 309 after about a day). The "half the story" ending with a question seems to work: use it again.
 - **Title:** The CIA's Secret Prediction About the Soviet Typhoon Submarine
 - **Related video:** The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice (https://youtu.be/lwoW_ABSsaE)
 - **Description:** In the 1980s, American spy satellites watched the Soviet Union build the largest submarine in history, the Typhoon. CIA analysts counted every hull. Then a secret 1987 estimate made a prediction. Did it come true? The full story is on the channel. Subscribe for a new declassified file every week. #Typhoon #ColdWar #submarine
