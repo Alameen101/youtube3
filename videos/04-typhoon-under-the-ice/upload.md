@@ -8,6 +8,7 @@
 - 12 Dec (content list, same day): Public, 1 view, no notices.
 - 12 Dec, 7:44 pm (~8 h): 2 views, 0.1 h watch time, 0 subscribers, **1 impression**, 0.0% CTR. Traffic: browse features 1, YouTube search 1. Same pattern as video 3 (YouTube not showing it); video 2 had 492 impressions at 12.5 h.
 - 13 Dec, 9:35 am (~22 h): **23 views, 114 impressions, 4.4% CTR**, 0.6 h watch time, average view duration 5:34 (47%), 0 subscribers. Traffic: browse features 22, YouTube search 1. YouTube started showing it overnight (browse); CTR is double video 2's and retention is strong for 11:37. Keep T1; don't change title or thumbnail.
+- 13 Dec, 12:24 pm (~25 h): **39 views** (speeding up: up to about 11 views in one hour), 171 impressions, 2.9% CTR, 0.6 h watch time, average view duration 3:53 (33%), 0 subscribers, likes 100%. Traffic: browse features 37, YouTube search 1, other 1. Impressions and CTR in Studio lag behind views (171 × 2.9% ≈ 5 clicks, but browse already shows 37 views), so judge CTR on the 48-hour numbers, not this one. Keep T1.
 - Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T3 "EXPECTED 8"; 2% or more → keep; under 1,000 impressions → wait.
 
 ## File
