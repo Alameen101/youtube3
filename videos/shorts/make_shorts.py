@@ -18,10 +18,11 @@ SOURCES = {
     'v3': (SCRATCH + 'What Was Waiting in Cuba - video 3 (final).mp4', VIDEOS + '/03-cuba-invasion-what-if/subtitles.en.srt'),
     'v4': (SCRATCH + 'build4/Typhoon - video 4 (final).mp4', VIDEOS + '/04-typhoon-under-the-ice/subtitles.en.srt'),
 }
-TAIL = 2.0          # end card length, seconds
+TAIL = 3.0          # end card length, seconds
 FG_Y = 640          # top of the 16:9 picture
 
-# id, source, first caption (starts with), last caption (starts with), title line 1, title line 2
+# id, source, first caption (starts with), last caption (starts with), title line 1, title line 2,
+# optional end-card question (the half of the story the Short leaves out)
 SHORTS = [
     ('s01_outran_missiles', 'v2', 'Sixteen miles above', 'no jet that has ever',
      'IT OUTRAN', 'EVERY MISSILE'),
@@ -37,6 +38,8 @@ SHORTS = [
      'THE SUBMARINE THAT', 'ALMOST FIRED'),
     ('s07_under_this_ice', 'v4', 'The sixth of May', 'NATO gave it another name',
      'WHAT WAS HIDING', 'UNDER THIS ICE'),
+    ('s08_cia_predicted_eight', 'v4', 'From space, a submarine', 'And it made a prediction',
+     "THE CIA'S SECRET", 'TYPHOON PREDICTION', 'DID IT COME TRUE?'),
 ]
 
 
@@ -90,7 +93,9 @@ def esc(s):
     return s.replace('{', '(').replace('}', ')').replace('\n', ' ')
 
 
-def build(sid, src, first, last, t1, t2, outdir):
+def build(sid, src, first, last, t1, t2, *rest):
+    outdir = rest[-1]
+    question = rest[0] if len(rest) > 1 else None
     mp4, srt = SOURCES[src]
     subs = read_srt(srt)
     i0 = next(i for i, s in enumerate(subs) if s[2].startswith(first))
@@ -107,6 +112,9 @@ def build(sid, src, first, last, t1, t2, outdir):
         'Style: T1,Inter Display Black,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,4,2,50,50,1340,1',
         'Style: Cap,Inter Display ExtraBold,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,3,8,60,60,1360,1',
         'Style: End,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1',
+        'Style: Q,Inter Display Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1',
+        'Style: Small,Inter Display ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1',
+        'Style: Sub,Inter Display Black,84,&H00FFFFFF,&H00FFFFFF,&H002020D0,&H002020D0,0,0,0,0,100,100,2,0,3,22,0,5,60,60,0,1',
         '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text',
         f'Dialogue: 0,{asst(0)},{asst(dur)},T1,,0,0,0,,{esc(t1)}\\N{{\\c&H3030E0&}}{esc(t2)}',
     ]
@@ -114,7 +122,13 @@ def build(sid, src, first, last, t1, t2, outdir):
         a, z = a - start, min(z, end) - start
         for ca, cz, ct in chunks(text, a, z):
             ass.append(f'Dialogue: 1,{asst(ca)},{asst(cz)},Cap,,0,0,0,,{esc(ct)}')
-    ass.append(f'Dialogue: 2,{asst(dur)},{asst(dur + TAIL)},End,,0,0,0,,{{\\pos(540,1520)}}FULL STORY\\N{{\\c&H3030E0&}}ON THE CHANNEL')
+    e0, e1 = asst(dur), asst(dur + TAIL)
+    if question:
+        ass.append(f'Dialogue: 2,{e0},{e1},Q,,0,0,0,,{{\\pos(540,1400)\\fad(150,0)}}{esc(question)}')
+        ass.append(f'Dialogue: 2,{e0},{e1},Small,,0,0,0,,{{\\pos(540,1540)\\fad(150,0)}}FULL STORY ON THE CHANNEL')
+    else:
+        ass.append(f'Dialogue: 2,{e0},{e1},End,,0,0,0,,{{\\pos(540,1460)\\fad(150,0)}}FULL STORY\\N{{\\c&H3030E0&}}ON THE CHANNEL')
+    ass.append(f'Dialogue: 3,{asst(dur + 0.4)},{e1},Sub,,0,0,0,,{{\\pos(540,1730)\\fad(150,0)}}SUBSCRIBE')
     assf = os.path.join(outdir, sid + '.ass')
     open(assf, 'w', encoding='utf-8').write('\n'.join(ass) + '\n')
     out = os.path.join(outdir, sid + '.mp4')

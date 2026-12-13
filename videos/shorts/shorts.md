@@ -53,6 +53,16 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 - **Description:** 6 May 1986: USS Ray, USS Archerfish and USS Hawkbill surfaced together at the North Pole. They were practising for a war under the ice, against the largest submarine ever built. Full story on the channel. #ColdWar #submarine #history
 - Cut from the first minute of video 4 (the cold open, ending on the TYPHOON stamp). On-screen hook: WHAT WAS HIDING / UNDER THIS ICE.
 
+### 8. From video 4: `s08_cia_predicted_eight.mp4` (about 1 min 39 s), made 13 December
+- **Upload:** 14 December (video 4 is the one YouTube is showing now, so its Short goes next).
+- **Title:** The CIA's Secret Prediction About the Soviet Typhoon Submarine
+- **Related video:** The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice (https://youtu.be/lwoW_ABSsaE)
+- **Description:** In the 1980s, American spy satellites watched the Soviet Union build the largest submarine in history, the Typhoon. CIA analysts counted every hull. Then a secret 1987 estimate made a prediction. Did it come true? The full story is on the channel. Subscribe for a new declassified file every week. #Typhoon #ColdWar #submarine
+- Tells half the story on purpose: it runs from "From space, a submarine shipyard is hard to hide" to "the Soviets would build a total of eight Typhoons", and stops. The answer (only six) is in the full video. On-screen hook: THE CIA'S SECRET / TYPHOON PREDICTION. End card: DID IT COME TRUE? / FULL STORY ON THE CHANNEL / SUBSCRIBE.
+
+## End card (from 13 December)
+All Shorts made from now on end with a 3-second card: "FULL STORY ON THE CHANNEL" and a red **SUBSCRIBE** button (before, only "FULL STORY ON THE CHANNEL"). A Short can also add a question for the half of the story it leaves out.
+
 ## Status from Studio (12 December 2026, owner's screenshot)
 
 | Short | Published | Views |
@@ -74,6 +84,7 @@ Shorts 4–6 not in the list yet (not uploaded or scheduled). New dates, one a d
 | The Nuclear Warheads U.S. Intelligence Never Found | Cuban Missile Crisis: https://youtu.be/1JQPdkJsqYs |
 | The Spy Plane That Leaked Fuel on the Runway | Inside the SR-71 Blackbird: https://youtu.be/5xj9ngxY9xo |
 | The Soviet Submarine That Almost Fired a Nuclear Torpedo | Cuban Missile Crisis: https://youtu.be/1JQPdkJsqYs |
+| The CIA's Secret Prediction About the Soviet Typhoon Submarine | The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice: https://youtu.be/lwoW_ABSsaE |
 
 ## What to track
 
