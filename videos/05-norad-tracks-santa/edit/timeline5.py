@@ -117,7 +117,7 @@ def build():
     paint(c('if you like cold war stories'), '04_005', z=(1.1, 1.18), grade='cold', sub=(ts - 0.3, c('every week') + 0.6))
     # title card
     add(T_TITLE, 'title'); fx(T_TITLE + 0.1, 'hit', 0.4); fx(T_TITLE + 0.1, 'ping', 0.16, freq=880)
-    clicks(T_TITLE + 0.6, 'THE COLD WAR STORY BEHIND THE LEGEND', 24, 0.08)
+    clicks(T_TITLE + 0.5, 'THE COLD WAR STORY BEHIND THE LEGEND', 40, 0.07)
 
     # ===== PART 2: The command =====
     chapter(2, 'THE COLD WAR COMMAND'); PART = 2

@@ -298,7 +298,7 @@ def title_card(t, t0, t1, bgimg):
     d.rectangle([x, y - 34, x + tw * u, y - 20], fill=(196, 44, 38, a))
     img = Image.alpha_composite(img.convert('RGBA'), lay).convert('RGB')
     sub = 'THE COLD WAR STORY BEHIND THE LEGEND'
-    n = int(max(0, t - t0 - 0.6) * 24)
+    n = int(max(0, t - t0 - 0.5) * 40)
     if n > 0:
         d2 = ImageDraw.Draw(img); fs = font(L.TYPE, 58); sw = d2.textlength(sub, font=fs)
         d2.text(((W - sw) / 2, 640), sub[:n], font=fs, fill=(236, 214, 150))
