@@ -1,4 +1,4 @@
-# Video 5 voiceover: NORAD and Santa, the Cold War story
+# Video 5 voiceover: NORAD's Santa Tracker: The Cold War Story Behind the Legend
 
 Total: 1286 words. About 8 minutes at the speed of videos 2 and 3, about 9 minutes slowed as below. With title and chapter cards, the finished video will be about 9.5 minutes: under 12.
 

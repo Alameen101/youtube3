@@ -1,4 +1,4 @@
-# Video 5 plan: NORAD and Santa, the Cold War story
+# Video 5 plan: NORAD's Santa Tracker: The Cold War Story Behind the Legend
 
 Approved by the owner on 13 December 2026 (research: `research/REPORT_2026-12-13_video5_topic.md`).
 
@@ -6,7 +6,7 @@ Approved by the owner on 13 December 2026 (research: `research/REPORT_2026-12-13
 - **Length:** about 9.5 minutes (1,286 words).
 - **Go live:** 19–20 December. Shorts on 21–24 December, including "How to track Santa tonight" on 23 December.
 - **Audience:** adults. Cold War framing, documentary visuals, set "No, it's not made for kids". The script never says Santa isn't real.
-- **Working titles** (search each on YouTube before use): "The Cold War Command That Started Tracking Santa"; "A Child Dialed a Secret Cold War Number in 1955. This Is What Happened Next".
+- **Title (chosen by the owner, 15 December):** "NORAD's Santa Tracker: The Cold War Story Behind the Legend". Exact wording searched 15 December: not in use. Search again on YouTube on publishing day. Test & compare spares: "NORAD's Santa Tracker Began With a Wrong Number in 1955"; "The Cold War Command That Started Tracking Santa".
 
 ## Parts
 
