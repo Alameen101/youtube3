@@ -3,6 +3,7 @@
 ## Published
 - **Live: https://youtu.be/PkxHi5DqVkY** (published 15 December 2026, four days before the planned 19 December).
 - Thumbnail in use: `thumbnail/thumbnail_T3_tracking_santa.jpg`.
+- 15 Dec (content list, same day): Public, **A/B test running** (Test & compare), 2 views, 0 comments, no restrictions shown.
 - Checks from Studio screenshots: about 24 hours (16 Dec), 48 hours (17 Dec), 7 days (22 Dec), and Christmas Eve (24 Dec, the peak day).
 
 ## Publish (plan)
