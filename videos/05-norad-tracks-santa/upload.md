@@ -19,7 +19,9 @@
   3. The Cold War Command That Started Tracking Santa
 
 ## Thumbnail
-See `thumbnail_prompts.md`. Make them in ChatGPT; send them to me to check before upload.
+Made in ChatGPT by the owner (15 December), resized to 1280×720 and checked at phone size (320 px): words readable.
+1. **In use: `thumbnail/thumbnail_T3_tracking_santa.jpg`** ("TRACKING SANTA / SINCE 1955", radar screen with a sleigh blip). Owner's choice.
+2. Spares for Test & compare: `thumbnail/thumbnail_T1_secret_line.jpg` ("SECRET LINE / 1955", red phone) and `thumbnail/thumbnail_T2_not_a_sleigh.jpg` ("NOT A SLEIGH / COLD WAR, 1955", plotting board).
 
 ## Description (paste as is)
 
