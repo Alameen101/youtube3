@@ -11,6 +11,7 @@
 - 13 Dec, 12:24 pm (~25 h): **39 views** (speeding up: up to about 11 views in one hour), 171 impressions, 2.9% CTR, 0.6 h watch time, average view duration 3:53 (33%), 0 subscribers, likes 100%. Traffic: browse features 37, YouTube search 1, other 1. Impressions and CTR in Studio lag behind views (171 × 2.9% ≈ 5 clicks, but browse already shows 37 views), so judge CTR on the 48-hour numbers, not this one. Keep T1.
 - 13 Dec, 5:38 pm (~30 h, phone app): **73 views** (nearly doubled in 5 h), 1.2 h watch time, 289 impressions, **3.1% CTR**. Traffic: browse features 95.9% (70 views), channel pages 1.4%, YouTube search 1.4%, **related Shorts 1.4%** (first view from the Short link, same day Advanced features were enabled). Retention still processing. Keep T1.
 - 13 Dec, 11:29 pm (~36 h): **133 views**, 1.9 h watch time, **490 impressions, 3.7% CTR**, average view duration 3:53 (33%), 0 subscribers. Traffic: browse features 128, other YouTube features 2, other 3. Hourly views still rising (up to about 15 in one hour). Keep T1.
+- 15 Dec, 8:02 am (~2 days 20 h, phone app, video page): **220 views, 2.8 h watch time**, no notices, no comments waiting. Growth slowed from the 13 Dec pace (133 at 36 h, so about 87 more in the next 32 h). Next: 7-day check on 19 Dec; Test & compare after that.
 - Thumbnail rule at 48 hours: over 1,000 impressions and click-through rate under 2% → switch to T3 "EXPECTED 8"; 2% or more → keep; under 1,000 impressions → wait.
 
 ## File
