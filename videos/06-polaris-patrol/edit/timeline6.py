@@ -123,7 +123,7 @@ def build():
     clip(c('the submarine was'), 83411, 272, z=(1.02, 1.1), y=(0.68, 0.7), type=[(['USS GEORGE WASHINGTON', 'SSBN-598'], c('george washington') + 0.1)])
     clip(c('over the following decades'), 83410, 25, z=(1.0, 1.08))
     clip(c('so what was it actually like'), 83408, 412, z=(1.04, 1.12))
-    clip(c('carrying weapons'), 83409, 322, z=(1.02, 1.12))
+    clip(c('carrying weapons'), 83408, 33.0, z=(1.02, 1.12))
     clip(c('with no way to call home'), 83396, 130, z=(1.04, 1.1))
     doc(c('the answers come from'), 'log_1960_12_cover', focus=(0.15, 0.69, 0.88, 0.84),
         hl=[(0.20, 0.744, 0.37, 0.763), (0.20, 0.811, 0.37, 0.829)], t_hl=c("navy's own records") - 0.2, hl_dur=1.2,
@@ -147,7 +147,7 @@ def build():
     clip(c('the missile was called'), 83400, 102, z=(1.04, 1.12), type=[(['POLARIS'], c('polaris') + 0.1, 120, 880, 52, 14)])
     clip(c('the first submarine built'), 82964, 45, z=(1.02, 1.1),
          type=[(['COMMISSIONED', '30 DECEMBER 1959'], c('she was commissioned') + 0.2)])
-    clip(c('in the middle of the hull'), 83409, 320, z=(1.0, 1.1))
+    clip(c('in the middle of the hull'), 83409, 324.0, z=(1.0, 1.1))
     tsf = c('sherwood forest')
     clip(c('sailors gave it'), 83409, 368, z=(1.02, 1.1), kin=('"SHERWOOD FOREST"', None, tsf + 0.05, 760))
     clip(c('on the twentieth of july'), 84109, 12.0, z=(1.0, 1.06), color=True,
@@ -175,7 +175,7 @@ def build():
     clip(c('a support ship'), 83399, 455, z=(1.02, 1.1), type=[(['SUBMARINE TENDER', 'USS PROTEUS (AS-19)'], c('a support ship') + 0.3)])
     clip(c('to be repaired'), 83399, 62, z=(1.04, 1.12))
     clip(c('it was not as secret'), 83399, 22, z=(1.02, 1.1))
-    clip(c('one navy doctor'), 83411, 122, z=(1.04, 1.12))
+    clip(c('one navy doctor'), 83411, 124.3, z=(1.04, 1.12))
     t0 = c('there was always') - 0.3
     file(t0, [('A SOVIET TRAWLER', c('soviet trawler')), ('NO NETS', c("wouldn't see any")), ('A LOT OF ANTENNAS', c('a lot of antennas'))],
          header='A NAVY DOCTOR REMEMBERS  //  HOLY LOCH, LATE 1960s', size=60, cps=22)
@@ -193,13 +193,13 @@ def build():
          size=60, cps=22)
     tf = c('fifteen words for')
     clip(tf - 0.1, 83390, 330, z=(1.12, 1.18), kin=('15 WORDS', 'FOR TWO MONTHS', tf + 0.1, 760))
-    clip(c('the radio also picked'), 83409, 525, z=(1.06, 1.14))
+    clip(c('the radio also picked'), 83409, 490.0, z=(1.06, 1.14))
     clip(c('pasting them onto'), 83411, 82, z=(1.06, 1.12))
-    clip(c('even the air'), 83409, 432, z=(1.04, 1.12))
+    clip(c('even the air'), 83409, 435.4, z=(1.04, 1.12))
     clip(c('the carbon dioxide'), 83409, 562, z=(1.04, 1.12))
     clip(c('with a nuclear reactor'), 83412, 92, z=(1.04, 1.12))
     tfo = c('food')
-    clip(c('the real limit'), 83408, 362, z=(1.06, 1.12), kin=('FOOD', None, tfo + 0.05, 760))
+    clip(c('the real limit'), 83408, 363.6, z=(1.06, 1.12), kin=('FOOD', None, tfo + 0.05, 760))
 
     # ===== PART 5: A small world =====
     chapter(5, 'A SMALL WORLD'); PART = 5
@@ -211,7 +211,7 @@ def build():
          header='U.S. NAVY MEDICINE ORAL HISTORY, 2022-23', size=58, cps=22)
     clip(c('with two or three weeks'), 83409, 192, z=(1.04, 1.12))
     tsp = c('and stayed on patrol')
-    clip(c('they set the leg'), 83409, 62, z=(1.08, 1.14), kin=('SET, CAST,', 'AND STAYED ON PATROL', tsp + 0.05, 760))
+    clip(c('they set the leg'), 83409, 63.5, z=(1.08, 1.14), kin=('SET, CAST,', 'AND STAYED ON PATROL', tsp + 0.05, 760))
     clip(c('most days though'), 83408, 300, z=(1.04, 1.12))
     tpc = c('polaris candy')
     clip(c('the crew treated it'), 83409, 172, z=(1.06, 1.12), kin=('"POLARIS CANDY"', None, tpc + 0.05, 760))
@@ -219,7 +219,7 @@ def build():
     clip(c('on one patrol'), 83408, 395, z=(1.04, 1.12))
     clip(c('now and then'), 83408, 442, z=(1.04, 1.12))
     clip(c('it was a small'), 83412, 272, z=(1.02, 1.1))
-    clip(c('built around sixteen'), 83408, 341, z=(1.04, 1.14))
+    clip(c('built around sixteen'), 83408, 342.6, z=(1.04, 1.14))
 
     # ===== PART 6: Coming home =====
     chapter(6, 'COMING HOME'); PART = 6
