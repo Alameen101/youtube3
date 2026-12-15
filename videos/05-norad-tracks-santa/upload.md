@@ -1,6 +1,11 @@
 # Video 5: title, thumbnail, description and upload settings
 
-## Publish
+## Published
+- **Live: https://youtu.be/PkxHi5DqVkY** (published 15 December 2026, four days before the planned 19 December).
+- Thumbnail in use: `thumbnail/thumbnail_T3_tracking_santa.jpg`.
+- Checks from Studio screenshots: about 24 hours (16 Dec), 48 hours (17 Dec), 7 days (22 Dec), and Christmas Eve (24 Dec, the peak day).
+
+## Publish (plan)
 - **Target: 19 December 2026** (at the latest 20 December). Interest in NORAD's Santa tracker climbs to 24 December and collapses after the 26th.
 - Shorts cut from this video: 21–24 December, each linked to this video with Related video. "How to track Santa tonight" Short on 23 December.
 
