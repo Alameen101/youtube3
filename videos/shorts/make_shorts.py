@@ -17,6 +17,7 @@ SOURCES = {
     'v2': (SCRATCH + 'SR-71 Blackbird - video 2 (final).mp4', VIDEOS + '/02-sr71-blackbird/subtitles.en.srt'),
     'v3': (SCRATCH + 'What Was Waiting in Cuba - video 3 (final).mp4', VIDEOS + '/03-cuba-invasion-what-if/subtitles.en.srt'),
     'v4': (SCRATCH + 'build4/Typhoon - video 4 (final).mp4', VIDEOS + '/04-typhoon-under-the-ice/subtitles.en.srt'),
+    'v5': (SCRATCH + 'build5/NORAD Santa - video 5 (final).mp4', VIDEOS + '/05-norad-tracks-santa/subtitles.en.srt'),
 }
 TAIL = 3.0          # end card length, seconds
 FG_Y = 640          # top of the 16:9 picture
@@ -42,6 +43,12 @@ SHORTS = [
      'WHAT WAS HIDING', 'UNDER THIS ICE'),
     ('s08_cia_predicted_eight', 'v4', 'From space, a submarine', 'And it made a prediction',
      "THE CIA'S SECRET", 'TYPHOON PREDICTION', 'DID IT COME TRUE?'),
+    ('s09_santa_cold_war_call', 'v5', 'Every Christmas Eve', 'But the newspapers of 1955 tell',
+     'WHY NORAD', 'TRACKS SANTA', 'WHAT REALLY HAPPENED?'),
+    ('s10_colonels_real_answer', 'v5', 'The first call came', 'It was a Soviet bomber',
+     "THE COLONEL'S REAL", 'ANSWER, 1955', 'SO WHICH STORY IS TRUE?'),
+    ('s11_santa_on_radar_map', 'v5', 'Back in the operations centre', 'who do not believe in Christmas',
+     'SANTA ON THE', 'COLD WAR MAP', 'WHAT HAPPENED NEXT?'),
 ]
 
 

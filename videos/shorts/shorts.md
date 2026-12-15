@@ -61,6 +61,26 @@ Made 11 December 2026 with `make_shorts.py` (vertical 1080×1920, 30 fps, about 
 - **Description:** In the 1980s, American spy satellites watched the Soviet Union build the largest submarine in history, the Typhoon. CIA analysts counted every hull. Then a secret 1987 estimate made a prediction. Did it come true? The full story is on the channel. Subscribe for a new declassified file every week. #Typhoon #ColdWar #submarine
 - Tells half the story on purpose: it runs from "From space, a submarine shipyard is hard to hide" to "the Soviets would build a total of eight Typhoons", and stops. The answer (only six) is in the full video. On-screen hook: THE CIA'S SECRET / TYPHOON PREDICTION. End card: DID IT COME TRUE? / FULL STORY ON THE CHANNEL / SUBSCRIBE.
 
+### 9–11. From video 5 (NORAD and Santa), made 15 December
+All three tell half the story and end on a question; the answer is in the full video. **Related video for all three: NORAD's Santa Tracker: The Cold War Story Behind the Legend (https://youtu.be/PkxHi5DqVkY).** Audience: not made for kids.
+
+**9. 17 December: `s09_santa_cold_war_call.mp4` (68 s)**
+- **Title:** NORAD Has Tracked Santa Since 1955. Here's How It Started
+- **Description:** Every Christmas Eve, a Cold War air-defence command answers over 100,000 calls from children asking where Santa is. The famous story is a red phone, a newspaper misprint and a colonel who played along. But the newspapers of 1955 tell it differently. Full story on the channel. #NORAD #Santa #ColdWar
+- Hook: WHY NORAD / TRACKS SANTA. End card: WHAT REALLY HAPPENED?
+
+**10. 19 December: `s10_colonels_real_answer.mp4` (62 s)**
+- **Title:** What the NORAD Colonel Really Said About Santa in 1955
+- **Description:** The first call came on 30 November 1955, not Christmas Eve. And according to the news story printed the next day, the colonel's answer was not a jolly "Ho, ho, ho." Full story on the channel. #NORAD #Santa #ColdWar
+- Hook: THE COLONEL'S REAL / ANSWER, 1955. End card: SO WHICH STORY IS TRUE?
+
+**11. 21 December: `s11_santa_on_radar_map.mp4` (71 s)**
+- **Title:** How Santa Ended Up on a Cold War Air Defense Map
+- **Description:** In 1955, someone at the Continental Air Defense Command drew Santa and his sleigh on the giant map used to plot unknown aircraft. It stayed, and the Associated Press told the world. Full story on the channel. #NORAD #Santa #ColdWar
+- Hook: SANTA ON THE / COLD WAR MAP. End card: WHAT HAPPENED NEXT?
+
+**12. 23 December: "How to track Santa tonight"** (to make: for parents, our own map graphics, website and phone line checked against two current sources first).
+
 ## End card (from 13 December)
 All Shorts made from now on end with a 3-second card: "FULL STORY ON THE CHANNEL" and a red **SUBSCRIBE** button (before, only "FULL STORY ON THE CHANNEL"). A Short can also add a question for the half of the story it leaves out.
 
@@ -88,6 +108,9 @@ Shorts 4–6 not in the list yet (not uploaded or scheduled). New dates, one a d
 | The Spy Plane That Leaked Fuel on the Runway | Inside the SR-71 Blackbird: https://youtu.be/5xj9ngxY9xo |
 | The Soviet Submarine That Almost Fired a Nuclear Torpedo | Cuban Missile Crisis: https://youtu.be/1JQPdkJsqYs |
 | The CIA's Secret Prediction About the Soviet Typhoon Submarine | The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice: https://youtu.be/lwoW_ABSsaE |
+| NORAD Has Tracked Santa Since 1955. Here's How It Started | NORAD's Santa Tracker: The Cold War Story Behind the Legend: https://youtu.be/PkxHi5DqVkY |
+| What the NORAD Colonel Really Said About Santa in 1955 | same |
+| How Santa Ended Up on a Cold War Air Defense Map | same |
 
 ## What to track
 
