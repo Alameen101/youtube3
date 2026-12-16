@@ -1,5 +1,9 @@
 # Video 6: title, thumbnail, description and upload settings
 
+## Published
+- **Live: https://youtu.be/B9Iq4CH2Ua4** (published 15 December 2026, evening).
+- 16 Dec, about 13 hours after publishing (public channel page): 2 views.
+
 ## File
 - `Polaris - video 6 (final).mp4`: 8:07, 1920×1080, 30 fps, sound about −14.7 LUFS (peak −1.8 dB).
 - Subtitles: `subtitles.en.srt` (120 captions, timed to the final edit). Chapters: `chapters.txt`.
