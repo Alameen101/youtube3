@@ -1,6 +1,10 @@
 # Video 7: title, thumbnail, description and upload settings
 
-## Publish
+## Published
+- **Live: https://youtu.be/t_jHtlOcSoA** (published 17 December 2026, about 08:45 UTC).
+- 17 Dec, about 1 hour after publishing (public channel page): 1 view.
+
+## Publish (plan)
 - **Not before 22 December 2026** (video 6 gets its full first week). One long video a week from now on, same day each week.
 
 ## File
