@@ -1,0 +1,21 @@
+VIDEO 3 - PART 06: WHAT WE LEARNED IN 1992  (6 images)
+Make each image in 16:9. Save it with the name shown, for example 06_001.png.
+Copy only the prompt text under each name.
+
+06_001   (line: "Historians listened to the tapes....")
+A reel-to-reel tape recorder playing in a quiet archive room, shelves of boxed tapes and folders behind it, a notepad and pencil beside it. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_002   (line: "a conference was held in Havana...")
+A 1990s conference room in Havana, delegates in suits seated around a long table with microphones and glasses of water, sunlight through tall windows. Faces in shadow or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_003   (line: "One of the speakers was General Anatoly Gribkov...")
+An elderly man in a suit speaking into a microphone at a conference table, seen from the side with his face turned away, listeners around the table leaning forward in surprise. Faces in shadow or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_004   (line: "We cannot know....")
+The same kind of large wooden map table of Cuba under a single lamp, model ships on one side, model missiles on the island, all the markers standing still, deep shadows. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_005   (line: "a submarine came to the surface instead of firing...")
+A 1960s Soviet diesel submarine with a long dark hull and a tall streamlined conning tower, no numbers rising to the surface at dusk, water streaming off its hull, calm sea, orange sky. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_006   (line: "Its most important result is that it never happened....")
+The green coastline of Cuba at sunrise seen from the sea, empty hills, calm water, a peaceful morning, no ships. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

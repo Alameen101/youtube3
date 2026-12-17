@@ -1,0 +1,95 @@
+# Video 6: title, thumbnail, description and upload settings
+
+## Published
+- **Live: https://youtu.be/B9Iq4CH2Ua4** (published 15 December 2026, evening).
+- 16 Dec, about 13 hours after publishing (public channel page): 2 views.
+
+## File
+- `Polaris - video 6 (final).mp4`: 8:07, 1920×1080, 30 fps, sound about −14.7 LUFS (peak −1.8 dB).
+- Subtitles: `subtitles.en.srt` (120 captions, timed to the final edit). Chapters: `chapters.txt`.
+- Every picture is real: U.S. Navy film shot in 1960 (Naval Photographic Center) and the submarine's own deck logs, both from the U.S. National Archives. Maps, cards and titles are our own. No AI images.
+
+## Title
+
+**Inside a Cold War Polaris Patrol: 60 Days Hidden Under the Sea**
+
+- Exact wording searched on 15 December: not in use. Search it once more on YouTube on publishing day.
+- **Test & compare** (titles): upload with these three and let YouTube pick by watch time:
+  1. Inside a Cold War Polaris Patrol: 60 Days Hidden Under the Sea
+  2. 60 Days Without Seeing the Sun: Life on a Cold War Missile Submarine
+  3. The First Nuclear Missile Patrol: 66 Days Under the Sea (1960)
+
+## Thumbnail
+Made from real frames of the 1960 Navy film (no AI). 1280×720, checked at phone size (320 px): words readable.
+1. **First choice: `thumbnail/thumbnail_T1_66_days.jpg`** ("66 DAYS / UNDERWATER", a sailor in headphones at his station).
+2. `thumbnail/thumbnail_T2_no_calls_home.jpg` ("NO CALLS HOME / FOR 66 DAYS", an officer on the sound-powered phone).
+3. `thumbnail/thumbnail_T3_hidden.jpg` ("HIDDEN / 66 DAYS", the submarine sailing out under the Cooper River bridge, Charleston, November 1960).
+
+Test & compare can test titles or thumbnails, not both at once. Suggestion: test the three thumbnails first (thumbnails move click-through the most); keep title 1.
+
+The thumbnails say 66 days (the real length of the first patrol); the title says 60 days (the usual length of a patrol). The video explains both.
+
+## Description (paste as is)
+
+```
+On 15 November 1960, the submarine USS George Washington slipped beneath the sea off South Carolina with sixteen nuclear missiles aboard. For the next 66 days it did not come up, and did not send a single message home. This was the first nuclear missile patrol in history. Using the U.S. Navy's own film from November 1960 and the submarine's real deck logs, this is what life was like inside it: why the Navy hid missiles under the sea, the two crews who took turns, the radio silence, the small world of a hundred men under the ocean, and the day they came home.
+
+Chapters
+0:00 Gone
+1:09 Hiding missiles under the sea
+2:31 Two crews
+3:52 Silence
+5:11 A small world
+6:32 Coming home
+
+Film and documents (U.S. National Archives)
+• "Navy Polaris Footage", U.S. Naval Photographic Center, 1960 (Record Group 428). Reels 83388–83412, for example https://catalog.archives.gov/id/83408 and https://catalog.archives.gov/id/83411
+• Polaris launch film: U.S. Navy, 1959 (https://catalog.archives.gov/id/83026), 1963 (https://catalog.archives.gov/id/83850), 1964 (https://catalog.archives.gov/id/84109) and 1965 (https://catalog.archives.gov/id/84334); construction, 1958 (https://catalog.archives.gov/id/82964)
+• Deck logs of USS George Washington (SSBN-598), Record Group 24: November 1960 (https://catalog.archives.gov/id/209180573), December 1960 (https://catalog.archives.gov/id/209180639), January 1961 (https://catalog.archives.gov/id/213717191)
+
+Sources
+• Federation of American Scientists, "SSBN-598 George Washington-Class": https://nuke.fas.org/guide/usa/slbm/ssbn-598.htm
+• Commander, U.S. Pacific Fleet, "Navy commemorates 50th anniversary of first SSBN deterrent patrol": https://www.cpf.navy.mil/Newsroom/News/Article/2758576/navy-commemorates-50th-anniversary-of-first-ssbn-deterrent-patrol/
+• DVIDS / Navy Medicine, "An undersea medical officer's tale from the Silent Service" (oral history of Capt. Henry Schwartz): https://www.dvidshub.net/news/printable/474365
+• Naval History and Heritage Command, "41 for Freedom": https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/cold-war/strategic-deterrence/41-for-freedom.html
+• Wikipedia, "USS George Washington (SSBN-598)": https://en.wikipedia.org/wiki/USS_George_Washington_(SSBN-598)
+• Wikipedia, "Familygram": https://en.wikipedia.org/wiki/Familygram
+
+How this video was made
+Script researched and written by Steel and Strategy. Narration is a synthetic voice. All film and documents are real U.S. Navy and National Archives records (U.S. government works). Maps, cards and titles are our own.
+
+#ColdWar #Submarine #History
+```
+
+## Upload settings (YouTube Studio)
+
+| Setting | Value |
+|---|---|
+| Visibility | Public |
+| Audience | **No, it's not made for kids** |
+| Category | Education |
+| Altered or synthetic content | **No**. YouTube asks about realistic synthetic people, places or events. The pictures are all real archive film, and the synthetic narrator does not pose as a real person. The description says the narration is a synthetic voice. |
+| Paid promotion | No |
+| Language | English |
+| Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
+| Tags | Polaris, Polaris submarine, USS George Washington, SSBN-598, ballistic missile submarine, Cold War submarine, nuclear submarine, deterrent patrol, Blue and Gold crews, familygram, 41 for Freedom, Holy Loch, Cold War history, Navy history, submarine life, 1960 |
+| Comments | On; hold potentially inappropriate comments for review |
+| End screen | From **7:47** to the end (8:07, 20 seconds). Video element: video 4 ("The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice", https://youtu.be/lwoW_ABSsaE) in the box on the left; Subscribe element in the circle on the right. The narration says "You can watch that story, the Soviet Typhoon, on screen now" at about 7:51. |
+| Related video for Shorts | Link the coming video 6 Shorts to this video |
+| Test & compare | The three thumbnails above |
+
+## Checks
+- Facts: two sources each, in `plan.md`. Things with only one source were left out (listed there). The doctor's memories (the trawler, the broken leg, "Polaris candy", the dice, the slot machine) are said in the video as his recollections.
+- The deck-log pages on screen are the real pages: "0158 Submerged on course 090" (16 November 1960), "conducting classified operations" (December 1960), and "1222 Surfaced", "1523 Moored… USS Proteus (AS19)… New London", "1736 Shutdown the reactor" (21 January 1961).
+- Film: reel 83408 is labelled in the catalog as aboard USS George Washington; reels 83400 and 83401 are slated 14 and 15 November 1960 (loading at Charleston); 83411 shows the submarine leaving under the Cooper River bridges. Other interior reels are from the same 1960 Navy Polaris series, so the video doesn't claim a particular boat for them.
+- No submarine losses, no nuclear explosions. Missile launches are test launches from Navy film.
+- Families' faces appear only in the Navy's own 1960 film.
+
+## After upload: record these
+
+| Measure | 48 hours | 7 days |
+|---|---|---|
+| Views | | |
+| Impressions click-through rate | | |
+| Average view duration | | |
+| Subscribers gained | | |
