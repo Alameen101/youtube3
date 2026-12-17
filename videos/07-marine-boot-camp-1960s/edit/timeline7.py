@@ -58,7 +58,7 @@ def build():
     global PART
     # ===== PART 1: The train =====
     PART = 1
-    clip(0.0, 'A', 6.0, z=(1.10, 1.02), type=[(['YEMASSEE, SOUTH CAROLINA'], c('the town is called') + 0.3)])
+    clip(0.0, 'A', 6.4, z=(1.10, 1.02), type=[(['YEMASSEE, SOUTH CAROLINA'], c('the town is called') + 0.3)])
     clip(c('a train pulls in'), 'A', 35.5, z=(1.0, 1.06))
     clip(c('and a group of young men'), 'B', 76.0, z=(1.04, 1.1))
     clip(c('they are still in their own'), 'B', 109.0, z=(1.06, 1.12))
@@ -123,13 +123,13 @@ def build():
     clip(c('they drilled with rifles'), 'A', 364.0, z=(1.0, 1.06))
     clip(c('in khaki shirts'), 'A', 399.0, z=(1.02, 1.08))
     clip(c('while the drill instructor called'), 'A', 447.5, z=(1.04, 1.1))
-    clip(c('and at night'), 'B', 348.0, z=(1.06, 1.12), mono=True)
+    clip(c('and at night'), 'B', 349.0, z=(1.06, 1.12), mono=True)
     clip(c('in a hut with'), 'B', 336.0, z=(1.0, 1.06))
     clip(c('but the hardest part'), 'B', 360.0, z=(1.06, 1.12))
 
     # ===== PART 4: The worst part =====
     PART = 4
-    clip(c('on the twelfth of may'), 'P1', 5.0, z=(1.0, 1.06), type=[(['PARRIS ISLAND, 12 MAY 1965'], c('on the twelfth of may') + 0.8)])
+    clip(c('on the twelfth of may'), 'P1', 6.5, z=(1.0, 1.06), type=[(['PARRIS ISLAND, 12 MAY 1965'], c('on the twelfth of may') + 0.8)])
     clip(c('the recruits wear red'), 'P1', 150.0, z=(1.02, 1.08))
     clip(c('they stand in long rows'), 'P1', 40.0, z=(1.0, 1.06))
     clip(c('then the work begins'), 'P1', 378.0, z=(1.02, 1.08))
@@ -169,8 +169,8 @@ def build():
     clip(c('learning to keep themselves'), 'B', 877.0, z=(1.02, 1.08))
     clip(c('and there was a quieter side'), 'B', 524.0, z=(1.0, 1.06))
     clip(c('rows of recruits at a church'), 'B', 531.0, z=(1.04, 1.1))
-    clip(c("at parris island the film's"), 'A', 159.0, z=(1.0, 1.05))
-    clip(c('marines raising the flag'), 'A', 162.5, z=(1.02, 1.1))
+    clip(c("at parris island the film's"), 'A', 159.0, z=(1.0, 1.05), speed=0.5)
+    clip(c('marines raising the flag'), 'A', 162.0, z=(1.02, 1.1), speed=0.55)
     clip(c('week by week'), 'A', 400.0, z=(1.02, 1.08))
     clip(c('they marched in step'), 'B', 600.0, z=(1.0, 1.06))
     clip(c('the young men who had stepped'), 'A', 262.0, z=(1.06, 1.12))
@@ -198,7 +198,7 @@ def build():
            ("experienced it yourself you could never fully", c('experienced it yourself')),
            ("understand.", c('understand'))],
           'THE SAME MARINE, AT THE YEMASSEE REUNION, 2014', 'MARK FIGROUL (DVIDS, 2014)', c('understand') + 0.6, tin=13.0)
-    clip(c('for fifty years'), 'A', 6.0, z=(1.0, 1.08))
+    clip(c('for fifty years'), 'A', 6.4, z=(1.0, 1.08))
     clip(c('in those same years'), 'GW', 272.0, z=(1.02, 1.1), y=(0.68, 0.7))
     tend = c('you can watch that story')
     add(tend, 'end', reel=REELS['B'], tin=1118.0)
