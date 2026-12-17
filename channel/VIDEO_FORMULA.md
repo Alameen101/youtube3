@@ -37,4 +37,4 @@ One real face from the archive film, looking tense or tired; two to four words w
 - Real people speaking: only from real archive film, with their real words.
 
 ## 5. Schedule
-One video a week, same day. Nothing new goes up until the last one has had 7 days.
+**Two videos a week** (owner's decision, 17 December 2026), on two fixed days 3–4 days apart, for example **Wednesday and Saturday**. Each video gets at least 3 days before the next one goes up. Upload at the same time of day each time.
