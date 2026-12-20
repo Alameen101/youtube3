@@ -1,0 +1,61 @@
+VIDEO 8 THUMBNAIL: PROMPTS FOR CHATGPT
+Video: "Why Sailors Called Them Tin Cans: Life on a 1960s Navy Destroyer (Real Footage)"
+
+ChatGPT makes the PICTURE only, with NO words on it. Bring the picture back and Claude adds the words
+(red corner tag, tall capitals, one yellow word), the same style as the winning channels.
+
+Ask ChatGPT for: 16:9, landscape, 1536 x 1024 or larger.
+
+======================================================================
+OPTION A (RECOMMENDED): RESTORE A REAL FRAME FROM OUR FILM
+======================================================================
+Upload this file to ChatGPT first:  real_frame_sailor_1952.png
+(a real U.S. Navy film frame: a young destroyer sailor coming home, 1952)
+
+Prompt:
+
+Restore and enhance this real 1950s U.S. Navy film frame into a sharp, high-quality 16:9 YouTube thumbnail photo.
+Keep the same young sailor, the same face, the same expression, the same white sailor cap and dark jumper:
+do not change who he is or add anything that wasn't there. Remove film scratches, dust and blur, sharpen the face,
+and add natural, realistic colour like a 1960s Kodachrome photograph (navy blue jumper, white cap, warm skin,
+grey steel of the ship behind him). Extend the picture to a wide 16:9 frame by adding more of the grey destroyer
+and sky on the LEFT side, so the left 45% of the image is calm, slightly dark and empty (space for big text).
+The sailor's face should be on the right third, large and clearly lit, looking toward the camera.
+Dramatic but natural light, slight film grain. No text, no letters, no logos, no watermark, no borders.
+
+======================================================================
+OPTION B: A NEW PICTURE (no upload)
+======================================================================
+Prompt:
+
+A photorealistic 16:9 YouTube thumbnail photograph in the style of a 1960s Kodachrome colour photo.
+A young American Navy sailor, about 19, stands on the wet steel deck of a grey 1960s U.S. Navy destroyer
+in rough seas. He wears a white "Dixie cup" sailor cap and a dark blue chambray work shirt (dungarees), soaked
+by sea spray. His face is on the RIGHT third of the frame, large, tired but determined, looking straight at the camera.
+Behind him: the destroyer's grey bow plunging into a big wave, white spray flying, a stormy grey sky.
+The LEFT 45% of the image is darker and calmer (sky and sea), empty, to leave room for big text.
+Historically accurate 1960s U.S. Navy details: grey haze-grey ship, white hull number on the bow, no modern
+equipment, no weapons firing, no injuries. Strong contrast, natural light, slight film grain.
+No text, no letters, no numbers on screen except the hull number, no logos, no watermark, no borders.
+
+======================================================================
+OPTION C: SECOND IDEA FOR TEST & COMPARE (no upload)
+======================================================================
+Prompt:
+
+A photorealistic 16:9 photograph in 1960s Kodachrome style, inside the crew berthing compartment of a 1960s
+U.S. Navy destroyer: narrow metal bunks ("racks") stacked three high in a tight row, canvas bottoms, grey lockers,
+pipes and cables overhead, a single dim red night light. A young sailor in a white T-shirt lies in the middle rack,
+eyes open, looking toward the camera, face on the RIGHT third of the frame. Cramped, real, a little moody.
+The LEFT 45% of the image is darker and empty, to leave room for big text.
+No text, no letters, no logos, no watermark, no borders.
+
+======================================================================
+WORDS CLAUDE WILL PUT ON (don't put them in ChatGPT)
+======================================================================
+Option A or B:  "WERE YOU A / TIN CAN (yellow) / SAILOR?"  + red tag "1960s"
+Option C:       "REMEMBER / YOUR RACK? (RACK in yellow)"  + red tag "1960s"
+
+Note: if the picture is new (Option B or C), the red tag will say "1960s" only, not "REAL FOOTAGE",
+because the thumbnail picture itself would not be real footage. With Option A (a restored real frame) the tag
+can keep "REAL FOOTAGE".
