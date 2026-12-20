@@ -1,6 +1,10 @@
 # Video 8: title, thumbnail, description and upload settings
 
-## Publish
+## Published
+- **Live: https://youtu.be/k8Sjf7QZwI4** (published 20 December 2026, ahead of the planned Thursday 24 December).
+- Thumbnail in use: `thumbnail/thumbnail_GPT1_tin_can_sailor.jpg` (owner chose not to use Test & compare). Backup if click-through is under 3% after 7 days: `thumbnail_GPT3_survive_a_tin_can.jpg`.
+
+## Publish (plan)
 - **Thursday 24 December 2026** (fixed days: Thursday and Sunday).
 
 ## File
