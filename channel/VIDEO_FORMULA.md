@@ -13,10 +13,13 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - Machine stories, "what if" stories and holiday stories gave us 3 views (videos 3 and 5).
 - Even big channels miss most of the time: Destinations of History's recent uploads mostly get 7K–40K, with one 1.6M breakout. Consistency matters more than any single video.
 
-## 1. Topic
-The **life of ordinary Cold War servicemen (1950s–60s)**: boot camp, a submarine patrol, a carrier cruise, a bomber alert, a radar outpost. One person's experience, start to finish. Real U.S. military film and photos only. No disasters, no nuclear explosions.
+## 1. Topic (lane chosen 20 December 2026)
+**Life in the U.S. Navy in the 1950s and 1960s, told with real footage.** Boot camp, submarines, carriers, destroyers, ships' crews, homecomings: one sailor's experience, start to finish. Real U.S. Navy film (National Archives, Naval Photographic Center) and photos only. No disasters, no nuclear explosions.
+
+Why the Navy: the demand is proven (1960s Navy boot camp videos 190K, 136K and 102K in a month; submarine and carrier life in the millions), the National Archives holds a large amount of real Navy film from the period, video 6 already fits, and it is a different lane from Reception Station's Marines, so we don't compete with her for the same viewers.
 
 ## 2. Title
+**Every title ends with "(Real Footage)"** and names a year or decade. Prefer a question or a comparison viewers have an opinion about.
 A hardship and a number, from the viewer's point of view. Patterns:
 - "How [young sailors / crews] Survived [hardship] in [year/place]"
 - "A Young [Sailor/Airman]'s First [24 Hours / Week] at [place], [year]"
