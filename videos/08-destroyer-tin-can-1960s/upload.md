@@ -15,12 +15,12 @@
 - The wording "Why Sailors Called Them Tin Cans" was searched on YouTube on 20 December: not in use.
 - Spare for Test & compare later: "What Life on a 1960s Navy Destroyer Was Really Like (Real Footage)".
 
-## Thumbnail (new style, learned from the channels winning in this niche)
-Red corner tag, tall narrow capitals with one yellow word, words that speak to the sailor who was there. Real film frames only.
-1. **First choice: `thumbnail/thumbnail_T2_tin_can_sailor.jpg`** ("WERE YOU A TIN CAN SAILOR?", a young destroyer sailor, 1952 Navy film).
-2. `thumbnail/thumbnail_T1_your_rack.jpg` ("REMEMBER YOUR RACK?", the bunks aboard USS Biddle, 1964).
-3. `thumbnail/thumbnail_T3_you_remember.jpg` ("YOU REMEMBER THIS.", sailors on deck at sunset, USS Braine, South China Sea, 1965).
-- **Test & compare: all three thumbnails.**
+## Thumbnail
+Pictures made by the owner in ChatGPT (20 December), words added by Claude in the winning style (red corner tag, tall capitals, one yellow word). Because these pictures are AI-made, the tag says "1960s • U.S. NAVY", not "REAL FOOTAGE". The hull number ChatGPT painted on picture 3 ("731", a real destroyer, USS Maddox) is blurred so the picture doesn't claim to show that ship.
+1. **First choice: `thumbnail/thumbnail_GPT1_tin_can_sailor.jpg`** ("WERE YOU A TIN CAN SAILOR?").
+2. `thumbnail/thumbnail_GPT3_survive_a_tin_can.jpg` ("COULD YOU SURVIVE A TIN CAN?", heavy seas).
+3. `thumbnail/thumbnail_GPT2_your_rack.jpg` ("REMEMBER YOUR RACK?").
+- **Test & compare: these three.** Spares from real film frames: `thumbnail_T1_your_rack.jpg`, `thumbnail_T2_tin_can_sailor.jpg`, `thumbnail_T3_you_remember.jpg`.
 
 ## Description (paste as is)
 
