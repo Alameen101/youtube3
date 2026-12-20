@@ -30,3 +30,26 @@ Our video 7 on the same subject: 12 views in 2 days.
 
 ## Correction to our own study (17 December)
 We thought videos posted close together were starved by YouTube. Her channel posts just as close together and grows, so the bigger reason is that our channel has no single subject: each video starts from zero with a new audience.
+
+## Her thumbnails, studied 20 December (evening), 251 subscribers
+
+| Video | Views | Thumbnail text | Picture |
+|---|---|---|---|
+| Parris Island vs. San Diego in 1966 | 30K (10 days) | "PARRIS ISLAND / 1966 / SAN DIEGO" tags, "WHO HAD IT WORSE?" | two young faces side by side (looks AI-made) |
+| What a Marine Drill Instructor Was Really Like | 18K (3 days) | red tag "1960s • REAL FOOTAGE", "YOU STILL KNOW HIS **NAME**." | real film: drill instructor shouting (the same 1969 film frame we used for video 7's T1) |
+| Harder Than Boot Camp? Infantry Training | 15K (23 hours) | red tag "1962 • REAL FOOTAGE", "REMEMBER **ITR?**" | real film: Marine in a field, smoke behind |
+| Hollywood Marines: San Diego 1969 | 4.4K (8 days) | red tag "SAN DIEGO • 1969", "THE **EASY** ONES?" | real film: the bald recruit (the same 1969 film frame we used for video 7's T2) |
+
+**What the thumbnails do:**
+1. **They talk to the veteran, not about history.** "You still know his name." "Remember ITR?" "The easy ones?" The viewer she wants is a man who was there, or his son. He clicks because it's about him.
+2. **A small red tag in the top corner with the year and "REAL FOOTAGE".**
+3. **Tall, narrow capitals, one word in yellow.**
+4. **A real face from the film, looking at or past the camera.**
+
+**Warning:** she uses the same 1969 Marine film we used in video 7, so our video 7 looks like a copy of hers to anyone who watches both. Another reason to stay in the Navy lane.
+
+## What we change from video 8
+- Thumbnails: red corner tag "1960s • REAL FOOTAGE"; tall narrow capitals with one yellow word; words that speak to the sailor who was there ("REMEMBER YOUR RACK?").
+- Titles keep "(Real Footage)" and the "What … Was Really Like" or question shape.
+- Scripts from video 9 on: speak to the veterans directly ("If you served on a tin can, you remember…"), and end with a question for the comments.
+- Pinned comment on every video asking veterans where and when they served.
