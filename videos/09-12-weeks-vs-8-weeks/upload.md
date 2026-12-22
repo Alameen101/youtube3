@@ -13,7 +13,9 @@
 **12 Weeks vs. 8 Weeks: Which 1960s Marines Had the Harder Boot Camp? (Real Footage)**
 
 ## Thumbnail
-**`thumbnail/thumbnail_which_one_were_you.jpg`**: two real faces from the film. Left: Parris Island, before the cut (reel 127-R-3261). Right: San Diego, 1969 (reel 330-DIMOC-23489DN). Because both pictures are real film, the tag says "1960s • REAL FOOTAGE". No Test & compare.
+**`thumbnail/thumbnail_video9_USE_THIS.jpg`** (1920×1080, 0.5 MB): two real men from the film, face to face. Left: Parris Island, before the cut (reel 127-R-3261, in the video at 0:34). Right: San Diego, 1969 (reel 330-DIMOC-23489DN, in the video at 0:58). Only light, colour and background were changed, so the red tag says "1960s REAL FOOTAGE". No Test & compare.
+
+Second choice: `thumbnail/thumbnail_video9_second_choice.jpg`, the owner's ChatGPT picture with the same words. Its tag says "1960s MARINES", because a ChatGPT picture is not real footage.
 
 ## Description (paste as is)
 

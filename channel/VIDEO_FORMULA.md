@@ -29,10 +29,12 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 **Every title ends with "(Real Footage)"** and names a decade or the war. A question or a comparison that viewers have a side in. Search the exact wording before use.
 
 ## 3. Thumbnail
-- **Two people or two sides facing off**, not one face alone.
+- **Two people or two sides facing off**, not one face alone. The left man looks to the right, the right man looks to the left.
 - One short line that speaks to the man who was there ("WHICH ONE WERE YOU?"). With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
 - A frame from the real film works as well as an AI picture, and only then may the red tag say "REAL FOOTAGE".
-- Keep the bottom right corner clear for YouTube's time stamp.
+- Real frames: make a clean still with `channel/film_still.py`, then darken the background behind the man and put light on his face (example: `videos/09-12-weeks-vs-8-weeks/edit/thumb9.py`).
+- Keep the bottom right corner clear for YouTube's time stamp: at 1920 pixels wide, words at the bottom end before 1670. Always look at it at phone size (360 pixels wide) with a time stamp drawn on it.
+- ChatGPT pictures: check hats, uniforms and gear against the real film before using them. Veterans see mistakes at once.
 
 ## 4. Video structure (10–12 minutes, never over 12)
 1. **0:00–0:20, the hook.** Start inside the moment (the bus arriving, the hatch closing), with the strongest real clip. Say the hardship and the promise: what the viewer will find out. No logo, no title card, no "in this video".
