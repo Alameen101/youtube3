@@ -97,19 +97,18 @@ Small sample, so a guide, not a law.
 |---|---|---|
 | 1 September 1965: training cut from 12 to 8 weeks, with no extra instructors or buildings, to handle 30,000 more men | *A Chronology of the United States Marine Corps 1965–1969* (official) | main source |
 | Cut to 8 weeks, bigger platoons, no new battalions (gives 11 weeks as the start) | Parris Island centennial history, chapter 7 (official) | second source |
-| 80 training days cut to 60 in September 1965, then 56 in 1968 | Dawson, *The Impact of Project 100,000 on the Marine Corps* | second source |
+| 80 days cut to 60 in September 1965, then 56 in 1968 | Dawson, *The Impact of Project 100,000 on the Marine Corps* | second source |
 | Some records say nine weeks, and 13 for the start | Marine Corps History Division; Wikipedia | the records disagree: this becomes the comment question |
 | Lance corporals allowed to become drill instructors; their school cut from 8 to 5 weeks at times | 2003 MCRD San Diego story, reposted on Leatherneck.com | needs a second source |
 | 10,979 recruits at Parris Island in March 1966, the Vietnam peak | Parris Island "100 facts" | one official source |
 | A 100-tent camp at San Diego for the overflow | MCRD Museum Foundation; Marine Corps Association | two sources |
 | Drill instructors overextended, "there really was not enough time" | Larry Smith, author of *The Few and the Proud*, San Diego Reader, 2006 | named person |
-| Some classes hurried over or dropped | Platoon 285 veteran, summer 1965 | one man's memory, to be said that way |
 
 Shape: five rounds with a score on screen (time, crowding, drill instructors, training, and what waited afterwards). In the middle, the hardest part: men who fell behind were sent to the special platoons, so eight weeks could turn into months. The verdict respects both sides.
 
 Comment question: "What year, which depot, and how many weeks did you get?"
 
-These facts were read through search summaries, because several official sites can't be opened from here. They get a full check at the script stage. No recruit deaths or abuse cases.
+These facts were read through search summaries, because several official sites can't be opened from here. The full check was done at the script stage: see `videos/09-12-weeks-vs-8-weeks/plan.md`. No recruit deaths or abuse cases. (A page about Platoon 285 was removed from this list on 22 December, because it is about mistreated recruits.)
 
 ## 9. Real film: enough to start
 
@@ -119,6 +118,9 @@ These facts were read through search summaries, because several official sites c
 | 127-R-3644 and 3645, Parris Island, 12 May 1965 | physical training field | **12 weeks**, last months before the cut | 20.8 min |
 | 330-DIMOC-23489DN "The Beginning", San Diego, 1969 | bus, yellow footprints, haircut, drill instructor's office, pool, graduation | **8 weeks** | 15.6 min |
 | 22489, 1951, black and white | recruits arriving at Parris Island | extra, marked 1951 | all |
+| 127-R-3410 and 3411, Camp Geiger, April 1962 | infantry training after boot camp | both | 13.9 min |
+| 428-NPC-35938, Vietnam, 15 November 1965 | Marines coming ashore | what waited | all |
+| 111-LC-48887, near Da Nang, 10 April 1965 | trucks and tanks coming ashore | what waited | about 2 min |
 
 **Why the undated reel is safe for the "12 weeks" side:** it shows the Marine receiving station at Yemassee, which stopped taking recruits in June 1965, and campaign hats, which came back in 1956. So it was filmed between 1956 and June 1965, before the cut. The video must not give it an exact year.
 
@@ -168,7 +170,6 @@ Video 7 has the right subject: it is the only one of our last four that YouTube 
 - [United States Marine Corps Recruit Training, Wikipedia](https://en.wikipedia.org/wiki/United_States_Marine_Corps_Recruit_Training) and [School of Infantry, Wikipedia](https://en.wikipedia.org/wiki/United_States_Marine_Corps_School_of_Infantry)
 - [Vietnam war impacts Depot training in 60s, Leatherneck.com](http://www.leatherneck.com/forums/archive/index.php/t-10088.html)
 - [The Few and the Proud, San Diego Reader](https://www.sandiegoreader.com/news/2006/jul/06/few-and-proud-marine-corps-drill-instructors-their/)
-- [Platoon 285, Parris Island](http://www.mofak.com/Platoon_285.htm)
 - [Marines in San Diego timeline, MCRD Museum Foundation](https://www.mcrdmuseumfoundation.org/about-the-museum/marines-in-san-diego-timeline) and [MCRD San Diego centennial, Marine Corps Association](https://www.mca-marines.org/leatherneck/mcrd-san-diego-marks-its-centennial/)
 - [Yemassee, Parris Island centennial](https://www.mcrdpi.marines.mil/Centennial-Celebration/Historical-information/8-Yemassee-SC/) and [Yemassee station, Wikipedia](https://en.wikipedia.org/wiki/Yemassee_station)
 - [University of South Carolina Marine Corps films](https://digital.library.sc.edu/collections/united-states-marine-corps-films/)
