@@ -1,8 +1,8 @@
 # Video 9 plan: 12 Weeks vs. 8 Weeks: Which 1960s Marines Had the Harder Boot Camp? (Real Footage)
 
-Research: `research/REPORT_2026-12-22_video9_topic.md`. Lane: 1960s Marine boot camp. Target slot: Thursday 24 December if the voice files arrive in time, otherwise Sunday 27 December.
+Research: `research/REPORT_2026-12-22_video9_topic.md`. Lane: 1960s Marine boot camp. Slot: Thursday 24 December 2026 (all six recordings arrived on 22 December).
 
-- **Length:** 1,562 words, about 10:50 to 11:20 finished. Never over 12.
+- **Length:** 1,562 words, 11:13 finished. Never over 12.
 - **Opening:** a real line on a real archive card: a recruit who "appears to be afraid", clinging to a log on the confidence course (Parris Island, card dated 23 August 1965, film "Your First 80 Days"). Nine days later the eighty days were cut. We come back to him at the end.
 - **Shape:** five rounds with a score on screen. In the middle, the hardest part: the special platoons, where the weeks stopped counting.
 - **Comment questions:** which round did we get wrong, and "What year, which depot, how many weeks did you get?"
@@ -56,23 +56,25 @@ Several official sites can't be opened from here, so those were read through sea
 
 ## Real archive film (U.S. National Archives)
 
-Times are minutes:seconds in the reel. Every moment listed from the first three rows was looked at and checked against the edit of Video 7: none was used there.
+The exact shot list, with the time of every shot in its reel, is in `edit/timeline9.py`. Every moment was looked at. The script checks each shot against the film used in Video 7: none was used there. The 12-week side is always black and white, the 8-week side is colour.
 
-| Reel | Use | Caption |
-|---|---|---|
-| 127-R-3261, Parris Island | recruits with bags 3:43–4:16, instructors 4:34, marching 5:22–5:34, platoon far off 6:16–6:28, instructor and recruit 9:55, base road 1:43–2:10 | PARRIS ISLAND, BEFORE THE CUT. The card has no date, so never give a year |
-| 127-R-3644 and 3645, Parris Island | metal frame 0:45–1:41 and mass exercise 10:12–10:47 (3645); barbells 7:03–7:31 (3644) and 2:09–3:26 (3645) | PARRIS ISLAND, 12 MAY 1965 |
-| 330-DIMOC-23489DN "The Beginning", San Diego | bus 1:10, instructor's office 4:49–5:13, wake-up call 5:56–6:00, ranks 8:28–8:40, platoon marching 10:31–10:36, night march and door 10:37–10:52, parade ground 11:13–11:43, range 12:19–13:31, wall and net 13:49–13:58, pool 14:01, two recruits 14:52–15:01, final tests 16:40–17:16, dress blues 17:19–17:31, honor platoon 17:49–18:07, parents 19:10 | SAN DIEGO, 1969. Picture only, never its sound. Dark: brighten |
-| 127-R-3410 and 3411, infantry training, Camp Geiger | rifle drill, machine guns, cargo net, patrol | CAMP GEIGER, 1962 |
-| 428-NPC-35938 "Orange Beach, Viet Nam" | Marines coming ashore 0:17–2:02 | VIETNAM, 15 NOVEMBER 1965 |
-| 111-LC-48887, landing near Da Nang | trucks and tanks ashore 0:24–2:18, in black and white because the colour has faded | NEAR DA NANG, 10 APRIL 1965 |
-| Cards 127-R-8039 and 127-R-5122 | shown as real documents, with the spoken line highlighted | NATIONAL ARCHIVES |
+| Reel | Used for | Label on screen | Shots |
+|---|---|---|---|
+| 127-R-3261 "Recruit Training", Parris Island | the 12-week side: arrivals, instructors, platoons, dummies, the base road | PARRIS ISLAND, BEFORE THE CUT. The card has no date, so never give a year | 50 |
+| 127-R-3644 and 3645 "Recruit Training", Parris Island | mass exercise and the training field, 12 May 1965 | PARRIS ISLAND, 1965 | 8 |
+| 330-DIMOC-23489DN "The Beginning", San Diego | the 8-week side. Picture only, never its sound | SAN DIEGO, 1969 | 90 |
+| 127-R-3410 and 3411 "1st Infantry Training Regiment" | infantry training | CAMP GEIGER, 1962 | 4 |
+| 428-NPC-35938 "Orange Beach, Viet Nam" | Marines coming ashore, 15 November 1965 | VIETNAM, 1965 | 5 |
+| 111-LC-48887, landing near Da Nang | trucks and tanks ashore, 10 April 1965. In black and white because the colour has faded | NEAR DA NANG, APRIL 1965 | 4 |
+| Cards 127-R-8039 and 127-R-5122 | shown as real documents, with the spoken line highlighted | U.S. NATIONAL ARCHIVES, CARD … | 11 |
+
+(Split screens count once for each side.)
 
 ## Rules for the edit
 
 - Never say or suggest that any film shown is the recruit on the log, or comes from "Your First 80 Days".
 - Never say that the men on the May 1965 training field were in the special platoons. The card says only "recruits with different body builds". Wide shots only, no close-ups of bodies.
-- Photos of Ermey and the "Rose Garden" poster only if the licence is free. Otherwise use words on screen.
+- No free photos of Ermey, Taliano or the "Rose Garden" poster were found, so their names are words on screen. When the voice describes the poster, the film shows somebody else and the label says so: ANOTHER INSTRUCTOR, BEFORE THE CUT.
 - No combat, no wounded men, no sound from the 1969 film.
 
 ## Main links

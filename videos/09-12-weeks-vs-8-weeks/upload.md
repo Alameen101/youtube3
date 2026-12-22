@@ -1,0 +1,92 @@
+# Video 9: title, thumbnail, description and upload settings
+
+## Publish
+- **Thursday 24 December 2026** (fixed days: Thursday and Sunday).
+
+## File
+- `12 Weeks vs 8 Weeks - video 9 (final).mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).
+- Subtitles: `subtitles.en.srt` (208 captions). Chapters: `chapters.txt`.
+- Every moving picture is real U.S. Marine Corps, Navy or Army film from the National Archives, and the cards are real archive cards. No AI images. None of the Parris Island and San Diego shots were used in Video 7.
+
+## Title
+
+**12 Weeks vs. 8 Weeks: Which 1960s Marines Had the Harder Boot Camp? (Real Footage)**
+
+## Thumbnail
+**`thumbnail/thumbnail_which_one_were_you.jpg`**: two real faces from the film. Left: Parris Island, before the cut (reel 127-R-3261). Right: San Diego, 1969 (reel 330-DIMOC-23489DN). Because both pictures are real film, the tag says "1960s • REAL FOOTAGE". No Test & compare.
+
+## Description (paste as is)
+
+```
+In 1965, Marine Corps boot camp was cut from twelve weeks to eight. So two kinds of Marines came out of the 1960s, and both say that they had it harder. We settle it in five rounds, with the Marine Corps' own film and its own records.
+
+What year did you go, which depot, and how many weeks did you get? Tell us in the comments. And tell us which round we got wrong.
+
+Chapters
+0:00 The log
+1:25 The cut
+3:27 The man in the hat
+5:25 The door
+7:26 Same job, less time
+9:24 The score
+
+How it all began, from the first night off the train: https://youtu.be/t_jHtlOcSoA
+
+Film and cards (U.S. National Archives)
+• "Recruit Training", U.S. Marine Corps film, Parris Island, before the cut (reel 127-R-3261; shown here in black and white): https://catalog.archives.gov/id/542321905
+• "Recruit Training", U.S. Marine Corps film, Parris Island, 12 May 1965 (reels 127-R-3644 and 127-R-3645): https://catalog.archives.gov/id/542322628 and https://catalog.archives.gov/id/542322636
+• "The Beginning", U.S. Marine Corps film, San Diego, 1969: https://catalog.archives.gov/id/131065336
+• "1st Infantry Training Regiment", U.S. Marine Corps film, Camp Geiger, 1962 (reels 127-R-3410 and 127-R-3411): https://catalog.archives.gov/id/542322305 and https://catalog.archives.gov/id/542322311
+• "Orange Beach, Viet Nam", U.S. Navy film, November 1965: https://catalog.archives.gov/id/84732
+• U.S. Army film of the Marines landing near Da Nang, April 1965 (111-LC-48887; shown here in black and white): https://catalog.archives.gov/id/29907
+• U.S. Marine Corps film index cards 127-R-8039 ("Your First 80 Days") and 127-R-5122 ("CMC Visits Parris Island")
+
+The film of recruits and instructors shows other men of the time, not the people named in the story.
+
+Sources
+• A Chronology of the United States Marine Corps, 1965-1969 (Marine Corps History Division)
+• U.S. Marines in Vietnam: The Defining Year, 1968, page 561 (Marine Corps History Division): https://ehistory.osu.edu/books/1968/0561
+• David A. Dawson, The Impact of Project 100,000 on the Marine Corps (Marine Corps History Division)
+• Marine Corps Recruit Depot Parris Island: "100 facts about Parris Island", centennial history book and history page
+• Marine Corps Recruit Depot San Diego: depot history, and the depot's 2003 story on its history
+• Larry Smith, author of The Few and the Proud, in the San Diego Reader, 2006
+• Wikipedia: R. Lee Ermey, Chuck Taliano, Glenn Ford
+
+How this video was made
+Script researched and written by Steel and Strategy. Narration is a synthetic voice. All film is real U.S. government film from the National Archives. Captions, titles and the score are our own.
+
+#Marines #BootCamp #History
+```
+
+## Upload settings (YouTube Studio)
+
+| Setting | Value |
+|---|---|
+| Visibility | Schedule for Thursday 24 December, or publish that day |
+| Audience | **No, it's not made for kids** |
+| Category | Education |
+| Altered or synthetic content | **No** (real archive film; the description says the narration is a synthetic voice) |
+| Language | English |
+| Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
+| Tags | Marine boot camp, 1960s Marine boot camp, Parris Island, MCRD San Diego, Marine Corps, drill instructor, 12 weeks boot camp, 8 weeks boot camp, boot camp 1965, Vietnam era Marines, Hollywood Marines, yellow footprints, Yemassee, Marine veterans, real footage |
+| Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** | "What year did you go, which depot, and how many weeks did you get? Write it below. We read every one." |
+| End screen | From **10:57** to the end (11:13, about 16 seconds). Video element: Video 7 ("How Young Men Survived Marine Boot Camp in the 1960s", https://youtu.be/t_jHtlOcSoA) in the box on the left; Subscribe element in the circle on the right. The voice says "that story is on screen now" at 10:57. |
+| Playlist | "1960s Marine Boot Camp (Real Footage)", together with Video 7 |
+
+## After it is live
+- Video 7: add this video to its end screen, and put the link in its pinned comment.
+
+## Checks
+- Facts: two sources each, in `plan.md`. Three single-source items are named as such in the voice (the depot's own story, one Marine Corps history, Taliano's own view).
+- When the voice talks about Taliano and the poster, the film shows another instructor, and the label on screen says so.
+- Left out: recruit deaths and abuse cases, combat, wounded men, the sound of the 1969 film.
+
+## After upload: record these
+
+| Measure | 48 hours | 7 days |
+|---|---|---|
+| Views | | |
+| Impressions click-through rate | | |
+| Average view duration | | |
+| Subscribers gained | | |
