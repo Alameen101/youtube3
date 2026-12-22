@@ -4,7 +4,7 @@
 - **Thursday 24 December 2026** (fixed days: Thursday and Sunday).
 
 ## File
-- `12 Weeks vs 8 Weeks - video 9 (final).mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).
+- `Video9_12_Weeks_vs_8_Weeks_final.mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).
 - Subtitles: `subtitles.en.srt` (208 captions). Chapters: `chapters.txt`.
 - Every moving picture is real U.S. Marine Corps, Navy or Army film from the National Archives, and the cards are real archive cards. No AI images. None of the Parris Island and San Diego shots were used in Video 7.
 
