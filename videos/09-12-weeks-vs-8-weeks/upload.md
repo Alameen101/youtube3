@@ -79,7 +79,8 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 
 ## Checks
 - Facts: two sources each, in `plan.md`. Three single-source items are named as such in the voice (the depot's own story, one Marine Corps history, Taliano's own view).
-- When the voice talks about Taliano and the poster, the film shows another instructor, and the label on screen says so.
+- When the voice talks about Ermey, or about Taliano and the poster, the film shows another instructor, and the label on screen says so.
+- The rifle range in the 1969 film is Edson Range at Camp Pendleton, where San Diego recruits shot from 1964. The labels say so.
 - Left out: recruit deaths and abuse cases, combat, wounded men, the sound of the 1969 film.
 
 ## After upload: record these
