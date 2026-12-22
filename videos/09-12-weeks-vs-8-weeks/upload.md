@@ -1,7 +1,7 @@
 # Video 9: title, thumbnail, description and upload settings
 
-## Publish
-- **Thursday 24 December 2026** (fixed days: Thursday and Sunday).
+## Published
+- **Live: https://youtu.be/B_qCMbYbuvU** (published 22 December 2026, about 19:58 UTC, two days before the planned Thursday 24 December). Checked at 20:00 UTC: right title, right thumbnail, 11:14 long.
 
 ## File
 - `Video9_12_Weeks_vs_8_Weeks_final.mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).
@@ -72,12 +72,13 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | Marine boot camp, 1960s Marine boot camp, Parris Island, MCRD San Diego, Marine Corps, drill instructor, 12 weeks boot camp, 8 weeks boot camp, boot camp 1965, Vietnam era Marines, Hollywood Marines, yellow footprints, Yemassee, Marine veterans, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
-| **Pinned comment** | "What year did you go, which depot, and how many weeks did you get? Write it below. We read every one." |
+| **Pinned comment** | "Which one were you: 12 weeks or 8? Tell us your year, your depot and how many weeks you got. Was it your dad? Then tell us about him. We read every comment." (Same question as the thumbnail. It asks about dads too, because the first comment on Video 8 came from the child of a sailor.) |
 | End screen | From **10:57** to the end (11:13, about 16 seconds). Video element: Video 7 ("How Young Men Survived Marine Boot Camp in the 1960s", https://youtu.be/t_jHtlOcSoA) in the box on the left; Subscribe element in the circle on the right. The voice says "that story is on screen now" at 10:57. |
 | Playlist | "1960s Marine Boot Camp (Real Footage)", together with Video 7 |
 
 ## After it is live
-- Video 7: add this video to its end screen, and put the link in its pinned comment.
+- Video 7, pinned comment: "What year did you go to boot camp, and was it Parris Island or San Diego? Our new video settles an old argument: 12 weeks or 8, who had it harder? https://youtu.be/B_qCMbYbuvU"
+- Video 7, end screen: add this video if there is room (its voice points to Video 6).
 
 ## Checks
 - Facts: two sources each, in `plan.md`. Three single-source items are named as such in the voice (the depot's own story, one Marine Corps history, Taliano's own view).
