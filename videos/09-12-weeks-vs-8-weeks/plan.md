@@ -60,9 +60,9 @@ The exact shot list, with the time of every shot in its reel, is in `edit/timeli
 
 | Reel | Used for | Label on screen | Shots |
 |---|---|---|---|
-| 127-R-3261 "Recruit Training", Parris Island | the 12-week side: arrivals, instructors, platoons, dummies, the base road | PARRIS ISLAND, BEFORE THE CUT. The card has no date, so never give a year | 50 |
+| 127-R-3261 "Recruit Training", Parris Island | the 12-week side: arrivals, instructors, platoons, dummies, the base road | PARRIS ISLAND, BEFORE THE CUT. The card has no date, so never give a year. The first 48 seconds of the reel show the train and the receiving station on the mainland: YEMASSEE, BEFORE THE CUT (4 shots) | 50 |
 | 127-R-3644 and 3645 "Recruit Training", Parris Island | mass exercise and the training field, 12 May 1965 | PARRIS ISLAND, 1965 | 8 |
-| 330-DIMOC-23489DN "The Beginning", San Diego | the 8-week side. Picture only, never its sound | SAN DIEGO, 1969 | 90 |
+| 330-DIMOC-23489DN "The Beginning", San Diego | the 8-week side. Picture only, never its sound | SAN DIEGO, 1969. The rifle range in the film is Edson Range: EDSON RANGE, CAMP PENDLETON, 1969 (4 shots). For the road and the buses the place is not certain: SAN DIEGO RECRUITS, 1969 (3 shots) | 90 |
 | 127-R-3410 and 3411 "1st Infantry Training Regiment" | infantry training | CAMP GEIGER, 1962 | 4 |
 | 428-NPC-35938 "Orange Beach, Viet Nam" | Marines coming ashore, 15 November 1965 | VIETNAM, 1965 | 5 |
 | 111-LC-48887, landing near Da Nang | trucks and tanks ashore, 10 April 1965. In black and white because the colour has faded | NEAR DA NANG, APRIL 1965 | 4 |
@@ -74,8 +74,10 @@ The exact shot list, with the time of every shot in its reel, is in `edit/timeli
 
 - Never say or suggest that any film shown is the recruit on the log, or comes from "Your First 80 Days".
 - Never say that the men on the May 1965 training field were in the special platoons. The card says only "recruits with different body builds". Wide shots only, no close-ups of bodies.
-- No free photos of Ermey, Taliano or the "Rose Garden" poster were found, so their names are words on screen. When the voice describes the poster, the film shows somebody else and the label says so: ANOTHER INSTRUCTOR, BEFORE THE CUT.
+- No free photos of Ermey, Taliano or the "Rose Garden" poster were found, so their names are words on screen. When the voice describes the poster, the film shows somebody else and the label says so: ANOTHER INSTRUCTOR, BEFORE THE CUT. The same while Ermey's name is on screen: ANOTHER INSTRUCTOR, SAN DIEGO, 1969.
 - No combat, no wounded men, no sound from the 1969 film.
+- San Diego's own range, Camp Matthews, closed in 1964. From then on its recruits shot at Edson Range, Camp Pendleton ([Camp Matthews](https://en.wikipedia.org/wiki/Camp_Calvin_B._Matthews), [Edson Range](https://en.wikipedia.org/wiki/Edson_Range)). So never label the 1969 rifle range as San Diego.
+- The colour film has faded. Every reel gets one fixed colour balance (`BAL` in `edit/render9.py`), so skin and uniforms keep the same colour from shot to shot.
 
 ## Main links
 

@@ -12,7 +12,11 @@ A = ap.parse_args(); B = A.build; W, H, FPS = 1920, 1080, T.FPS
 SCR = os.environ.get('FILM_ROOT', '/tmp/claude-0/-home-user-youtube3/e25dbb8c-31ee-5f8b-91f1-07105f4c65bc/scratchpad')
 CARDDIR = os.path.join(VID, 'media', 'cards'); TL = T.build(); SH, OV, END = TL['shots'], TL['over'], TL['end']
 SRC = {'A': 'v7film', 'B': 'v7film', 'P1': 'v7film', 'P2': 'v7film', 'I1': 'v9film_itr', 'I2': 'v9film_itr', 'VN': 'v9film_vn', 'LC': 'v9film_vn'}
-CROP = {'VN': 'crop=704:468:8:6,scale=1440:1080:flags=lanczos', 'LC': 'crop=660:440:30:20,scale=1440:1080:flags=lanczos'}
+CROP = {'VN': 'crop=704:468:8:6,scale=1440:1080:flags=lanczos', 'LC': 'crop=660:440:30:20,scale=1440:1080:flags=lanczos', 'I1': 'crop=1440:1080:240:0,deflicker=s=15:m=am', 'I2': 'crop=1440:1080:240:0,deflicker=s=15:m=am'}
+# Colour film fades the same way over a whole reel, so every reel has one fixed balance, measured over all shots we use: its black, white
+# and middle per colour, and the saturation. A shot only decides how far its brightness is stretched (own=True: balance from the shot itself).
+BAL = {'B': ((48, 39, 33), (97, 98, 102.5), (1, 1, 1), 1.12), 'VN': ((20, 19, 12), (232, 246, 222), (1, .87, 1.05), .90), 'P1': ((25, 30, 21), (228, 218, 218), (1, 1, 1), 1.05),
+       'P2': ((43, 27, 29), (221, 228, 228), (1, 1, 1), 1.05), 'I1': ((18, 33, 34), (172, 177, 173), (1, 1, 1), 1.0), 'I2': ((18, 25, 23), (154, 162, 166), (1, 1, 1), 1.0)}
 SW, SHH = 1440, 1080
 
 def reel_args(q, secs):
@@ -23,31 +27,35 @@ def reel_args(q, secs):
     return ['-ss', f"{q['tin']:.3f}", '-t', f'{secs:.3f}', '-i', os.path.join(SCR, SRC[reel], T.REELS[reel][0] + '.mp4')], vf
 
 def levels(q, dur):
-    """automatic levels per colour from a few small samples of the shot (removes the faded-print cast), soft S-curve"""
-    key = f"{q['reel']}_{q['tin']:.2f}_{dur:.2f}_{q['floor']}_{q['lift']}_{'n3' if q['night'] else 'd'}"; p = os.path.join(B, 'levels', key + '.json')
+    """automatic levels from a few small samples of the shot, on top of the balance of its reel (removes the faded-print cast), soft S-curve"""
+    key = f"{q['reel']}_{q['tin']:.2f}_{dur:.2f}_{q['floor']}_{q['lift']}_{'n4' if q['night'] else 'd' if q['reel'] in T.MONO or q.get('own') else 'r1'}"; p = os.path.join(B, 'levels', key + '.json')
     if os.path.exists(p): return json.load(open(p))
     secs = max(0.3, dur * q['speed']); inp, vf = reel_args(q, secs)
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', *inp, '-vf', f'{vf},scale=240:180:flags=area,fps={max(4, 9 / secs):.3f}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(raw, np.uint8).reshape(-1, 180, 240, 3)[:, 8:-8, 8:-8].astype(np.float32); x = np.arange(256, dtype=np.float32); fl = q['floor']
     if q['night']:           # night scenes: neutral black for every colour, bright lamps may clip
-        los = [np.percentile(a[..., c], 22) for c in range(3)]; lum = np.mean([a[..., c] - los[c] for c in range(3)], axis=0); span = max(np.percentile(lum, 97.5), 26); lut = [int(v) for lo in los for v in np.clip(5 + np.clip((x - lo) / span, 0, 1.04) ** 0.85 * 205, 0, 236)]
+        los = [np.percentile(a[..., c], 22) for c in range(3)]; lum = np.mean([a[..., c] - los[c] for c in range(3)], axis=0); span = max(np.percentile(lum, 97.5), 26); lut = [int(v) for lo in los for v in np.clip(5 + np.clip((x - lo) / span, 0, 1.04) ** 0.72 * 205, 0, 236)]
         os.makedirs(os.path.join(B, 'levels'), exist_ok=True); json.dump(lut, open(p + f'.{os.getpid()}', 'w')); os.replace(p + f'.{os.getpid()}', p); return lut
-    mono = q['reel'] in T.MONO; src = [a.mean(axis=3)] if mono else [a[..., c] for c in range(3)]; ends = []
-    for v in src: lo, hi = np.percentile(v, 0.7 if mono else 0.5), np.percentile(v, 99.6 if mono else 99.5); ends.append((lo, max(hi, lo + fl)))
+    mono = q['reel'] in T.MONO; src = [a.mean(axis=3)] if mono else [a[..., c] for c in range(3)]; ends, mid = [], (1, 1, 1)
+    if mono or q.get('own'):
+        for v in src: lo, hi = np.percentile(v, 0.7 if mono else 0.5), np.percentile(v, 99.6 if mono else 99.5); ends.append((lo, max(hi, lo + fl)))
+    else:
+        black, white, mid, _ = BAL[q['reel']]; sp = np.subtract(white, black); v = ((a - np.float32(black)) / np.float32(sp)) @ np.float32((.30, .59, .11)); lo, hi = np.percentile(v, 0.5), np.percentile(v, 99.5); hi = max(hi, lo + fl / sp.mean())
+        ends = [(k + lo * w, k + hi * w) for k, w in zip(black, sp)]
     def curve(lo, hi, g): y = np.clip((x - lo) / (hi - lo), 0, 1) ** g; y = y + (0.2 if mono else 0.16) * np.sin(np.pi * y) * (y - 0.5); return (8 + y * 240) if mono else (6 + y * 243)
     for g in np.arange(1.0, 0.54, -0.03):
-        cv = [curve(lo, hi, g) for lo, hi in ends]; mean = float(np.mean([np.interp(v, x, k).mean() for v, k in zip(src, cv)]))
+        cv = [curve(lo, hi, g * m) for (lo, hi), m in zip(ends, mid)]; mean = float(np.mean([np.interp(v, x, k).mean() for v, k in zip(src, cv)]))
         if mean >= q['lift']: break
     lut = [int(v) for k in (1.02, 1.0, 0.96) for v in np.clip(cv[0] * k, 0, 255)] if mono else [int(v) for k in cv for v in np.clip(k, 0, 255)]
     os.makedirs(os.path.join(B, 'levels'), exist_ok=True); json.dump(lut, open(p + f'.{os.getpid()}', 'w')); os.replace(p + f'.{os.getpid()}', p); return lut
 
 def matrix(sat, tone): k = (1 - sat) / 3; return tuple(v * g for g, row in zip(tone, ((sat + k, k, k, 0), (k, sat + k, k, 0), (k, k, sat + k, 0))) for v in row)
-MAT, NIGHT = matrix(1.12, (1.02, 1.0, 0.97)), matrix(0.72, (0.98, 1.0, 1.0))
+MAT, NIGHT = matrix(1.12, (1.02, 1.0, 0.97)), matrix(0.72, (0.98, 1.0, 1.0)); MATS = {r: matrix(b[3], (1.02, 1.0, 0.97) if r != 'VN' else (1, 1, 1)) for r, b in BAL.items()}
 def graded(img, q, lut):
     reel = q['reel']
     if q['night']: return img.point(lut).convert('RGB', NIGHT)
     if reel in T.MONO: g = img.convert('L', (1 / 3, 1 / 3, 1 / 3, 0)); return Image.merge('RGB', (g, g, g)).point(lut)
-    return img.point(lut).convert('RGB', MAT)
+    return img.point(lut).convert('RGB', MAT if q.get('own') else MATS[reel])
 
 class Reel:
     """streams the frames of one film shot"""
@@ -93,7 +101,7 @@ def base(sh, t, src, u):
     k = sh['kind']
     if k == 'film': return film_look(sh, graded(src[0].read(), sh, sh['_lv'][0]), u)
     if k == 'split':
-        a, b = [half(graded(s.read(), q, lv), q, i == 1, u) for i, (s, q, lv) in enumerate(zip(src, (sh['left'], sh['right']), sh['_lv']))]; return G.split_compose(a, b, t, sh['t0'], sh['slide'])
+        a, b = [half(graded(s.read(), q, lv), q, i == 1, u) for i, (s, q, lv) in enumerate(zip(src, (sh['left'], sh['right']), sh['_lv']))]; return G.split_compose(a, b, t, sh['t0'], sh['slide'], sh.get('_under'))
     if k == 'card': return G.card_frame(t, sh['t0'], sh['t1'], os.path.join(CARDDIR, T.CARDS[sh['name']]), sh['cam'], sh['hl'])
     if k == 'records': return G.records(t, sh['t0'], sh['t1'], sh['cards'], sh['title'], sh['own'])
     raise SystemExit(k)
@@ -103,14 +111,22 @@ def pieces(sh): return [sh] if sh['kind'] == 'film' else [sh['left'], sh['right'
 COMMON = (L.finish, L.grain, L.vignette, L.layer, L.words, L.dim, L.band)
 DEPS = {'film': (film_look, graded, view, levels, reel_args, Reel), 'split': (half, G.split_compose, graded, levels, reel_args, Reel), 'card': (G.card_frame, G.page_canvas, G._view), 'records': (G.records, G._rcard, G.on_desk, L.desk, L.paper)}
 MORE = {'score_pop': (G.board,), 'bug': (G.board,), 'full_board': (G.board,), 'tag': (L.tag,), 'end_card': (G.end_card,), 'tents': (G.tent_icon,), 'seven': (G.helmet,)}
-def key_of(sh, evs):
+def key_of(sh, evs, before=()):
     fs = list(COMMON) + list(DEPS[sh['kind']]); [fs.extend(((FN[o['name']],) if o['name'] in FN else ()) + MORE.get(o['name'], ())) for o in evs]
-    return hashlib.md5((json.dumps([sh, evs], sort_keys=True, default=str) + ''.join(inspect.getsource(f) for f in dict.fromkeys(fs))).encode()).hexdigest()[:12]
+    return hashlib.md5((json.dumps([sh, evs, *before], sort_keys=True, default=str) + ''.join(inspect.getsource(f) for f in dict.fromkeys(fs))).encode()).hexdigest()[:12]
+def before(i): return [SH[i - 1], events(SH[i - 1])] if i and SH[i]['kind'] == 'split' and SH[i]['slide'] else []
 def frames_of(sh): return int(round(sh['t0'] * FPS)), int(round(sh['t1'] * FPS))
+def picture(i, t, evs=None):
+    """one finished picture of shot i, without the grain"""
+    sh = dict(SH[i]); u = (t - sh['t0']) / (sh['t1'] - sh['t0']); sh['_lv'] = [levels(q, sh['t1'] - sh['t0']) for q in pieces(sh)]
+    if before(i) and t < sh['t0'] + .4: sh['_under'] = under(i)
+    src = [Reel(dict(q, tin=q['tin'] + (t - sh['t0']) * q['speed'], speed=1.0), 1) for q in pieces(sh)]; img = overlays(base(sh, t, src, u), t, events(sh) if evs is None else evs); [x.close() for x in src]; return img
+def under(i): return picture(i - 1, SH[i]['t0'] - 1 / FPS, [o for o in events(SH[i - 1]) if o['t1'] < SH[i]['t0'] + .01])      # texts that run on are drawn on top
 def render_shot(i):
-    sh = dict(SH[i]); f0, f1 = frames_of(sh); n = f1 - f0; evs = events(sh); key = key_of(sh, evs); out = os.path.join(B, 'shots', f'{i:03d}.mp4')
+    sh = dict(SH[i]); f0, f1 = frames_of(sh); n = f1 - f0; evs = events(sh); key = key_of(sh, evs, before(i)); out = os.path.join(B, 'shots', f'{i:03d}.mp4')
     if os.path.exists(out + '.ok') and open(out + '.ok').read() == key: return i, 0
     sh['_lv'] = [levels(q, sh['t1'] - sh['t0']) for q in pieces(sh)]; src = [Reel(q, n) for q in pieces(sh)]; gr = 2.4 if src else 3.4
+    if before(i): sh['_under'] = under(i)
     enc = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-threads', '2', out], stdin=subprocess.PIPE)
     for k in range(n):
         t = (f0 + k) / FPS; img = base(sh, t, src, k / max(1, n - 1)); enc.stdin.write(L.finish(overlays(img, t, evs), f0 + k, gr).tobytes())
@@ -118,8 +134,7 @@ def render_shot(i):
     if enc.returncode: raise SystemExit(f'encoder failed on shot {i}')
     open(out + '.ok', 'w').write(key); return i, n
 def still(t):
-    i = next(k for k, a in enumerate(SH) if a['t0'] <= t < a['t1']); sh = dict(SH[i]); u = (t - sh['t0']) / (sh['t1'] - sh['t0']); sh['_lv'] = [levels(q, sh['t1'] - sh['t0']) for q in pieces(sh)]
-    src = [Reel(dict(q, tin=q['tin'] + (t - sh['t0']) * q['speed'], speed=1.0), 1) for q in pieces(sh)]; img = L.finish(overlays(base(sh, t, src, u), t, events(sh)), int(t * FPS), 2.4 if src else 3.4); [s.close() for s in src]
+    i = next(k for k, a in enumerate(SH) if a['t0'] <= t < a['t1']); img = L.finish(picture(i, t), int(t * FPS), 2.4 if pieces(SH[i]) else 3.4)
     p = os.path.join(B, A.out, f'{t:07.2f}.jpg'); img.save(p, quality=90); return p, i
 
 if __name__ == '__main__':

@@ -56,16 +56,15 @@ def card_frame(t, t0, t1, path, cam, hl=()):
 
 # ---------- split screen: two films, one slanted line ----------
 _smask = None
-def split_compose(left, right, t, t0, slide=True):
-    """left and right are 1920x1080 pictures whose own half is already in place"""
+def split_compose(left, right, t, t0, slide=True, under=None):
+    """left and right are 1920x1080 pictures whose own half is already in place; they close like two doors over the picture before (under)"""
     global _smask
     if _smask is None:
         m = Image.new('L', (W * 2, H * 2), 0); ImageDraw.Draw(m).polygon([(1016 * 2, 0), (W * 2, 0), (W * 2, H * 2), (904 * 2, H * 2)], fill=255); _smask = m.resize((W, H), Image.LANCZOS)
-    u = ease_out((t - t0) / 0.32) if slide else 1.0
-    if u >= 1: img = left.copy(); img.paste(right, (0, 0), _smask)
-    else:
-        img = Image.new('RGB', (W, H), (10, 12, 14)); d = int((1 - u) * 1000); img.paste(left, (-d, 0)); img.paste(right, (d, 0), _smask)
-    dr = ImageDraw.Draw(img); dr.polygon([(1008, 0), (1024, 0), (912, H), (896, H)], fill=(245, 242, 236)); return img
+    d = int((1 - ease_out((t - t0 + 1 / 24) / 0.36)) * 1010) if slide else 0
+    if d <= 0: d = 0; img = left.copy(); img.paste(right, (0, 0), _smask)
+    else: img = under.copy() if under else Image.new('RGB', (W, H), (10, 12, 14)); img.paste(left, (-d, 0), ImageChops.invert(_smask)); img.paste(right, (d, 0), _smask)
+    dr = ImageDraw.Draw(img); [dr.polygon([(a + s, 0), (a + 8 + s, 0), (a - 104 + s, H), (a - 112 + s, H)], fill=(245, 242, 236)) for a, s in ((1008, -d), (1016, d))]; return img
 
 def side_label(img, t, t0, t1, txt, side, half, strike=None, sub=None, y=800, size=118):
     """big label at the foot of one half of the split screen; strike = time when it is crossed out"""
@@ -212,9 +211,10 @@ def _rcard(kind, i, head, a, b, prog=1.0):
     d.rectangle([0, 0, w - 1, h - 1], outline=(150, 138, 108), width=3); d.line([(30, 92), (w - 30, 92)], fill=(178, 60, 52), width=4)
     if kind == 'rec':
         d.text((w / 2, 52), head, font=fit(head, TYPE, 40, w - 60), fill=INKC, anchor='mm'); f = font(BLACK, 170)
-        if prog: d.text((150, 210), a, font=f, fill=(70, 70, 74), anchor='mm'); d.text((412, 210), b, font=f, fill=(170, 34, 28), anchor='mm')
+        wide = len(b) > 1        # a two-figure number needs a little more room next to the arrow
+        if prog: d.text((134 if wide else 150, 210), a, font=f, fill=(70, 70, 74), anchor='mm'); d.text((430 if wide else 412, 210), b, font=f, fill=(170, 34, 28), anchor='mm')
         else: [d.line([(x - 78, 268), (x + 78, 268)], fill=(120, 112, 96), width=4) for x in (150, 412)]        # still empty: the numbers come with the voice
-        d.line([(258, 212), (292, 212)], fill=INKC, width=12); d.polygon([(320, 212), (286, 188), (286, 236)], fill=INKC); d.text((w / 2, 330), 'WEEKS', font=font(TYPE, 40), fill=INKC, anchor='mm')
+        ax = -12 if wide and prog else 0; d.line([(258 + ax, 212), (292 + ax, 212)], fill=INKC, width=12); d.polygon([(320 + ax, 212), (286 + ax, 188), (286 + ax, 236)], fill=INKC); d.text((w / 2, 330), 'WEEKS', font=font(TYPE, 40), fill=INKC, anchor='mm')
     return im
 def on_desk(img, im, cx, cy, ang, u):
     """puts a card on the desk with a soft shadow; u slides it in from below"""

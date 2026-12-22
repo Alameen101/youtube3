@@ -35,7 +35,7 @@ How it all began, from the first night off the train: https://youtu.be/t_jHtlOcS
 Film and cards (U.S. National Archives)
 • "Recruit Training", U.S. Marine Corps film, Parris Island, before the cut (reel 127-R-3261; shown here in black and white): https://catalog.archives.gov/id/542321905
 • "Recruit Training", U.S. Marine Corps film, Parris Island, 12 May 1965 (reels 127-R-3644 and 127-R-3645): https://catalog.archives.gov/id/542322628 and https://catalog.archives.gov/id/542322636
-• "The Beginning", U.S. Marine Corps film, San Diego, 1969: https://catalog.archives.gov/id/131065336
+• "The Beginning", U.S. Marine Corps film, San Diego and Camp Pendleton, 1969: https://catalog.archives.gov/id/131065336
 • "1st Infantry Training Regiment", U.S. Marine Corps film, Camp Geiger, 1962 (reels 127-R-3410 and 127-R-3411): https://catalog.archives.gov/id/542322305 and https://catalog.archives.gov/id/542322311
 • "Orange Beach, Viet Nam", U.S. Navy film, November 1965: https://catalog.archives.gov/id/84732
 • U.S. Army film of the Marines landing near Da Nang, April 1965 (111-LC-48887; shown here in black and white): https://catalog.archives.gov/id/29907
