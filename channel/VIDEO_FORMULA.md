@@ -2,6 +2,8 @@
 
 Use this for the next 8 videos, without changing it, then judge from YouTube Studio numbers (impressions, click-through rate, average view duration, retention graph).
 
+**Changed 22 December 2026 after the Video 9 research** (`research/REPORT_2026-12-22_video9_topic.md`): new lane, sharper title and thumbnail rules, 10–12 minutes. The new lane starts with Video 9, once the owner agrees to the topic.
+
 ## What the evidence says (YouTube public search and channel pages, 15–16 December)
 - The biggest recent hits in this niche are about **how ordinary servicemen lived and survived** inside the machines, not about the machines:
   - "How Submarine Sailors Sleep, Eat, and Survive for Months Underwater": 4.0M in 10 months
@@ -13,31 +15,36 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - Machine stories, "what if" stories and holiday stories gave us 3 views (videos 3 and 5).
 - Even big channels miss most of the time: Destinations of History's recent uploads mostly get 7K–40K, with one 1.6M breakout. Consistency matters more than any single video.
 
-## 1. Topic (lane chosen 20 December 2026)
-**Life in the U.S. Navy in the 1950s and 1960s, told with real footage.** Boot camp, submarines, carriers, destroyers, ships' crews, homecomings: one sailor's experience, start to finish. Real U.S. Navy film (National Archives, Naval Photographic Center) and photos only. No disasters, no nuclear explosions.
+## 1. Topic (lane changed 22 December 2026)
+**1960s Marine Corps boot camp and training, told with real footage.** National Archives film and photos only. No recruit deaths, no abuse cases, no combat gore.
 
-Why the Navy: the demand is proven (1960s Navy boot camp videos 190K, 136K and 102K in a month; submarine and carrier life in the millions), the National Archives holds a large amount of real Navy film from the period, video 6 already fits, and it is a different lane from Reception Station's Marines, so we don't compete with her for the same viewers.
+- **Why:** 32% of this lane's videos from the last 31 days passed 10,000 views (14% for military videos on small channels in general). Navy ship life, the lane of 20 December, had cooled to 0% for videos under a week old.
+- **Judge every topic by the last 7–14 days**, and list the misses next to the hits.
+- **Never copy a winning title.** Copies got a median of 366 views. Same crowd, new question.
+- **Best kind of question:** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000. Marines against the Army or Navy: weak.
+- **Weak:** first night, first 24 hours, comparing all branches, "how difficult was…".
+- Give the lane three videos before judging it.
 
 ## 2. Title
-**Every title ends with "(Real Footage)"** and names a year or decade. Prefer a question or a comparison viewers have an opinion about.
-A hardship and a number, from the viewer's point of view. Patterns:
-- "How [young sailors / crews] Survived [hardship] in [year/place]"
-- "A Young [Sailor/Airman]'s First [24 Hours / Week] at [place], [year]"
-- "What [X] Was Really Like in 1966"
-Not the cloned "12 Things You'll Never See Again" wording. Search the exact title before use.
+**Every title ends with "(Real Footage)"** and names a decade or the war. A question or a comparison that viewers have a side in. Search the exact wording before use.
 
 ## 3. Thumbnail
-One real face from the archive film, looking tense or tired; two to four words with the hardship or the number; red bar. Same style as video 6.
+- **Two people or two sides facing off**, not one face alone.
+- One short line that speaks to the man who was there ("WHICH ONE WERE YOU?"). With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
+- A frame from the real film works as well as an AI picture, and only then may the red tag say "REAL FOOTAGE".
+- Keep the bottom right corner clear for YouTube's time stamp.
 
-## 4. Video structure (9–11 minutes)
+## 4. Video structure (10–12 minutes, never over 12)
 1. **0:00–0:20, the hook.** Start inside the moment (the bus arriving, the hatch closing), with the strongest real clip. Say the hardship and the promise: what the viewer will find out. No logo, no title card, no "in this video".
 2. **0:20–0:45, the stakes.** Who he is, the year, why it mattered in the Cold War. One sentence each.
 3. **The body: 6–8 moments of 60–90 seconds**, in time order (day 1, week 1, …). Each moment opens with a question the viewer has ("Where did they sleep?") and ends pointing to the next one ("But the worst part came at night.").
 4. **Halfway (about 4:30), the worst part.** The hardest moment goes here to hold people in the middle.
 5. **The ending.** What it made of these men, then one line pointing to the next video, then the end screen (15–20 s). No long goodbye.
+- A comparison video uses rounds with a score on screen, and gives the verdict near the end.
+- End with a question viewers can answer from their own life (year, depot, weeks, platoon).
 - **No chapter title cards** that stop the story (the "FILE 01" cards in videos 4–6). Chapters stay in the description only.
 - A short subscribe ask once, around 2:00, after the first good moment.
 - Real people speaking: only from real archive film, with their real words.
 
 ## 5. Schedule
-**Two videos a week** (owner's decision, 17 December 2026), on two fixed days 3–4 days apart, for example **Wednesday and Saturday**. Each video gets at least 3 days before the next one goes up. Upload at the same time of day each time.
+**Two videos a week** (owner's decision, 17 December 2026), on two fixed days: **Thursday and Sunday**. Each video gets at least 3 days before the next one goes up. Upload at the same time of day each time.

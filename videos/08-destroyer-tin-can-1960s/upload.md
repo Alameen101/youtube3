@@ -4,6 +4,8 @@
 - **Live: https://youtu.be/k8Sjf7QZwI4** (published 20 December 2026, ahead of the planned Thursday 24 December).
 - Thumbnail in use: `thumbnail/thumbnail_GPT1_tin_can_sailor.jpg` (owner chose not to use Test & compare). Backup if click-through is under 3% after 7 days: `thumbnail_GPT3_survive_a_tin_can.jpg`.
 
+- **Check, 22 December 2026 (about 1.5 days):** 4 views, one comment. The Navy lane had cooled before we posted (see `research/REPORT_2026-12-22_video9_topic.md`).
+
 ## Publish (plan)
 - **Thursday 24 December 2026** (fixed days: Thursday and Sunday).
 
