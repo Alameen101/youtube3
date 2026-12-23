@@ -53,3 +53,17 @@ We thought videos posted close together were starved by YouTube. Her channel pos
 - Titles keep "(Real Footage)" and the "What … Was Really Like" or question shape.
 - Scripts from video 9 on: speak to the veterans directly ("If you served on a tin can, you remember…"), and end with a question for the comments.
 - Pinned comment on every video asking veterans where and when they served.
+
+## Check, 23 December 2026 (19:25 UTC)
+382 subscribers (251 on 20 December), 5 long videos.
+
+| Her video | Views | Age |
+|---|---|---|
+| Vietnam, 1965: What Were the First Marines Walking Into? (Real Footage) | 2.1K | 22 hours |
+| Harder Than Boot Camp? Marine Infantry Training in the 1960s (Real Footage) | 35.6K (32K the day before) | 3 days |
+| What a Marine Drill Instructor Was Really Like in the 1960s (Real Footage) | 21.3K | 6 days |
+| Hollywood Marines: What San Diego Boot Camp Was Really Like in 1969 (Real Footage) | 7.5K | 11 days |
+| Parris Island vs. San Diego in 1966: Which Marines Really Had It Harder? (Real Footage) | 30K | 13 days |
+
+- People are still watching the subject this week, right before Christmas: the infantry training video gained about 3,000 views in 30 hours.
+- Her first video away from training (Vietnam) has 2.1K after 22 hours; the training video had 15K at 23 hours. One video proves little, but it points the same way as our plan: stay with boot camp and training.

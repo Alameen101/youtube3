@@ -2,6 +2,7 @@
 
 ## Published
 - **Live: https://youtu.be/B_qCMbYbuvU** (published 22 December 2026, about 19:58 UTC, two days before the planned Thursday 24 December). Checked at 20:00 UTC: right title, right thumbnail, 11:14 long.
+- **Check, 23 December 2026, 19:23 UTC (about 23.5 hours):** 15 views on the channel page, 18 on the search page; 5 subscribers (no change). At about the same age Video 4 had 23 to 39 and Video 2 between 22 and 53; Videos 5, 6 and 8 had 2 to 4. It is the first result for the words of its own title, but not in the first 20 for "1960s marine boot camp" (Video 7 is 17th). Description and all six chapters are right. No CC sign in search, so the subtitle file may be missing: owner to check.
 
 ## File
 - `Video9_12_Weeks_vs_8_Weeks_final.mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).
@@ -87,10 +88,18 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 - Left out: recruit deaths and abuse cases, combat, wounded men, the sound of the 1969 film.
 
 ## After upload: record these
+Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_log.csv`). The other numbers come from the owner's YouTube Studio screenshots.
 
-| Measure | 48 hours | 7 days |
-|---|---|---|
-| Views | | |
-| Impressions click-through rate | | |
-| Average view duration | | |
-| Subscribers gained | | |
+| Measure | 1 day | 48 hours | 7 days |
+|---|---|---|---|
+| Views | 15 to 18 | | |
+| Impressions | | | |
+| Impressions click-through rate | | | |
+| Average view duration | | | |
+| Subscribers gained | 0 | | |
+
+What to do with the 48-hour numbers (same rule as Video 4):
+- **Under 1,000 impressions:** YouTube has hardly shown it. Change nothing and wait for day 5 (Video 7 went from 12 views on day 3 to 142 on day 5).
+- **Over 1,000 impressions, click-through rate under 2%:** people see it and don't click. Put the second-choice thumbnail on.
+- **Over 1,000 impressions, 2% or more:** the title and thumbnail work. Leave them, and look at how long people watch.
+- **Average view duration under 3:20 (30%):** the opening loses people. Fix it in the next script.
