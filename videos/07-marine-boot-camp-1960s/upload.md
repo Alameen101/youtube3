@@ -85,7 +85,9 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 
 | Measure | 48 hours | 7 days |
 |---|---|---|
-| Views | | |
+| Views | not read (12 at 70 hours) | 147 |
 | Impressions click-through rate | | |
 | Average view duration | | |
 | Subscribers gained | | |
+
+Between day 3 and day 5 it went from 12 to 142 views, then stopped. 1 comment.

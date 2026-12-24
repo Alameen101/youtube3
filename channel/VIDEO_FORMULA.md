@@ -19,6 +19,7 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 **1960s Marine Corps boot camp and training, told with real footage.** National Archives film and photos only. No recruit deaths, no abuse cases, no combat gore.
 
 - **Why:** 32% of this lane's videos from the last 31 days passed 10,000 views (14% for military videos on small channels in general). Navy ship life, the lane of 20 December, had cooled to 0% for videos under a week old.
+- **Who does what (owner's decision, 24 December 2026, from Video 10):** the owner does the topic research and sends the topic. Claude checks that there is enough real film and that the facts have two sources, then writes the script.
 - **Judge every topic by the last 7–14 days**, and list the misses next to the hits.
 - **Never copy a winning title.** Copies got a median of 366 views. Same crowd, new question.
 - **Best kind of question:** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000. Marines against the Army or Navy: weak.
