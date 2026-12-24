@@ -8,6 +8,7 @@
 - **Check, 24 December 2026 (3.7 days):** 21 views (5 the day before), 4 comments. Three hours later: 27 views.
 - **Check, 24 December 2026, 21:36 UTC (4 days):** 73 views on the channel page, 77 on the search page a minute later: about 11 views an hour, the same speed as Video 4 at its best (13 December). The push started on day 4, after four comments on 21 views. Not known yet whether it comes from YouTube or from somebody sharing it: needs the owner's Studio page (Video 8 → Analytics → Reach → traffic sources). Do not change title or thumbnail while it moves.
 - **Studio dashboard, 24 December 2026, 21:50 UTC (4 days 1 hour):** **256 views, 2 likes, 4 comments.** The public page lags far behind while a video moves (77 at the same time). About 250 views in one day: the best day any of our videos has had, and now our most viewed long video. Impressions, click-through rate and traffic source still missing.
+- **Ten minutes later (22:00 UTC):** 292 views, so +36 in ten minutes, or about 200 an hour if it holds (Studio counts in steps). Best speed of any earlier video: about 11 an hour (Video 4, 13 December). Channel still at 9 subscribers.
 
 ## Publish (plan)
 - **Thursday 24 December 2026** (fixed days: Thursday and Sunday).
