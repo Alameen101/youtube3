@@ -5,7 +5,7 @@
 - Thumbnail in use: `thumbnail/thumbnail_GPT1_tin_can_sailor.jpg` (owner chose not to use Test & compare). Backup if click-through is under 3% after 7 days: `thumbnail_GPT3_survive_a_tin_can.jpg`.
 
 - **Check, 22 December 2026 (about 1.5 days):** 4 views, one comment. The Navy lane had cooled before we posted (see `research/REPORT_2026-12-22_video9_topic.md`).
-- **Check, 24 December 2026 (3.7 days):** 21 views (5 the day before), 4 comments.
+- **Check, 24 December 2026 (3.7 days):** 21 views (5 the day before), 4 comments. Three hours later: 27 views, so at that moment the fastest of our videos.
 
 ## Publish (plan)
 - **Thursday 24 December 2026** (fixed days: Thursday and Sunday).

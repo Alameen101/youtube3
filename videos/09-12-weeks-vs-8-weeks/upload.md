@@ -4,6 +4,7 @@
 - **Live: https://youtu.be/B_qCMbYbuvU** (published 22 December 2026, about 19:58 UTC, two days before the planned Thursday 24 December). Checked at 20:00 UTC: right title, right thumbnail, 11:14 long.
 - **Check, 23 December 2026, 19:23 UTC (about 23.5 hours):** 15 views on the channel page, 18 on the search page; 5 subscribers (no change). At about the same age Video 4 had 23 to 39 and Video 2 between 22 and 53; Videos 5, 6 and 8 had 2 to 4. It is the first result for the words of its own title, but not in the first 20 for "1960s marine boot camp" (Video 7 is 17th). Description and all six chapters are right. No CC sign in search, so the subtitle file may be missing: owner to check.
 - **Check, 24 December 2026, 14:24 UTC (about 42 hours, owner's Studio content list and channel page):** 63 views, 1 comment; channel at 7 subscribers (5 the day before). At the same age Video 2 had about 69, Video 1 had 71 at 48 hours, Video 4 about 150. Those three ended at 1.6 to 2.4 times their 42-hour number, which would put this one at about 100 to 150 unless a later push comes, as with Video 7 (day 3 to 5). Impressions and click-through rate still missing (Studio → Analytics → Reach).
+- **Check, 24 December 2026, 17:24 UTC (45 hours):** 65 views (+2 in 3 hours, so it has slowed down). Channel at 8 subscribers. Still no CC sign in search on Videos 8 and 9. The channel has no playlist yet.
 
 ## File
 - `Video9_12_Weeks_vs_8_Weeks_final.mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).
@@ -93,7 +94,7 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 | Measure | 1 day | 48 hours | 7 days |
 |---|---|---|---|
-| Views | 15 to 18 | | |
+| Views | 15 to 18 | 65 (at 45 hours) | |
 | Impressions | | | |
 | Impressions click-through rate | | | |
 | Average view duration | | | |
