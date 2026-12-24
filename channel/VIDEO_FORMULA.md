@@ -25,6 +25,7 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - **Best kind of question:** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000. Marines against the Army or Navy: weak.
 - **Weak:** first night, first 24 hours, comparing all branches, "how difficult was…".
 - Give the lane three videos before judging it.
+- **24 December 2026, to watch:** Video 8 (1960s Navy life) got about 250 views in one day on day 4, while Video 9 (boot camp) stood at 67 after two days. One day proves little. If Video 8 keeps going on 25 December, 1960s Navy life goes back on the list next to boot camp, because the next video is shown first to the people who watched the last one that worked.
 
 ## 2. Title
 **Every title ends with "(Real Footage)"** and names a decade or the war. A question or a comparison that viewers have a side in. Search the exact wording before use.
