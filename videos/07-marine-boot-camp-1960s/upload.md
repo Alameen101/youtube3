@@ -14,9 +14,9 @@
 
 ## Title
 
-**How Young Men Survived Marine Boot Camp in the 1960s**
+**How Young Men Survived 1960s Marine Boot Camp (Real Footage)**
 
-- **Change asked for on 24 December 2026** (the video stopped at 147 views, so nothing to lose): **How Young Men Survived 1960s Marine Boot Camp (Real Footage)**. Searched the same day: not in use. "1960s Marine Boot Camp" is in the title of the subject's biggest recent hit (341K), and "(Real Footage)" is true here: every picture is real film. Leave the thumbnail.
+- **New title, live since the evening of 24 December 2026** (148 views at that moment). Until then: "How Young Men Survived Marine Boot Camp in the 1960s". Changed because the video had stopped, so nothing to lose. Searched the same day: not in use. "1960s Marine Boot Camp" is in the title of the subject's biggest recent hit (341K), and "(Real Footage)" is true here: every picture is real film. Leave the thumbnail.
 - The wording "Survived Marine Boot Camp in the 1960s" was searched on YouTube on 16 December: not in use. Search it once more on publishing day.
 - Spares (for Test & compare later): "What Marine Boot Camp Was Really Like in the 1960s (Real Film)"; "The Train to Parris Island: Marine Boot Camp in the 1960s".
 
