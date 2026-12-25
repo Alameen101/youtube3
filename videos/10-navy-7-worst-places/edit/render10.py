@@ -1,0 +1,165 @@
+# Renders video 10 from timeline10.py: every shot becomes its own small MP4 (kept until its picture or texts change), then all are
+# joined. Film is streamed frame by frame from the archive reels, graded, cropped to 16:9 and gets its texts on top.
+# Usage: python3 render10.py BUILD_DIR [--stills 12.5,80] [--jobs 4] [--only 3,7]
+import os, sys, json, subprocess, argparse, hashlib, inspect
+from multiprocessing import Pool
+import numpy as np
+from PIL import Image, ImageFilter
+HERE = os.path.dirname(os.path.abspath(__file__)); VID = os.path.dirname(HERE); sys.path.insert(0, HERE)
+import look10 as L, gfx10 as G, timeline10 as T
+ap = argparse.ArgumentParser(); ap.add_argument('build'); ap.add_argument('--stills', default=''); ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--out', default='stills'); ap.add_argument('--only', default='', help='comma list of shot numbers')
+A = ap.parse_args(); B = A.build; W, H, FPS = 1920, 1080, T.FPS
+FILM = os.environ.get('FILM_DIR', '/tmp/claude-0/-home-user-youtube3/e25dbb8c-31ee-5f8b-91f1-07105f4c65bc/scratchpad/v10film')
+TL = T.build(); SH, OV, END = TL['shots'], TL['over'], TL['end']
+HD = {'RC', 'MV', 'MF', 'MC'}      # 1920x1080 at 24 pictures a second with a 4:3 picture inside; all others are 720x480 at 60
+BAL = json.load(open(os.path.join(HERE, 'data', 'balance.json')))      # per reel: black, white, middle per colour and saturation, measured by data/balance.py
+SW, SHH = 1440, 1080
+def path(reel): return os.path.join(FILM, T.REELS[reel][0] + '.mp4')
+def crop(q): return 'crop=1440:1080:240:0' if q['reel'] in HD else 'crop=686:468:17:6,scale=1440:1080:flags=lanczos'
+
+def cadence(q, dur):
+    """The small reels hold every film picture for two or three sixtieths of a second. Picks the sixtieths that show one new film picture each,
+    so that movement stays smooth at 24 pictures a second. Returns frame numbers counted from the start of the shot."""
+    if q['reel'] in HD: return None
+    n = int(np.ceil(dur * q['speed'] * 24)) + 6; p = os.path.join(B, 'levels', f"cad_{q['reel']}_{q['tin']:.3f}_{n}.json")
+    if os.path.exists(p): return json.load(open(p))
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f'{n / 24 + .3:.3f}', '-i', path(q['reel']), '-vf', 'crop=686:468:17:6,scale=240:180:flags=area,format=gray', '-fps_mode', 'passthrough', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout
+    v = np.frombuffer(raw, np.uint8).reshape(-1, 180, 240).astype(np.float32); m = len(v); n = min(n, int((m - 3) / 2.5)); D = {}; sharp = np.abs(np.diff(v, axis=2)).mean((1, 2)); sharp = sharp / (np.median(sharp) + 1e-6)
+    d = lambda i, j: D.setdefault((i, j), float(np.abs(v[i] - v[j]).mean())); ref = np.median([d(i, i + 2) for i in range(0, m - 2, 3)]) + 1e-3
+    best = {i: (0.6 * float(sharp[i]), [i]) for i in range(min(5, m))}
+    for k in range(1, n):        # each step is two or three sixtieths, never further than two away from the even rhythm
+        nx = {}
+        for i, (s, seq) in best.items():
+            for st in (2, 3):
+                j = i + st
+                if j >= m or abs(j - 2.5 * k - 2) > 2.6: continue
+                val = s + min(1.0, d(i, j) / ref) + 0.6 * float(sharp[j])
+                if j not in nx or val > nx[j][0]: nx[j] = (val, seq + [j])
+        best = nx or best
+    out = max(best.values(), key=lambda b: b[0])[1]; os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(out, open(p + f'.{os.getpid()}', 'w')); os.replace(p + f'.{os.getpid()}', p); return out
+
+def levels(q, dur):
+    """automatic levels from a few small samples of the shot, on top of the balance of its reel (removes the faded-print cast), soft S-curve"""
+    key = f"{q['reel']}_{q['tin']:.2f}_{dur:.2f}_{q['floor']}_{q['lift']}_{'o' if q.get('own') else 'r' + hashlib.md5(json.dumps(BAL[q['reel']]).encode()).hexdigest()[:6]}"; p = os.path.join(B, 'levels', key + '.json')
+    if os.path.exists(p): return json.load(open(p))
+    secs = max(0.3, dur * q['speed'])
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f'{secs:.3f}', '-i', path(q['reel']), '-vf', f"{'crop=1440:1080:240:0' if q['reel'] in HD else 'crop=686:468:17:6'},scale=240:180:flags=area,fps={max(4, 9 / secs):.3f}", '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.uint8).reshape(-1, 180, 240, 3)[:, 8:-8, 8:-8].astype(np.float32); x = np.arange(256, dtype=np.float32); fl = q['floor']; src = [a[..., c] for c in range(3)]; ends, md = [], (1, 1, 1)
+    if q.get('own'):
+        for v in src: lo, hi = np.percentile(v, 0.5), np.percentile(v, 99.5); ends.append((lo, max(hi, lo + fl)))
+    else:
+        black, white, md, _ = BAL[q['reel']]; sp = np.subtract(white, black); v = ((a - np.float32(black)) / np.float32(sp)) @ np.float32((.30, .59, .11)); lo, hi = np.percentile(v, 0.5), np.percentile(v, 99.5); hi = max(hi, lo + fl / sp.mean())
+        ends = [(k + lo * w, k + hi * w) for k, w in zip(black, sp)]
+    def curve(lo, hi, g): y = np.clip((x - lo) / (hi - lo), 0, 1) ** g; y = y + 0.16 * np.sin(np.pi * y) * (y - 0.5); return 6 + y * 243
+    for g in np.arange(1.0, 0.54, -0.03):
+        cv = [curve(lo, hi, g * m) for (lo, hi), m in zip(ends, md)]; mean = float(np.mean([np.interp(v, x, k).mean() for v, k in zip(src, cv)]))
+        if mean >= q['lift']: break
+    if q.get('soft'): cv = [k * (1 - q['soft']) + x * q['soft'] for k in cv]
+    lut = [int(v) for k in cv for v in np.clip(k, 0, 255)]
+    os.makedirs(os.path.join(B, 'levels'), exist_ok=True); json.dump(lut, open(p + f'.{os.getpid()}', 'w')); os.replace(p + f'.{os.getpid()}', p); return lut
+
+def matrix(sat, tone): k = (1 - sat) / 3; return tuple(v * g for g, row in zip(tone, ((sat + k, k, k, 0), (k, sat + k, k, 0), (k, k, sat + k, 0))) for v in row)
+MATS = {r: matrix(b[3], (1.01, 1.0, 0.985)) for r, b in BAL.items()}
+def graded(img, q, lut): return img.point(lut).convert('RGB', MATS[q['reel']])
+
+class Reel:
+    """streams the frames of one film shot"""
+    def __init__(s, q, n, picks=None):
+        sp = q['speed']; hd = q['reel'] in HD; secs = n / FPS * sp + (0.4 if hd else 0.6)
+        if hd: vf = 'setpts=PTS-STARTPTS,fps=24'; dn = 'hqdn3d=0.8:0.8:2:2'
+        else: vf = "select='" + '+'.join(f'eq(n,{i})' for i in picks) + "',setpts=N/24/TB"; dn = 'hqdn3d=1.4:1.4:3:3'
+        slow = '' if abs(sp - 1) < 1e-3 else f",setpts=PTS/{sp:.5f}," + (f'minterpolate=fps={FPS}:mi_mode=blend' if sp < 0.93 else f'fps={FPS}')
+        s.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f'{secs:.3f}', '-i', path(q['reel']), '-vf', f'{vf}{slow},{dn},{crop(q)},unsharp=5:5:{0.45 if hd else 0.7}:5:5:0', '-r', str(FPS), '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE, bufsize=SW * SHH * 3); s.last = None
+    def read(s):
+        raw = s.p.stdout.read(SW * SHH * 3)
+        if len(raw) == SW * SHH * 3: s.last = Image.frombytes('RGB', (SW, SHH), raw)
+        if s.last is None: raise SystemExit('no film frames')
+        return s.last
+    def close(s): s.p.stdout.close(); s.p.wait()
+
+def view(img, z, x, y, w=W, h=H):
+    """16:9 piece of the 4:3 picture: x and y (0..1) say where the piece sits, z is the zoom"""
+    iw, ih = img.size; cw = iw / z; ch = cw * h / w
+    if ch > ih: ch = ih; cw = ch * w / h
+    x0, y0 = (iw - cw) * L.clamp(x), (ih - ch) * L.clamp(y); return img.resize((w, h), Image.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
+def half(img, q, right, u):
+    """one half of the split screen, almost at the film's own size"""
+    z = q['z'] + 0.05 * u; ch = SHH / z; cw = 1040 / z; x0 = min(max(q['x'] * SW - cw / 2, 0), SW - cw); y0 = (SHH - ch) * q['y']; part = img.resize((1040, H), Image.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch)); out = Image.new('RGB', (W, H)); out.paste(part, (W - 1040 if right else 0, 0)); return out
+def film_look(sh, img, u):
+    e = L.ease(u) if sh['kind'] == 'still' else u; im = view(img, L.lerp(*sh['z'], e), L.lerp(*sh['x'], e), L.lerp(*sh['y'], e))
+    if sh['blur']: im = im.resize((W // 8, H // 8), Image.BOX).filter(ImageFilter.GaussianBlur(sh['blur'] / 6)).resize((W, H), Image.BICUBIC)
+    return L.dim(im, sh['dim'])
+_still = {}
+def still_img(q):
+    if q['pic'] not in _still: _still[q['pic']] = Image.open(os.path.join(VID, 'media', 'stills', q['pic'])).convert('RGB')
+    return _still[q['pic']]
+
+FN = {'typed': L.typed, 'big': L.big, 'change': L.change, 'stack': L.stack, 'side_label': G.side_label, 'subscribe': G.subscribe, 'counter': G.counter, 'rank': G.rank, 'ladder': G.ladder, 'figures': G.figures, 'crowd': G.crowd,
+      'thermo': G.thermo, 'daybar': G.daybar, 'days': G.days, 'vmap': G.vmap, 'dream': G.dream, 'comment': G.comment}
+ORDER = {'figures': 0, 'crowd': 0, 'dream': 0, 'comment': 0, 'vmap': 1, 'typed': 2, 'big': 3, 'rank': 8, 'tag': 9}
+def overlays(img, t, evs):
+    for o in evs:
+        if not (o['t0'] - 1e-6 <= t < o['t1'] + (0.3 if o['name'] == 'subscribe' else 0)): continue
+        n, kw = o['name'], o['kw']
+        if n == 'tag': img = L.tag(img, t, o['t0'], **kw)
+        elif n == 'end_card': img = G.end_card(img, t, o['t0'], **kw)
+        else: img = FN[n](img, t, o['t0'], o['t1'], **kw)
+    return img
+def events(a): return sorted((o for o in OV if o['t0'] < a['t1'] and o['t1'] + 0.3 > a['t0']), key=lambda o: (ORDER.get(o['name'], 4), o['t0']))
+
+def base(sh, t, src, u):
+    k = sh['kind']
+    if k == 'film': return film_look(sh, graded(src[0].read(), sh, sh['_lv'][0]), u)
+    if k == 'still': return film_look(sh, graded(still_img(sh), sh, sh['_lv'][0]), u)
+    if k == 'split':
+        a, b = [half(graded(s.read(), q, lv), q, i == 1, u) for i, (s, q, lv) in enumerate(zip(src, (sh['left'], sh['right']), sh['_lv']))]; return G.split_compose(a, b, t, sh['t0'], sh['slide'], sh.get('_under'))
+    raise SystemExit(k)
+def pieces(sh): return [sh] if sh['kind'] == 'film' else [sh['left'], sh['right']] if sh['kind'] == 'split' else []
+def looks(sh): return [levels(q, sh['t1'] - sh['t0']) for q in (pieces(sh) or [dict(sh, speed=1.0)])]
+
+# a finished shot is kept until its own spec, its texts, or the code that draws exactly those things changes
+COMMON = (L.finish, L.grain, L.vignette, L.layer, L.words, L.dim, L.band)
+DEPS = {'film': (film_look, graded, view, levels, crop, cadence, Reel), 'split': (half, G.split_compose, graded, levels, crop, cadence, Reel), 'still': (film_look, graded, view, levels, still_img)}
+MORE = {'tag': (L.tag,), 'end_card': (G.end_card,), 'vmap': (G.base_map, G.xy), 'figures': (G.person,), 'crowd': (G.person,), 'dream': (G.on_desk, L.paper), 'rank': (G.mid,)}
+def key_of(sh, evs, before=()):
+    fs = list(COMMON) + list(DEPS[sh['kind']]); [fs.extend(((FN[o['name']],) if o['name'] in FN else ()) + MORE.get(o['name'], ())) for o in evs]; bal = [BAL[q['reel']] for q in (pieces(sh) or [sh])]
+    return hashlib.md5((json.dumps([sh, evs, bal, *before], sort_keys=True, default=str) + ''.join(inspect.getsource(f) for f in dict.fromkeys(fs))).encode()).hexdigest()[:12]
+def before(i): return [SH[i - 1], events(SH[i - 1])] if i and SH[i]['kind'] == 'split' and SH[i]['slide'] else []
+def frames_of(sh): return int(round(sh['t0'] * FPS)), int(round(sh['t1'] * FPS))
+def picture(i, t, evs=None):
+    """one finished picture of shot i, without the grain"""
+    sh = dict(SH[i]); dur = sh['t1'] - sh['t0']; u = (t - sh['t0']) / dur; sh['_lv'] = looks(sh); src = []
+    if before(i) and t < sh['t0'] + .4: sh['_under'] = under(i)
+    for q in pieces(sh):
+        k = int((t - sh['t0']) * q['speed'] * 24); c = cadence(q, dur); src.append(Reel(dict(q, tin=q['tin'] + (k / 24 if c is None else c[min(k, len(c) - 1)] / 60), speed=1.0), 1, [0]))
+    img = overlays(base(sh, t, src, u), t, events(sh) if evs is None else evs); [x.close() for x in src]; return img
+def under(i): return picture(i - 1, SH[i]['t0'] - 1 / FPS, [o for o in events(SH[i - 1]) if o['t1'] < SH[i]['t0'] + .01])      # texts that run on are drawn on top
+def render_shot(i):
+    sh = dict(SH[i]); f0, f1 = frames_of(sh); n = f1 - f0; evs = events(sh); key = key_of(sh, evs, before(i)); out = os.path.join(B, 'shots', f'{i:03d}.mp4')
+    if os.path.exists(out + '.ok') and open(out + '.ok').read() == key: return i, 0
+    dur = sh['t1'] - sh['t0']; sh['_lv'] = looks(sh); src = [Reel(q, n, cadence(q, dur)) for q in pieces(sh)]
+    if before(i): sh['_under'] = under(i)
+    enc = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-threads', '2', out], stdin=subprocess.PIPE)
+    for k in range(n):
+        t = (f0 + k) / FPS; img = base(sh, t, src, k / max(1, n - 1)); enc.stdin.write(L.finish(overlays(img, t, evs), f0 + k, 2.4).tobytes())
+    enc.stdin.close(); enc.wait(); [s.close() for s in src]
+    if enc.returncode: raise SystemExit(f'encoder failed on shot {i}')
+    open(out + '.ok', 'w').write(key); return i, n
+def still(t):
+    i = next(k for k, a in enumerate(SH) if a['t0'] <= t < a['t1']); img = L.finish(picture(i, t), int(t * FPS), 2.4)
+    p = os.path.join(B, A.out, f'{t:07.2f}.jpg'); img.save(p, quality=90); return p, i
+
+if __name__ == '__main__':
+    os.makedirs(os.path.join(B, 'shots'), exist_ok=True)
+    if A.stills:
+        os.makedirs(os.path.join(B, A.out), exist_ok=True)
+        with Pool(A.jobs) as pool: print('\n'.join(f'{p} shot {i}' for p, i in pool.map(still, [float(x) for x in A.stills.split(',')], chunksize=1)))
+        sys.exit()
+    todo = sorted([int(x) for x in A.only.split(',')] if A.only else range(len(SH)), key=lambda i: -(SH[i]['t1'] - SH[i]['t0'])); done = 0
+    with Pool(A.jobs) as pool:
+        for i, n in pool.imap_unordered(render_shot, todo, chunksize=1):
+            done += 1
+            if n and done % 10 == 0: print(f'{done}/{len(SH)}', flush=True)
+    if A.only: sys.exit()
+    with open(os.path.join(B, 'list.txt'), 'w') as f: f.writelines(f"file '{os.path.abspath(os.path.join(B, 'shots', f'{i:03d}.mp4'))}'\n" for i in range(len(SH)))
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', os.path.join(B, 'list.txt'), '-c', 'copy', os.path.join(B, 'video10_silent.mp4')], check=True); print('joined', os.path.join(B, 'video10_silent.mp4'))
