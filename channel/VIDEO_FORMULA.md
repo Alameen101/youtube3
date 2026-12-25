@@ -38,7 +38,7 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 
 ## 3. Thumbnail
 - **Two people or two sides facing off**, not one face alone. The left man looks to the right, the right man looks to the left.
-- One short line that speaks to the man who was there ("WERE YOU A TIN CAN SAILOR?" on Video 8, our best so far; "WHICH ONE WERE YOU?" on Video 9 did not help). With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
+- One short line that speaks to the man who was there ("WERE YOU A TIN CAN SAILOR?" on Video 8, our best so far; "WHICH ONE WERE YOU?" on Video 9 did not help). People do answer it: under Video 8 a carrier sailor wrote "Nope, 3 Bird Farms here!". With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
 - A frame from the real film works as well as an AI picture, and only then may the red tag say "REAL FOOTAGE".
 - Real frames: make a clean still with `channel/film_still.py`, then darken the background behind the man and put light on his face (example: `videos/09-12-weeks-vs-8-weeks/edit/thumb9.py`).
 - Keep the bottom right corner clear for YouTube's time stamp: at 1920 pixels wide, words at the bottom end before 1670. Always look at it at phone size (360 pixels wide) with a time stamp drawn on it.
