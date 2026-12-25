@@ -93,3 +93,8 @@ All of these were looked at. None was used in an earlier video.
 - To look for at the edit: a free Navy photo of Marvin Shields. If there is none, his name on screen is enough.
 - No YouTube music, no AI music. The voice stays as recorded.
 - In the description: credit the newspaper for Max's story, and name the National Archives.
+
+## Finished file, 25 December 2026
+- `Video10_7_Worst_Places_Navy_final.mp4`: 11:00 (660.29 s), 1920x1080, 24 pictures a second, 293 MB, -14.6 LUFS, highest peak -1.8 dBFS. Sound and picture are in step (0 ms).
+- Fixed after the first full render: the river shot at 8:00 ran into another scene; the subscribe button lay over the men at 2:45; graphics that darken the film now start and end exactly with the cut.
+- For the next video: put the label times on the same 1/24 second grid as the cuts. In this one a small label can stay one picture (1/24 second) too long after a cut. Nobody can see it while the film runs, so it was left.
