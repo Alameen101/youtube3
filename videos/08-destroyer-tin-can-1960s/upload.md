@@ -12,6 +12,7 @@
 - **Ten minutes later (22:00 UTC):** 292 views, so +36 in ten minutes, or about 200 an hour if it holds (Studio counts in steps). Best speed of any earlier video: about 11 an hour (Video 4, 13 December). Channel still at 9 subscribers.
 - **22:25 UTC:** 349 views (+57 in 25 minutes, about 140 an hour), still 2 likes, 4 comments, 9 subscribers.
 - **25 December 2026, comments.** One from a former signalman, second class: first ship USS Radford (DD-446), 1961, Pearl Harbor, then other ships of the Pacific cruiser and destroyer force. The facts fit: a Fletcher-class ship like USS Braine, based in Hawaii from 1949 on. One more: "Nope, 3 Bird Farms here ! And one Tender !", so a carrier sailor answered the question on the thumbnail (WERE YOU A TIN CAN SAILOR?). Replies were written for the owner. Both lead to Video 10: the worst place the Navy ever sent you, and the flight deck.
+- **Check, 25 December 2026, 20:43 UTC (5 days):** 640 views on the channel page (497 at 06:36 UTC): about 10 an hour, so it is still growing. Video 7 went from 162 to 197 in the same 14 hours. Channel at 11 subscribers. Navy life is what YouTube is showing for this channel, which fits Video 10. No change to title or thumbnail.
 
 ## Publish (plan)
 - **Thursday 24 December 2026** (fixed days: Thursday and Sunday).

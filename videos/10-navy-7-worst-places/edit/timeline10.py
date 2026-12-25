@@ -87,7 +87,7 @@ def spots(new, t, label, old=()):
     """map points: older numbers are there from the start without a name, the new one comes in at t"""
     return [(n, SPOT[n][0], SPOT[n][1], '', 0, SPOT[n][2]) for n in old] + [(new, SPOT[new][0], SPOT[new][1], label, round(t, 3), SPOT[new][2])]
 def vmap(t0, t1, pts, **kw):
-    fx(t0, 'slide', .13); [fx(p[4], 'hit', .15) for p in pts if p[4]]; return over('vmap', t0, t1, pts=pts, **{k: (round(v, 3) if isinstance(v, float) else v) for k, v in kw.items()})
+    fx(t0, 'slide', .09); [fx(p[4], 'hit', .15) for p in pts if p[4]]; return over('vmap', t0, t1, pts=pts, **{k: (round(v, 3) if isinstance(v, float) else v) for k, v in kw.items()})
 WHITE_, GOLD_, SILVER_, RED_ = (245, 242, 236), (255, 206, 38), (224, 228, 232), (232, 62, 50)
 ICE, SEA = (150, 208, 238), (182, 218, 214)
 
@@ -175,7 +175,7 @@ def build():
     film(c('there are two new'), 'ED', '0:40.2', y=(.35, .35), gain=(1.02, .97, 1.05))
     film(c('the next place'), 'KH', '0:52.0', y=(.45, .45))
     film(c('and a lot louder'), 'KH', '9:06.1', y=(.45, .45))
-    fx(c('and a lot louder') - .25, 'jet', .30, dur=3.2)
+    fx(c('and a lot louder') - .25, 'jet', .25, dur=3.2)
 
     # ===================================================== PART 3: 6, the flight deck; 5, the gun line =====================================================
     PART = 3
@@ -199,10 +199,10 @@ def build():
     film(c('at the time'), 'K8', '3:49.5', y=(.3, .3), tag=K68)
     film(c('but at least you'), 'KH', '5:24.0', y=(.5, .5))
     film(c('for that you needed'), 'HE', '0:23.6', y=(.3, .3))
-    t = c('number five'); film(t, 'HE', '3:54.72', y=(.4, .4)); fx(t - .04, 'crack', .55); rank(t, 5, 'THE GUN LINE', c('a destroyer on'), c('that was the water') + .1, c('number four on', s=3) - LEAD)
+    t = c('number five'); film(t, 'HE', '3:54.72', y=(.4, .4)); fx(t - .04, 'crack', .48); rank(t, 5, 'THE GUN LINE', c('a destroyer on'), c('that was the water') + .1, c('number four on', s=3) - LEAD)
     film(c('that was the water'), 'HE', '3:28.0', x=(.3, .3), y=(.4, .4))
     vmap(c('that was the water') + .1, c('and fired over') - LEAD, spots(5, c('just off the coast', w=3), 'GUN LINE', old=(6,)), line=c('the water just', w=1))
-    film(c('and fired over'), 'HE', '5:04.42', y=(.4, .4)); fx(c('and fired over') - .04, 'crack', .5)
+    film(c('and fired over'), 'HE', '5:04.42', y=(.4, .4)); fx(c('and fired over') - .04, 'crack', .44)
     film(c('for the troops'), 'SD', '7:00.0', y=(.45, .45), tag=SHORE, own=True, soft=.1)
     film(c('day or night'), 'SD', '15:16.0', y=(.45, .45))
     film(c('in june'), 'SD', '3:12.0', y=(.45, .45))
@@ -376,7 +376,8 @@ def build():
     film(te, 'HE', '9:19.5', win=('9:18.8', '9:41.3'), y=(.4, .4), tag=False); over('end_card', te - LEAD, end); clicks(te + .3, 'NEXT: WHY SAILORS CALLED THEM TIN CANS', 26, .07)
 
     # ---------- quiet beds under the film: wind on the ice, sea around the ships ----------
-    a = c('number seven', s=2) - .2; fx(a, 'wind', .085, dur=round(c('if you like true', s=2) - a, 2)); a = c('number five', s=3); fx(a, 'sea', .07, dur=round(c('from number four', s=3) - a, 2)); a = c('and he spent his', s=6) + 3.0; fx(a, 'sea', .06, dur=round(c('so was the navy the', s=6) - a, 2))
+    fx(0.0, 'clippers', .07, dur=round(c('he was a farm boy', s=1) - LEAD + .15, 2)); a = c('and this is where', s=6) - LEAD; fx(a, 'clippers', .06, dur=round(c("the navy didn't let", s=6) - LEAD + .1 - a, 2))
+    a = c('number seven', s=2) - .2; fx(a, 'wind', .058, dur=round(c('if you like true', s=2) - a, 2)); a = c('number five', s=3); fx(a, 'sea', .055, dur=round(c('from number four', s=3) - a, 2)); a = c('and he spent his', s=6) + 3.0; fx(a, 'sea', .055, dur=round(c('so was the navy the', s=6) - a, 2))
 
     # ---------- ends, film windows, labels ----------
     for a, b in zip(SHOTS, SHOTS[1:]): a['t1'] = b['t0']

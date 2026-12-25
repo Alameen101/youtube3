@@ -102,6 +102,8 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 **Check, 25 December 2026, 06:36 UTC (58 hours):** 67 views, no change since 22:00 UTC the evening before.
 
+**Check, 25 December 2026, 20:43 UTC (3 days):** 69 views, so it stands still. The thumbnail decision stays on Sunday 27 December, 20:00 UTC (under 100 views: a new thumbnail with a different idea).
+
 **Decision, 24 December 2026:** no change to the title or thumbnail before day 5 (Sunday 27 December, 20:00 UTC). If it has fewer than 100 views then, change the thumbnail (Videos 1, 2 and 4 all had about 100 or more by then). Make one with a different idea: the second choice has the same layout and words, so it would test little. If the owner's Studio numbers come first, use the rule below.
 
 What to do with the Studio numbers (same rule as Video 4):
