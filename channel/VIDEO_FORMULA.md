@@ -25,12 +25,16 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - **Best kind of question:** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000. Marines against the Army or Navy: weak.
 - **Weak:** first night, first 24 hours, comparing all branches, "how difficult was…".
 - Give the lane three videos before judging it.
-- **Update 25 December 2026** (`research/REPORT_2026-12-25_video10_topic.md`): Video 8 (1960s Navy) went from 349 to 497 views overnight, Video 9 (boot camp) stayed at 67. So the 1960s Navy man is back on the list as a viewer. But a plain "life on a Navy ship" video is weak now on small channels (3% passed 10,000 views in the last 15 days). What works is **ranking ships, bases and places** (50% in 35 days, half of the hits from one channel), and the subject climbing fastest is **the 1960s draft**. Video 10 joins the three, once the owner agrees.
+- **Update 25 December 2026** (`research/REPORT_2026-12-25_video10_topic.md`): Video 8 (1960s Navy) went from 349 to 497 views overnight, Video 9 (boot camp) stayed at 67. So the 1960s Navy man is back on the list as a viewer. But a plain "life on a Navy ship" video is weak now on small channels (3% passed 10,000 views in the last 15 days). What works is **ranking ships, bases and places** (50% in 35 days, half of the hits from one channel), and the subject climbing fastest is **the 1960s draft**. Video 10 joins the three. The owner agreed on 25 December.
 
 ## 2. Title
 **Every title ends with "(Real Footage)"** and names a decade or the war. A question or a comparison that viewers have a side in. Search the exact wording before use.
 
-Words that went with views (716 videos on channels up to 6,000 subscribers, 25 December 2026; share that passed 10,000): "Worst" 42%, a place or base 37%, "Ranked" 33%, "Navy" 30%, "1960s" 30%, all titles 21%, "Vietnam" 18%. Best length: 71 to 85 characters. Share less than half of the key words with any earlier title.
+Words that went with views (716 videos on channels up to 6,000 subscribers, 25 December 2026; share that passed 10,000): "Worst" 42%, a place or base 37%, "Ranked" 33%, "Navy" 30%, "1960s" 30%, all titles 21%, "Vietnam" 18%. Best length: 71 to 85 characters, a few more do no harm. Share less than half of the key words with any earlier title.
+
+**Test every title before the script** (new rule, 25 December 2026): type it into YouTube's search and look at the first 20 results. If they show another subject, change the words. Video 10's first title said only "the Draft", and YouTube showed football and basketball. With "the Vietnam Draft", 16 of 20 results were right.
+
+**List first, reason second.** "Worst" with a place, base or ship: 43% passed 10,000 (21 videos, channels up to 6,000 subscribers). A question first and a statement after it: 23%.
 
 ## 3. Thumbnail
 - **Two people or two sides facing off**, not one face alone. The left man looks to the right, the right man looks to the left.

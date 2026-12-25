@@ -4,7 +4,7 @@
 
 **Topic:** in the 1960s many young men joined the Navy so the Army could not draft them. Where did the Navy really send them? Seven places, counted down to the worst one.
 
-**Title:** `Joined the Navy to Beat the Draft? The 7 Worst Places It Sent You (Real Footage)` (80 characters)
+**Title:** `7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)` (87 characters). It replaced the first title on 25 December, after the title test in section 15.
 
 **Thumbnail:** a real sailor peeling potatoes on one side, a real river-boat sailor in a flak vest on the other, and the words **NAVY = SAFE?** Draft from real film: `research/video10_thumbnail_idea_real_film.jpg`.
 
@@ -12,7 +12,7 @@
 
 **Planned for:** Sunday 27 December 2026.
 
-Status: recommended, waiting for the owner's go-ahead.
+Status: agreed by the owner on 25 December 2026. The script is written: `videos/10-navy-7-worst-places/`.
 
 **Why this one, in three lines**
 1. Lists that rank ships, bases and places are the strongest kind of video on small channels right now: half of them passed 10,000 views in the last 35 days.
@@ -125,7 +125,7 @@ In all: 30 ranking videos on 18 channels in the last two months, 13 passed 10,00
 | 71 to 85 characters long | 191 on 54 | 1,600 | 28% |
 | 55 characters or shorter | 138 on 49 | 652 | 15% |
 
-So the title says "Navy", "Draft", "Worst" and "Places", and it is 80 characters long. "Worst" was also chosen over "deadliest" for honesty: a list by number of deaths would have to include the carrier fires, which we leave out.
+So the title says "Navy", "Draft", "Worst" and "Places". "Worst" was also chosen over "deadliest" for honesty: a list by number of deaths would have to include the carrier fires, which we leave out.
 
 On channels up to 650 subscribers the word "Worst" alone is not proved (6 videos, one hit). "Ranked" is (28% against 9%).
 
@@ -135,11 +135,13 @@ On 18 December 2026 automatic draft registration started for American men aged 1
 
 ## 9. Has anybody made it?
 
-Searched: "joined the navy to beat the draft where it sent you", "they joined the navy to beat the draft", "joined the navy to beat the draft the 7 worst places it sent you", "did joining the navy keep you out of vietnam", "joined the navy to avoid vietnam ended up on river boats", "worst places the navy could send you vietnam era", "worst navy duty stations 1960s", "every place the navy could send you 1960s ranked", "what the navy recruiter promised 1960s". No video answers the question. Our title shares at most 38% of its key words with any of the 3,842 videos (copies start at 50%). The nearest ones talk about the **choice** (pay, years, safety), not about where the men ended up.
+Searched: "joined the navy to beat the draft where it sent you", "they joined the navy to beat the draft", "joined the navy to beat the draft the 7 worst places it sent you", "did joining the navy keep you out of vietnam", "joined the navy to avoid vietnam ended up on river boats", "worst places the navy could send you vietnam era", "worst navy duty stations 1960s", "every place the navy could send you 1960s ranked", "what the navy recruiter promised 1960s". No video answers the question. Our title shares at most 44% of its key words with any of the 3,842 videos (copies start at 50%). The nearest ones talk about the **choice** (pay, years, safety), not about where the men ended up.
 
 ## 10. The seven places: film and first facts
 
-All film is from the U.S. National Archives, in colour, and has not been used by us before. The order may still change when the facts are checked.
+All film is from the U.S. National Archives, in colour, and has not been used by us before.
+
+**This was the plan before the fact check.** In the script the flight deck is number six and the destroyer number five, and some of the facts below were left out. The checked facts, sources and film times are in `videos/10-navy-7-worst-places/plan.md`.
 
 | | Place | Film (archive number, best minutes) | First facts |
 |---|---|---|---|
@@ -179,6 +181,7 @@ All film is from the U.S. National Archives, in colour, and has not been used by
 ## 13. Corrections
 
 - An earlier note said nobody had ranked Navy ships. Wrong: Hank Brannigan did, four times.
+- The first title, "Joined the Navy to Beat the Draft? The 7 Worst Places It Sent You", was weak: YouTube read "the Draft" as the sports draft (section 15).
 - The channel formula said the owner does the topic research from Video 10 on. On 25 December the owner asked Claude to do it.
 
 ## 14. Sources
@@ -191,4 +194,35 @@ All film is from the U.S. National Archives, in colour, and has not been used by
 - Corpsmen: [Navy Medicine in Vietnam](https://www.history.navy.mil/content/dam/nhhc/research/publications/Publication-PDF/NavyMedicine.pdf)
 - Seabees: [Seabee history, Vietnam](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/seabee-history0/vietnam.html)
 - Da Nang: [Naval Support Activity Danang, Wikipedia](https://en.wikipedia.org/wiki/Naval_Support_Activity_Danang). River boats: [Patrol Boat, River, Wikipedia](https://en.wikipedia.org/wiki/Patrol_Boat,_River)
-- Most facts were read through search summaries. The full check belongs to the script stage.
+- Most facts were read through search summaries. The full check was done for the script: see the plan of Video 10.
+
+## 15. The title test (25 December, before the script)
+
+The owner asked for a back-test of the title itself. Three checks, all on real videos.
+
+**1. How such titles did.** 1,714 videos on 602 channels up to 6,000 subscribers, 1.5 to 62 days old. All of them together: median 880 views, 22% passed 10,000.
+
+| Kind of title | Videos | Median | 10K+ |
+|---|---|---|---|
+| **"Worst" + a place, base, ship or post** | 21 on 14 channels | **6,300** | **43%** |
+| Choosing one service over the draft | 11 on 11 | 4,714 | 45% |
+| "Ranked" | 78 on 48 | 2,210 | 33% |
+| A question first, then a statement (like our first title) | 31 on 21 | 491 | 23% |
+| A question first, then a ranking | 3 on 3 | 456 | none |
+
+Inside the same channel, titles with "ranked" got 1.55 times the channel's normal views, a place or base 1.46, "worst" 1.35, "you" 1.34, "Navy" 1.31, a number first 1.24, a question mark 0.82 and "best" 0.49.
+
+**2. How YouTube reads it.** Each title was typed into YouTube's own search. A script sorted the first 20 long videos with word lists: American military and the 1960s is the right crowd, sports, games and everything else is the wrong one.
+
+| Title | Right crowd | First wrong video |
+|---|---|---|
+| Joined the Navy to Beat the Draft? The 7 Worst Places It Sent You | **5 of 20** | place 1 (the football and basketball drafts) |
+| **7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft** | **16 of 20** | place 12 |
+
+The word "Vietnam" makes the difference: four titles with "the Draft" alone got 4 to 10 right results, four titles with "Vietnam" got 10 to 19. The list goes first, the reason second.
+
+This test is rough. The same title with "The" in front got only 10 of 18, so small differences mean nothing.
+
+**3. Copy check.** No video with this title was found. It shares at most 44% of its key words with any video we have read (copies start at 50%).
+
+**What this does not prove.** Titles explain only a small part of a video's views. The search test shows that YouTube understands the subject, nothing more. The estimate stays at about 1 chance in 4 of passing 10,000 views.
