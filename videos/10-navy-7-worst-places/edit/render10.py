@@ -11,7 +11,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('build'); ap.add_argument('--sti
 A = ap.parse_args(); B = A.build; W, H, FPS = 1920, 1080, T.FPS
 FILM = os.environ.get('FILM_DIR', '/tmp/claude-0/-home-user-youtube3/e25dbb8c-31ee-5f8b-91f1-07105f4c65bc/scratchpad/v10film')
 TL = T.build(); SH, OV, END = TL['shots'], TL['over'], TL['end']
-HD = {'RC', 'MV', 'MF', 'MC'}      # 1920x1080 at 24 pictures a second with a 4:3 picture inside; all others are 720x480 at 60
+HD = {'RC', 'MV', 'MF', 'MC', 'IT'}      # 1920x1080 at 24 pictures a second with a 4:3 picture inside; all others are 720x480 at 60
 BAL = json.load(open(os.path.join(HERE, 'data', 'balance.json')))      # per reel: black, white, middle per colour and saturation, measured by data/balance.py
 SW, SHH = 1440, 1080
 def path(reel): return os.path.join(FILM, T.REELS[reel][0] + '.mp4')
@@ -40,7 +40,7 @@ def cadence(q, dur):
 
 def levels(q, dur):
     """automatic levels from a few small samples of the shot, on top of the balance of its reel (removes the faded-print cast), soft S-curve"""
-    key = f"{q['reel']}_{q['tin']:.2f}_{dur:.2f}_{q['floor']}_{q['lift']}_{'o' if q.get('own') else 'r' + hashlib.md5(json.dumps(BAL[q['reel']]).encode()).hexdigest()[:6]}"; p = os.path.join(B, 'levels', key + '.json')
+    key = f"{q['reel']}_{q['tin']:.2f}_{dur:.2f}_{q['floor']}_{q['lift']}_{q.get('soft', 0)}_{q.get('gain', '')}_{'o' if q.get('own') else 'r' + hashlib.md5(json.dumps(BAL[q['reel']]).encode()).hexdigest()[:6]}"; p = os.path.join(B, 'levels', key + '.json')
     if os.path.exists(p): return json.load(open(p))
     secs = max(0.3, dur * q['speed'])
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f'{secs:.3f}', '-i', path(q['reel']), '-vf', f"{'crop=1440:1080:240:0' if q['reel'] in HD else 'crop=686:468:17:6'},scale=240:180:flags=area,fps={max(4, 9 / secs):.3f}", '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
@@ -50,6 +50,7 @@ def levels(q, dur):
     else:
         black, white, md, _ = BAL[q['reel']]; sp = np.subtract(white, black); v = ((a - np.float32(black)) / np.float32(sp)) @ np.float32((.30, .59, .11)); lo, hi = np.percentile(v, 0.5), np.percentile(v, 99.5); hi = max(hi, lo + fl / sp.mean())
         ends = [(k + lo * w, k + hi * w) for k, w in zip(black, sp)]
+    if q.get('gain'): ends = [(lo, lo + (hi - lo) / g) for (lo, hi), g in zip(ends, q['gain'])]
     def curve(lo, hi, g): y = np.clip((x - lo) / (hi - lo), 0, 1) ** g; y = y + 0.16 * np.sin(np.pi * y) * (y - 0.5); return 6 + y * 243
     for g in np.arange(1.0, 0.54, -0.03):
         cv = [curve(lo, hi, g * m) for (lo, hi), m in zip(ends, md)]; mean = float(np.mean([np.interp(v, x, k).mean() for v, k in zip(src, cv)]))
@@ -96,7 +97,7 @@ def still_img(q):
 
 FN = {'typed': L.typed, 'big': L.big, 'change': L.change, 'stack': L.stack, 'side_label': G.side_label, 'subscribe': G.subscribe, 'counter': G.counter, 'rank': G.rank, 'ladder': G.ladder, 'figures': G.figures, 'crowd': G.crowd,
       'thermo': G.thermo, 'daybar': G.daybar, 'days': G.days, 'vmap': G.vmap, 'dream': G.dream, 'comment': G.comment}
-ORDER = {'figures': 0, 'crowd': 0, 'dream': 0, 'comment': 0, 'vmap': 1, 'typed': 2, 'big': 3, 'rank': 8, 'tag': 9}
+ORDER = {'figures': 0, 'crowd': 0, 'dream': 0, 'comment': 0, 'vmap': 1, 'big': 3, 'typed': 6, 'rank': 8, 'tag': 9}
 def overlays(img, t, evs):
     for o in evs:
         if not (o['t0'] - 1e-6 <= t < o['t1'] + (0.3 if o['name'] == 'subscribe' else 0)): continue

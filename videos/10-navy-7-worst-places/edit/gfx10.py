@@ -83,18 +83,19 @@ def figures(img, t, t0, t1, men, text=None, tt=None, col=GOLD, sub=None, labels=
     return layer(img, (0, y + h - 10, W, min(H, y + h + 300)), fn)
 
 # ---------- a row of many, one lit: "one in twenty-three" ----------
-def crowd(img, t, t0, t1, n, tl, text, col=GOLD, per=12, dark=0.66, kind='helmet', lit='hat', top=None, tt=None):
+def crowd(img, t, t0, t1, n, tl, text, col=GOLD, per=12, dark=0.66, kind='helmet', lit='hat', top=None, tt=None, also=None, tx=None):
+    """one man lights up at tl; also: time when a second one does; tx: time of the text"""
     if t < t0 or t >= t1: return img
-    out = clamp((t1 - t) / 0.2); img = dim(img, dark * ease_out((t - t0) / 0.3) * out); s = 0.62; w, h, gap = 190 * s, 236 * s, 20; rows = [min(per, n - per * r) for r in range(math.ceil(n / per))]; y0 = 290; which = per + rows[-1] // 2 if len(rows) > 1 else n // 2
+    out = clamp((t1 - t) / 0.2); img = dim(img, dark * ease_out((t - t0) / 0.3) * out); gap = 20; s = min(0.62, (1640 - gap * (per - 1)) / per / 190); w, h = 190 * s, 236 * s; tx = tl if tx is None else tx; rows = [min(per, n - per * r) for r in range(math.ceil(n / per))]; y0 = 290; which = per + rows[-1] // 2 if len(rows) > 1 else n // 2
     for i in range(n):
         r, c_ = divmod(i, per); u = ease_out((t - t0 - 0.018 * i) / 0.25)
         if u <= 0: continue
-        x = (W - rows[r] * w - (rows[r] - 1) * gap) / 2 + c_ * (w + gap); y = y0 + r * (h + 26) + (1 - u) * 30; on = i == which and t >= tl; v = ease_out((t - tl) / 0.3) if on else 0
-        img = paste_a(img, person(kind, (168, 174, 180), s), x, y, u * out * (1 - v) * (0.6 if t >= tl and i != which else 1))
+        x = (W - rows[r] * w - (rows[r] - 1) * gap) / 2 + c_ * (w + gap); y = y0 + r * (h + 26) + (1 - u) * 30; ti = tl if i == which else also if also is not None and i == which + 3 else None; v = ease_out((t - ti) / 0.3) if ti is not None and t >= ti else 0
+        img = paste_a(img, person(kind, (168, 174, 180), s), x, y, u * out * (1 - v) * (0.6 if t >= tl and ti is None else 1))
         if v > 0: img = paste_a(img, person(lit, col, s), x, y, v * out)
     def fn(d, ox, oy):
         if top and tt is not None and t >= tt: words(d, W / 2 + ox, 206 + oy, top, fit(top, BLACK, 86, 1660), WHITE, 255 * ease_out((t - tt) / 0.25) * out, 5, 'mm')
-        if t >= tl: words(d, W / 2 + ox, y0 + len(rows) * (h + 26) + 84 + oy, text, fit(text, BLACK, 120, 1660), col, 255 * ease_out((t - tl) / 0.25) * out, 5, 'mm')
+        if t >= tx: words(d, W / 2 + ox, y0 + len(rows) * (h + 26) + 84 + oy, text, fit(text, BLACK, 120, 1660), col, 255 * ease_out((t - tx) / 0.25) * out, 5, 'mm')
     return layer(img, (0, 130, W, min(H, int(y0 + len(rows) * (h + 26) + 190))), fn)
 
 # ---------- a number that counts up (or down) with the voice; a second number may follow ----------
@@ -118,7 +119,7 @@ def thermo(img, t, t0, t1, tdone, tl, cap):
         d.rectangle([x0 + ox, y - 7 + oy, x1 + ox, y + 7 + oy], fill=(24, 30, 36, int(a * 0.9))); d.rectangle([X(val) + ox, y - 7 + oy, x1 + ox, y + 7 + oy], fill=ice + (a,)); d.ellipse([X(val) - 17 + ox, y - 17 + oy, X(val) + 17 + ox, y + 17 + oy], fill=ice + (a,), outline=(12, 14, 16, a), width=4)
         for q in range(0, -131, -10): big_ = q % 50 == 0; d.line([(X(q) + ox, y - (40 if big_ else 24) + oy), (X(q) + ox, y - 14 + oy)], fill=CREAM + (int(a * (0.9 if big_ else 0.5)),), width=3)
         for q in (0, -50, -100): d.text((X(q) + ox, y - 62 + oy), f'{q}'.replace('-', '−'), font=font(MONO, 28), fill=CREAM + (int(a * 0.9),), anchor='mm')
-        if t >= tl: d.text((112 + ox, 580 + oy), cap, font=font(MONO, 36), fill=CREAM + (int(a * ease_out((t - tl) / 0.25)),), anchor='lm')
+        if t >= tl: q = ease_out((t - tl) / 0.25); g = font(MONO, 36); d.rectangle([100 + ox, 556 + oy, 100 + (g.getlength(cap) + 34) * q + ox, 604 + oy], fill=DARK + (int(a * 0.8),)); d.text((117 + ox, 580 + oy), cap, font=g, fill=CREAM + (int(a * q),), anchor='lm')
     return layer(img, (60, 540, W, 1000), fn)
 
 # ---------- one day on the flight deck: twelve hours flying, twelve hours fixing ----------
@@ -170,18 +171,18 @@ def base_map():
             fill(cut(r, 1), (150, 118, 100)); fill(cut(r, -1), (216, 205, 170))
         x, y = xy(106.55, 17.0, q)
         while x < xy(107.75, 17, q)[0]: d.line([(x, y), (x + 9 * q, y)], fill=(206, 40, 34), width=3 * q); x += 15 * q
-        im = im.resize((MW, MH), Image.LANCZOS); d = ImageDraw.Draw(im); f = font(XBOLD, 19)
-        for tx, lo, la, c_ in (('NORTH', 105.35, 21.55, (36, 28, 24)), ('VIETNAM', 105.35, 21.17, (36, 28, 24)), ('LAOS', 103.0, 19.55, (146, 158, 162)), ('THAILAND', 103.0, 15.6, (146, 158, 162)), ('CAMBODIA', 104.75, 12.75, (146, 158, 162)), ('SOUTH', 108.42, 13.05, (52, 46, 34)), ('VIETNAM', 108.42, 12.70, (52, 46, 34))): d.text(xy(lo, la), tx, font=f, fill=c_, anchor='mm')
+        im = im.resize((MW, MH), Image.LANCZOS); d = ImageDraw.Draw(im); f = font(XBOLD, 22)
+        for tx, lo, la, c_ in (('NORTH', 105.3, 21.62, (36, 28, 24)), ('VIETNAM', 105.3, 21.17, (36, 28, 24)), ('LAOS', 103.0, 19.55, (146, 158, 162)), ('THAILAND', 103.0, 15.6, (146, 158, 162)), ('CAMBODIA', 104.75, 12.75, (146, 158, 162)), ('SOUTH', 108.4, 13.1, (52, 46, 34)), ('VIETNAM', 108.4, 12.70, (52, 46, 34))): d.text(xy(lo, la), tx, font=font(XBOLD, 19) if lo == 108.4 else f, fill=c_, anchor='mm')
         _map = im
     return _map.copy()
 def vmap(img, t, t0, t1, pts, x=1300, arrow=None, line=None, region=None):
     """pts: [(number, lon, lat, label, time, side)], the newest one pulses; line: time when the gun line is drawn; arrow: time of the arrow to Antarctica"""
     if t < t0 or t >= t1: return img
-    u = ease_out((t - t0) / 0.42) * ease_out((t1 - t) / 0.32); m = base_map(); d = ImageDraw.Draw(m, 'RGBA'); now = [p for p in pts if t >= p[4]]; last = max(now, key=lambda p: p[4]) if now else None; f = font(BLACK, 27)
+    u = ease_out((t - t0) / 0.42) * ease_out((t1 - t) / 0.32); m = base_map(); d = ImageDraw.Draw(m, 'RGBA'); now = [p for p in pts if t >= p[4]]; new = [p for p in now if p[4] > 0]; last = max(new, key=lambda p: p[4]) if new else (None, None); f = font(BLACK, 27)
     if region and t >= region[4]:      # a soft patch of colour on an area
         lo, la, rx, ry, tr, col = region; a = ease_out((t - tr) / 0.4); gl = Image.new('L', m.size, 0); X, Y = xy(lo, la); ImageDraw.Draw(gl).ellipse([X - rx * PX, Y - ry * PX, X + rx * PX, Y + ry * PX], fill=int(200 * a)); m.paste(tuple(col), (0, 0), gl.filter(ImageFilter.GaussianBlur(14))); d = ImageDraw.Draw(m, 'RGBA')
     if line is not None and t >= line:
-        k = ease((t - line) / 0.9) * (len(GUNLINE) - 1); q = [xy(*p) for p in GUNLINE]; i = int(k); path = q[:i + 1] + ([(lerp(q[i][0], q[i + 1][0], k - i), lerp(q[i][1], q[i + 1][1], k - i))] if i < len(q) - 1 else []); hot = last is not None and last[0] == 5
+        k = ease((t - line) / 0.9) * (len(GUNLINE) - 1); q = [xy(*p) for p in GUNLINE]; i = int(k); path = q[:i + 1] + ([(lerp(q[i][0], q[i + 1][0], k - i), lerp(q[i][1], q[i + 1][1], k - i))] if i < len(q) - 1 else []); hot = last[0] == 5
         if len(path) > 1: d.line(path, fill=RANK[5] + (235 if hot else 130,), width=9 if hot else 6, joint='curve')
     for n, lo, la, lab, tp, side in now:
         X, Y = xy(lo, la); v = back_out((t - tp) / 0.3) if t < tp + 0.3 else 1.0; hot = (n, lo) == (last[0], last[1]); r = 19 * v; col = RANK[n]
