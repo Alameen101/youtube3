@@ -19,20 +19,22 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 **1960s Marine Corps boot camp and training, told with real footage.** National Archives film and photos only. No recruit deaths, no abuse cases, no combat gore.
 
 - **Why:** 32% of this lane's videos from the last 31 days passed 10,000 views (14% for military videos on small channels in general). Navy ship life, the lane of 20 December, had cooled to 0% for videos under a week old.
-- **Who does what (owner's decision, 24 December 2026, from Video 10):** the owner does the topic research and sends the topic. Claude checks that there is enough real film and that the facts have two sources, then writes the script.
+- **Who does what:** on 24 December 2026 the owner wanted to do the topic research from Video 10 on; on 25 December the owner asked Claude to do it. So Claude does the research unless the owner sends a topic. Either way Claude checks that there is enough real film and that the facts have two sources before writing the script.
 - **Judge every topic by the last 7–14 days**, and list the misses next to the hits.
 - **Never copy a winning title.** Copies got a median of 366 views. Same crowd, new question.
 - **Best kind of question:** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000. Marines against the Army or Navy: weak.
 - **Weak:** first night, first 24 hours, comparing all branches, "how difficult was…".
 - Give the lane three videos before judging it.
-- **24 December 2026, to watch:** Video 8 (1960s Navy life) got about 250 views in one day on day 4, while Video 9 (boot camp) stood at 67 after two days. One day proves little. If Video 8 keeps going on 25 December, 1960s Navy life goes back on the list next to boot camp, because the next video is shown first to the people who watched the last one that worked.
+- **Update 25 December 2026** (`research/REPORT_2026-12-25_video10_topic.md`): Video 8 (1960s Navy) went from 349 to 497 views overnight, Video 9 (boot camp) stayed at 67. So the 1960s Navy man is back on the list as a viewer. But a plain "life on a Navy ship" video is weak now on small channels (3% passed 10,000 views in the last 15 days). What works is **ranking ships, bases and places** (50% in 35 days, half of the hits from one channel), and the subject climbing fastest is **the 1960s draft**. Video 10 joins the three, once the owner agrees.
 
 ## 2. Title
 **Every title ends with "(Real Footage)"** and names a decade or the war. A question or a comparison that viewers have a side in. Search the exact wording before use.
 
+Words that went with views (716 videos on channels up to 6,000 subscribers, 25 December 2026; share that passed 10,000): "Worst" 42%, a place or base 37%, "Ranked" 33%, "Navy" 30%, "1960s" 30%, all titles 21%, "Vietnam" 18%. Best length: 71 to 85 characters. Share less than half of the key words with any earlier title.
+
 ## 3. Thumbnail
 - **Two people or two sides facing off**, not one face alone. The left man looks to the right, the right man looks to the left.
-- One short line that speaks to the man who was there ("WHICH ONE WERE YOU?"). With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
+- One short line that speaks to the man who was there ("WERE YOU A TIN CAN SAILOR?" on Video 8, our best so far; "WHICH ONE WERE YOU?" on Video 9 did not help). With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
 - A frame from the real film works as well as an AI picture, and only then may the red tag say "REAL FOOTAGE".
 - Real frames: make a clean still with `channel/film_still.py`, then darken the background behind the man and put light on his face (example: `videos/09-12-weeks-vs-8-weeks/edit/thumb9.py`).
 - Keep the bottom right corner clear for YouTube's time stamp: at 1920 pixels wide, words at the bottom end before 1670. Always look at it at phone size (360 pixels wide) with a time stamp drawn on it.
