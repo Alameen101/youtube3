@@ -3,7 +3,7 @@
 ## File
 - `Video10_7_Worst_Places_Navy_final.mp4`: 11:00, 1920×1080, 24 fps, sound about −14.6 LUFS.
 - Subtitles: `subtitles.en.srt` (197 captions). Chapters: `chapters.txt`.
-- Every moving picture is real U.S. Navy, Marine Corps or Army film from the National Archives. No AI images. No film from Videos 1 to 9 was used again.
+- Every moving picture is real U.S. Navy, Marine Corps or Army film from the National Archives. No AI images. No scene from Videos 1 to 9 was used again (one reel, Camp Geiger 1962, was in Video 9 with other scenes).
 
 ## Title
 

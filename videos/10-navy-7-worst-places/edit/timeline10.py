@@ -171,7 +171,7 @@ def build():
     film(c('and because nobody'), 'ED', '2:03.0', y=(.4, .4))
     film(c('if you wanted to miss'), 'BI', '1:43.0', y=(.5, .5), soft=.25)
     film(c('if you like true'), 'ED', '0:28.5', y=(.62, .62))
-    t = c('film subscribe', w=1); over('subscribe', t - .55, t + 2.0); fx(t - .55, 'slide', .12); fx(t + .45, 'click', .30)
+    t = c('film subscribe', w=1); over('subscribe', t - .95, c('there are two new') - LEAD - .3); fx(t - .95, 'slide', .12); fx(t + .05, 'click', .30)
     film(c('there are two new'), 'ED', '0:40.2', y=(.35, .35), gain=(1.02, .97, 1.05))
     film(c('the next place'), 'KH', '0:52.0', y=(.45, .45))
     film(c('and a lot louder'), 'KH', '9:06.1', y=(.45, .45))
@@ -304,7 +304,7 @@ def build():
     film(c('one in five of them'), 'R1', '4:02.0', y=(.45, .45))
     t = c('one in five of them'); over('figures', t - .05, c('maybe it was') - LEAD, men=[('helmet', t + .35, GOLD_)] + [('helmet', None, GOLD_)] * 4, text='1 IN 5 ASKED TO STAY', tt=c('asked to stay'), sub='FOR SIX MORE MONTHS', y=230); fx(t, 'slide', .08); fx(t + .35, 'hit', .2)
     film(c('maybe it was'), 'R2', '1:22.5', z=(1.38, 1.44), x=(0, 0), y=(.40, .40))
-    film(c('under our last navy'), 'R3', '3:30.0', win=('3:15.8', '3:52.9'), y=(.45, .45))
+    film(c('under our last navy'), 'R3', '3:28.8', win=('3:15.8', '3:32.3'), y=(.45, .45))
     film(c('told us that their'), 'R3', '3:39.0', win=('3:32.6', '3:52.9'), blur=10, y=(.45, .45), tag=False)
     t = c('told us that their'); LINES = ['My dad was on a Mark 2 would you', 'call him a fiberglass sailor?']
     over('comment', t, c('you could', 2) - LEAD, lines=LINES, tq=t + .5, head='COMMENT UNDER OUR DESTROYER VIDEO', ty=c('yes'), reply='YES.'); fx(t, 'slide', .16); clicks(t + .5, ''.join(LINES), 30, .08); fx(c('yes'), 'ding', .10); fx(c('yes'), 'hit', .2)
@@ -381,6 +381,13 @@ def build():
 
     # ---------- ends, film windows, labels ----------
     for a, b in zip(SHOTS, SHOTS[1:]): a['t1'] = b['t0']
+    grid = lambda t: int(round(t * 24) / 24 * 1e4) / 1e4      # the exact picture where the render cuts
+    for o in OVER:                                          # these darken the whole film: when they start or end together with a shot, the darkness goes with the cut
+        if o['name'] not in ('figures', 'crowd', 'dream', 'comment'): continue
+        a = next(a for a in SHOTS if a['t0'] - .12 <= o['t0'] < a.get('t1', end) - .12); e = a.get('t1', end); i, x = o['t0'] < a['t0'] + .12, o['t1'] is None or abs(o['t1'] - e) < .12
+        if i: o['t0'] = grid(a['t0'])
+        if x: o['t1'] = grid(e)
+        o['kw']['hold'] = [i, x]
     SHOTS[-1]['t1'] = end; bad = [(mmss(a['t0']), a['kind']) for a in SHOTS if a['t1'] - a['t0'] < .35]
     if bad: raise SystemExit(f'shots out of order or too short: {bad}')
     for o in OVER:

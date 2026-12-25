@@ -64,10 +64,10 @@ def person(kind, col, s=1.0):
         else: d.pieslice(B(44, 14, 146, 124), 180, 360, fill=lt + (255,)); d.rounded_rectangle(B(38, 64, 152, 78), radius=6 * q, fill=dk + (255,))
     _icon[k] = im.resize((w, h), Image.LANCZOS); return _icon[k]
 
-def figures(img, t, t0, t1, men, text=None, tt=None, col=GOLD, sub=None, labels=(), y=300, dark=0.60, size=120, one=None, src=None):
+def figures(img, t, t0, t1, men, text=None, tt=None, col=GOLD, sub=None, labels=(), y=300, dark=0.60, size=120, one=None, src=None, hold=(0, 0)):
     """men: [(kind, time it lights up or None, colour)]; text appears at tt; labels: [(text, first man, last man, time, colour)]; one: size of one man"""
     if t < t0 or t >= t1: return img
-    out = clamp((t1 - t) / 0.2); img = dim(img, dark * ease_out((t - t0) / 0.3) * out); n = len(men); gap = 34 if n < 6 else 18; s = one or min(1.5, (1640 - gap * (n - 1)) / n / 190); w = 190 * s; x0 = (W - n * w - (n - 1) * gap) / 2; h = 236 * s
+    out = 1.0 if hold[1] else clamp((t1 - t) / 0.2); img = dim(img, dark * (1.0 if hold[0] else ease_out((t - t0) / 0.3)) * out); n = len(men); gap = 34 if n < 6 else 18; s = one or min(1.5, (1640 - gap * (n - 1)) / n / 190); w = 190 * s; x0 = (W - n * w - (n - 1) * gap) / 2; h = 236 * s
     for i, (kind, tl, c_) in enumerate(men):
         u = ease_out((t - t0 - min(0.05, 0.7 / n) * i) / 0.3)
         if u <= 0: continue
@@ -83,10 +83,10 @@ def figures(img, t, t0, t1, men, text=None, tt=None, col=GOLD, sub=None, labels=
     return layer(img, (0, y + h - 10, W, min(H, y + h + 300)), fn)
 
 # ---------- a row of many, one lit: "one in twenty-three" ----------
-def crowd(img, t, t0, t1, n, tl, text, col=GOLD, per=12, dark=0.66, kind='helmet', lit='hat', top=None, tt=None, also=None, tx=None):
+def crowd(img, t, t0, t1, n, tl, text, col=GOLD, per=12, dark=0.66, kind='helmet', lit='hat', top=None, tt=None, also=None, tx=None, hold=(0, 0)):
     """one man lights up at tl; also: time when a second one does; tx: time of the text"""
     if t < t0 or t >= t1: return img
-    out = clamp((t1 - t) / 0.2); img = dim(img, dark * ease_out((t - t0) / 0.3) * out); gap = 20; s = min(0.62, (1640 - gap * (per - 1)) / per / 190); w, h = 190 * s, 236 * s; tx = tl if tx is None else tx; rows = [min(per, n - per * r) for r in range(math.ceil(n / per))]; y0 = 290; which = per + rows[-1] // 2 if len(rows) > 1 else n // 2
+    out = 1.0 if hold[1] else clamp((t1 - t) / 0.2); img = dim(img, dark * (1.0 if hold[0] else ease_out((t - t0) / 0.3)) * out); gap = 20; s = min(0.62, (1640 - gap * (per - 1)) / per / 190); w, h = 190 * s, 236 * s; tx = tl if tx is None else tx; rows = [min(per, n - per * r) for r in range(math.ceil(n / per))]; y0 = 290; which = per + rows[-1] // 2 if len(rows) > 1 else n // 2
     for i in range(n):
         r, c_ = divmod(i, per); u = ease_out((t - t0 - 0.018 * i) / 0.25)
         if u <= 0: continue
@@ -201,10 +201,10 @@ def _shadow(sh):
     return _sh[sh.size]
 
 # ---------- the dream sheet: a drawn form, three empty lines ----------
-def dream(img, t, t0, t1, times, tn):
+def dream(img, t, t0, t1, times, tn, hold=(0, 0)):
     """times: when each line is looked at; tn: when its name is given"""
     if t < t0 or t >= t1: return img
-    out = clamp((t1 - t) / 0.2); u = ease_out((t - t0) / 0.4); img = dim(img, 0.45 * u * out); pw, ph = 900, 640; im = paper(pw, ph, 44); d = ImageDraw.Draw(im); d.rectangle([0, 0, pw - 1, ph - 1], outline=(150, 138, 108), width=3); ink = (60, 58, 54); f = font(TYPE, 50)
+    out = 1.0 if hold[1] else clamp((t1 - t) / 0.2); u = ease_out((t - t0) / 0.4); img = dim(img, 0.45 * (1.0 if hold[0] else u) * out); pw, ph = 900, 640; im = paper(pw, ph, 44); d = ImageDraw.Draw(im); d.rectangle([0, 0, pw - 1, ph - 1], outline=(150, 138, 108), width=3); ink = (60, 58, 54); f = font(TYPE, 50)
     for i in range(3):
         y = 262 + i * 130; d.text((56, y), f'{i + 1}{("ST", "ND", "RD")[i]} CHOICE', font=f, fill=ink, anchor='ls'); d.line([(420, y + 6), (pw - 56, y + 6)], fill=(96, 92, 84), width=4)
         last = max([j for j, q in enumerate(times) if t >= q] or [0])
@@ -220,9 +220,9 @@ def on_desk(img, im, cx, cy, ang, u, a=1.0):
     img.paste(r, (x, y), r); return img
 
 # ---------- a comment from a viewer, word for word, without the name ----------
-def comment(img, t, t0, t1, lines, tq, head, ty=None, reply=None):
+def comment(img, t, t0, t1, lines, tq, head, ty=None, reply=None, hold=(0, 0)):
     if t < t0 or t >= t1: return img
-    out = clamp((t1 - t) / 0.2); u = ease_out((t - t0) / 0.35) * out; img = dim(img, 0.50 * u); x, y, w, h = 250, 330 + (1 - u) * 60, 1420, 330; f = font(FD + 'InterDisplay-Bold.otf', 58); n = int(max(0, t - tq) * 30); a = int(255 * u); v = ease_out((t - ty) / 0.25) if ty is not None and t >= ty else 0.0
+    out = 1.0 if hold[1] else clamp((t1 - t) / 0.2); u = ease_out((t - t0) / 0.35) * out; img = dim(img, 0.50 * (out if hold[0] else u)); x, y, w, h = 250, 330 + (1 - u) * 60, 1420, 330; f = font(FD + 'InterDisplay-Bold.otf', 58); n = int(max(0, t - tq) * 30); a = int(255 * u); v = ease_out((t - ty) / 0.25) if ty is not None and t >= ty else 0.0
     def fn(d, ox, oy):
         d.rounded_rectangle([x + ox, y + oy, x + w + ox, y + h + oy], radius=26, fill=(20, 22, 26, int(a * 0.95))); d.ellipse([x + 44 + ox, y + 44 + oy, x + 132 + ox, y + 132 + oy], fill=(92, 104, 118, a)); d.ellipse([x + 72 + ox, y + 60 + oy, x + 104 + ox, y + 92 + oy], fill=(206, 212, 218, a)); d.pieslice([x + 58 + ox, y + 96 + oy, x + 118 + ox, y + 160 + oy], 180, 360, fill=(206, 212, 218, a))
         d.text((x + 168 + ox, y + 66 + oy), head, font=font(MONO, 32), fill=(164, 170, 178, a), anchor='lm'); left = n
