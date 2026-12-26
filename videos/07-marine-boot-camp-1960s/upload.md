@@ -92,3 +92,6 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Subscribers gained | | |
 
 Between day 3 and day 5 it went from 12 to 142 views, then stopped. 1 comment.
+
+## Comments
+- **26 December 2026.** A man who went through boot camp in the autumn of 1965 ("3 months") writes that it was stressful and was supposed to be: the best preparation there was for real combat. The Marine Corps cut boot camp from 12 weeks to 8 on 1 September 1965 (official chronology, see the plan of Video 9), so he may have been one of the last to get the full three months. A reply was written for the owner: it asks Parris Island or San Diego, and links to Video 9.
