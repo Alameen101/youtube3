@@ -2,6 +2,7 @@
 
 - **Live: https://youtu.be/hVGxXqpAFmo** (published 25 December 2026, 21:28 UTC, two days before the planned Sunday). Checked: right title, right thumbnail, 11:01 long.
 - **Check, 26 December 2026, 03:23 UTC (6 hours):** 10 views, 0 likes. Video 8 had 5 after two days and began to grow on day 4, so no change to title or thumbnail before Tuesday 29 December.
+- **Check, 26 December 2026, 20:10 UTC (23 hours):** 646 views, 11 likes, 4 comments (Studio: 641). No earlier video had more than 71 that early. No change to title or thumbnail while it moves.
 
 ## File
 - `Video10_7_Worst_Places_Navy_final.mp4`: 11:00, 1920×1080, 24 fps, sound about −14.6 LUFS.

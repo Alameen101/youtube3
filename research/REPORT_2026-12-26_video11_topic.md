@@ -12,7 +12,7 @@
 
 **Planned for:** Thursday 31 December 2026.
 
-Status: waiting for the owner's go-ahead. Nothing is written yet.
+Status: waiting for the owner's go-ahead. Nothing is written yet. Checked again the same evening with the first-day numbers of Video 10: the decision stands (section 17).
 
 **Why this one, in five lines**
 1. **Subject.** Marine training has the best floor on small channels: 73% of the videos passed 1,000 views, against 29% for all 1960s military videos (section 5).
@@ -233,3 +233,24 @@ Seven rounds, 72 titles. Two methods, both checked on real videos first.
 | What 1960s Army Basic Training Was Really Like for Men Who Never Asked to Go (Real Footage) | 3,214 | 27% | 3.1 / 4.6 |
 
 **How much this is worth:** little on its own. On channels the model had never seen, its order was close to chance (rank correlation −0.05 and 0.07; 0.14 for the first method). It can sort out a bad title. It cannot find a hit. The choice rests on sections 5, 6, 9 and 10.
+
+## 17. Update, 26 December, 20:10 UTC: Video 10 is moving. Does that change the plan?
+
+**The numbers.** Video 10 has 646 views after 23 hours (641 in Studio a moment earlier). No earlier video of ours had more than 71 that early. Video 8: 863. Video 7: 575 in Studio, 364 this morning. Video 9: 77. The whole channel: 2,656 views, 1,228 of them in the last 23.5 hours, and 19 subscribers (13 this morning).
+
+**What usually happens to a start like this.** Seven military videos that had 300 to 1,500 views at about one day old were read again 2.7 to 3.7 days later. They had 1.1 to 4.3 times as many, middle 1.4 times. None had reached 10,000 by then. For Video 10 that means about 700 to 2,800 by the middle of the week. Seven cases are few.
+
+**Would a second Navy video be better than the Marine video now?** The three uploads that followed a moving video (twice the channel's normal and at least 500 views):
+
+| | Channels up to 650 subs: videos on channels | 1K+ | 10K+ | Up to 3,500 subs: videos on channels | 1K+ | 10K+ |
+|---|---|---|---|---|---|---|
+| Navy, then Navy | 30 on 10 | 43% | 13% | 71 on 17 | 69% | 30% |
+| Navy, then Marines | 9 on 5 | 56% | 0 of 9 | 13 on 6 | 69% | 2 of 13 |
+| Marines, then Marines | 13 on 6 | 77% | 2 of 13 | 33 on 11 | 88% | 42% |
+| Marines, then Navy | 9 on 5 | 56% | 1 of 9 | 19 on 9 | 74% | 32% |
+
+We have a moving video on both sides (Videos 8 and 10 Navy, Video 7 Marines). The Army is the only clear step down (42% and 8% after a Navy video). On the 37 channels that made both, the Navy did better on 19 and the Marines on 18.
+
+**One Navy idea tested and dropped:** "7 worst jobs on a 1960s destroyer". Titles about ship jobs did badly: "20 Dirty Jobs That Kept a 1960s U.S. Navy Destroyer Running" 1,400 (the same channel has 36,571 and 19,000 with other destroyer videos), "Every Job on a Radar Picket Destroyer at Okinawa Ranked" 554, "The Hidden Jobs on a Cold War Aircraft Carrier" 170.
+
+**Decision.** Video 11 stays as it is. Video 12 (Sunday 3 January) goes back to the Navy; its topic is chosen when Video 10 is four or five days old.
