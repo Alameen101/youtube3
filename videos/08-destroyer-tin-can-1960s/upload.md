@@ -87,7 +87,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | tin can sailor, Navy destroyer, 1960s Navy, destroyer life, life aboard a destroyer, Fletcher class destroyer, Gearing class, USS Braine, tin can, greyhounds of the sea, underway replenishment, Cold War Navy, Navy veterans, real footage, Vietnam era Navy |
 | Comments | On; hold potentially inappropriate comments for review |
-| **Pinned comment** | "If you served on a destroyer, which ship was it, and what years? We read every one." |
+| **Pinned comment** (from 26 December 2026) | "Which ship were you on, and what years? And what was the worst place the Navy ever sent you? Our new video counts down seven: https://youtu.be/hVGxXqpAFmo" (before: "If you served on a destroyer, which ship was it, and what years? We read every one.") |
 | End screen | From **7:13** to the end (7:30, about 17 seconds). Video element: video 6 ("Inside a Cold War Polaris Patrol", https://youtu.be/B9Iq4CH2Ua4) on the left; Subscribe element on the right. The narration says "You can watch that story on screen now" at 7:13. |
 | Playlist | Add to "Cold War Navy (Real Footage)" with video 6 |
 | Test & compare | The three thumbnails above |

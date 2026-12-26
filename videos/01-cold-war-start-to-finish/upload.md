@@ -64,6 +64,7 @@ Which part of the Cold War should we tell in full next? Tell us in the comments.
 | Captions | Upload `subtitles.en.srt` (already timed to the final edit) |
 | Tags | Cold War, Cold War history, 1945 to 1991, Berlin Airlift, Cuban Missile Crisis, détente, fall of the Berlin Wall, Soviet Union, history documentary |
 | Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** (26 December 2026) | "Where were you when the Berlin Wall came down in 1989? If you were serving then, tell us where they had sent you. Our new video counts down the 7 worst places the Navy sent young men during Vietnam: https://youtu.be/hVGxXqpAFmo" |
 | End screen | Last 15 seconds: Subscribe element, plus a "Best for viewer" video element |
 
 ## After upload: record these (from the brief, section 8)

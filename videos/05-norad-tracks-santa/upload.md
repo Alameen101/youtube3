@@ -74,6 +74,7 @@ To follow Santa on Christmas Eve, NORAD's official tracker is at noradsanta.org.
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | NORAD, NORAD Tracks Santa, Santa tracker, NORAD Santa history, Cold War, CONAD, Harry Shoup, Santa Colonel, 1955, Sears ad, Christmas Eve, Christmas history, Colorado Springs, air defense, history documentary |
 | Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** (26 December 2026) | "Did you or your kids ever call NORAD to ask where Santa was? Tell us about it. It was also on Christmas Day, in 1991, that the Soviet flag came down over the Kremlin. This is how the Cold War ended: https://youtu.be/VVeMnqdgQUg" |
 | End screen | From **8:40** to the end (about 20 seconds). Video element: video 4 ("The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice") in the box on the left; Subscribe element in the circle on the right. The narration says "watch our story of the Soviet Typhoon submarine. It's on screen now" at that point. |
 | Test & compare | Titles 1–3 above (or thumbnails, once made) |
 

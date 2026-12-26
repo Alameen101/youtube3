@@ -73,6 +73,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | Marine boot camp, Marine Corps boot camp 1960s, Parris Island, Parris Island 1960s, Yemassee, drill instructor, Marine recruit training, boot camp history, 1960s Marines, Vietnam era Marines, MCRD San Diego, real archive film, Cold War, military history, USMC history |
 | Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** | "What year did you go to boot camp, and was it Parris Island or San Diego? Our new video settles an old argument: 12 weeks or 8, who had it harder? https://youtu.be/B_qCMbYbuvU" |
 | End screen | From **7:26** to the end (7:43, about 17 seconds). Video element: video 6 ("Inside a Cold War Polaris Patrol", https://youtu.be/B9Iq4CH2Ua4) in the box on the left; Subscribe element in the circle on the right. The narration says "You can watch that story on screen now" at 7:26. |
 | Test & compare | The three thumbnails above |
 

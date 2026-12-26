@@ -75,6 +75,7 @@ Should we cover another moment when the Cold War came close to going hot? Tell u
 | Captions | Upload `subtitles.en.srt` (timed to the final edit) |
 | Tags | Cuban Missile Crisis, Cuba 1962, Kennedy, Khrushchev, invasion of Cuba, Joint Chiefs, Curtis LeMay, tactical nuclear weapons, B-59, Vasily Arkhipov, Operation Anadyr, Cold War, history documentary |
 | Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** (26 December 2026) | "Do you remember October 1962? Where were you, and what did people around you do that week? Navy destroyers were out there in the middle of it. This is what life on one was like: https://youtu.be/k8Sjf7QZwI4" |
 | End screen | Last 15 seconds: Subscribe element, plus video 1 (the Cold War) as the video element |
 
 Check the chapter times above against `chapters.txt` after the final render.

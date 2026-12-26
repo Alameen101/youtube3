@@ -74,6 +74,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | Polaris, Polaris submarine, USS George Washington, SSBN-598, ballistic missile submarine, Cold War submarine, nuclear submarine, deterrent patrol, Blue and Gold crews, familygram, 41 for Freedom, Holy Loch, Cold War history, Navy history, submarine life, 1960 |
 | Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** (26 December 2026) | "Did you serve on a missile submarine? Which boat, and were you Blue crew or Gold crew? This is how sailors lived on the Navy's small destroyers in the same years: https://youtu.be/k8Sjf7QZwI4" |
 | End screen | From **7:47** to the end (8:07, 20 seconds). Video element: video 4 ("The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice", https://youtu.be/lwoW_ABSsaE) in the box on the left; Subscribe element in the circle on the right. The narration says "You can watch that story, the Soviet Typhoon, on screen now" at about 7:51. |
 | Related video for Shorts | Link the coming video 6 Shorts to this video |
 | Test & compare | The three thumbnails above |

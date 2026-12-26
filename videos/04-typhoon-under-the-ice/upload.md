@@ -80,6 +80,7 @@ Which Cold War machine should we look at next through the other side's files? Te
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | Typhoon class submarine, Project 941, largest submarine ever built, Soviet submarine, CIA, declassified, National Intelligence Estimate, Cold War, Arctic, under the ice, bastions, SOSUS, GIUK gap, Maritime Strategy, ICEX 1986, Nunn-Lugar, Dmitry Donskoy, history documentary |
 | Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** (26 December 2026) | "Could you live under the sea for 60 days? If you served on a submarine, tell us which boat and what years. This is how American crews did it: https://youtu.be/B9Iq4CH2Ua4" |
 | End screen | From **11:19** to the end (17 seconds). Video element: video 3 ("Cuban Missile Crisis") in the box on the left; Subscribe element in the circle on the right. The narration says "It's on screen now" at that point. |
 
 ## Checks still open

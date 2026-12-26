@@ -68,6 +68,7 @@ Which Cold War aircraft or spy mission should we cover next? Tell us in the comm
 | Captions | Upload `subtitles.en.srt` (timed to the final edit) |
 | Tags | SR-71, SR-71 Blackbird, Blackbird, Lockheed, Skunk Works, Kelly Johnson, A-12, U-2, Cold War, spy plane, fastest jet, aviation history, history documentary |
 | Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** (26 December 2026) | "Have you ever seen an SR-71 Blackbird, flying or in a museum? Tell us where. The Blackbird looked down from the sky. The Soviets had a plan to hide their missiles under the Arctic ice: https://youtu.be/lwoW_ABSsaE" |
 | End screen | Last 15 seconds: Subscribe element, plus the Cold War video (video 1) as the video element |
 
 Check the chapter times above against `chapters.txt` after the final render; they move if the redo images change the edit (they should not).
