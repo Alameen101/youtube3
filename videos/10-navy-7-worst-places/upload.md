@@ -101,3 +101,10 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 | Impressions click-through rate | | | |
 | Average view duration | | | |
 | Subscribers gained | | | |
+
+## Comments
+- **26 December 2026, the first three viewers' comments** (within a day; suggested replies sent to the owner in the chat):
+  - A hospital corpsman: with the 1st Battalion, 7th Marines in 1965, on the destroyer USS Boyd (DD-544) on the gun line in 1968-69, and with the Marines' supply command at Red Beach, Da Nang, in 1970. That is three of our seven places (numbers 1, 5 and 4). The ship and the base fit what is published; the battalion was not checked.
+  - A sailor of River Division 521, April 1969 to June 1970 (number 2, the river boats). Nothing found about this division, so the reply only asks.
+  - Joined the Navy in 1972 to avoid the draft, chose submarines, retired in 1993: exactly the man in our title. The reply links Video 6 (Polaris patrol).
+- For Video 12: corpsmen, river boats and submarines all have men who write to us. Use this when the topic is chosen.
