@@ -6,16 +6,28 @@
 - **Check, 24 December 2026, 14:24 UTC (about 42 hours, owner's Studio content list and channel page):** 63 views, 1 comment; channel at 7 subscribers (5 the day before). At the same age Video 2 had about 69, Video 1 had 71 at 48 hours, Video 4 about 150. Those three ended at 1.6 to 2.4 times their 42-hour number, which would put this one at about 100 to 150 unless a later push comes, as with Video 7 (day 3 to 5). Impressions and click-through rate still missing (Studio → Analytics → Reach).
 - **Check, 24 December 2026, 17:24 UTC (45 hours):** 65 views (+2 in 3 hours, so it has slowed down). Channel at 8 subscribers. Still no CC sign in search on Videos 8 and 9. The channel has no playlist yet. Four hours later (50 hours): 67 views, channel at 9 subscribers.
 
+## NEW title and thumbnail (26 December 2026, after the study of our own videos)
+Why: `research/STUDY_2026-12-26_our_ten_videos.md`, section 4. The video stood at 77 views while Videos 7, 8 and 10 moved. This replaces the plan to decide on 27 December.
+
+1. YouTube Studio → Content → Video 9 → Details.
+2. Title, paste: **What Happened When the Marines Cut Boot Camp to 8 Weeks for Vietnam (Real Footage)**
+3. Thumbnail, upload: **`thumbnail/thumbnail_video9_NEW_USE_THIS.jpg`** ("READY FOR WAR?"). No Test & compare.
+4. Save. Description, chapters, subtitles, pinned comment and end screen stay as they are.
+
+The picture is one real moment of the 1969 San Diego film in the video (reel 330-DIMOC-23489DN, 8:54). Only light, colour and crop were changed, so the red tag may say "REAL FOOTAGE". Drawn by `edit/thumb9b.py`.
+
+**Live since:** (note the time when the owner has changed it). **Judge on 29 December, 20:00 UTC.** At the moment of the change it had 77 views and grew by about 2 a day.
+
 ## File
 - `Video9_12_Weeks_vs_8_Weeks_final.mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).
 - Subtitles: `subtitles.en.srt` (208 captions). Chapters: `chapters.txt`.
 - Every moving picture is real U.S. Marine Corps, Navy or Army film from the National Archives, and the cards are real archive cards. No AI images. None of the Parris Island and San Diego shots were used in Video 7.
 
-## Title
+## First title (until the change of 26 December)
 
 **12 Weeks vs. 8 Weeks: Which 1960s Marines Had the Harder Boot Camp? (Real Footage)**
 
-## Thumbnail
+## First thumbnail (until the change of 26 December)
 **`thumbnail/thumbnail_video9_USE_THIS.jpg`** (1920×1080, 0.5 MB): two real men from the film, face to face. Left: Parris Island, before the cut (reel 127-R-3261, in the video at 0:34). Right: San Diego, 1969 (reel 330-DIMOC-23489DN, in the video at 0:58). Only light, colour and background were changed, so the red tag says "1960s REAL FOOTAGE". No Test & compare.
 
 Second choice: `thumbnail/thumbnail_video9_second_choice.jpg`, the owner's ChatGPT picture with the same words. Its tag says "1960s MARINES", because a ChatGPT picture is not real footage.
@@ -106,7 +118,7 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 **Check, 26 December 2026, 03:23 UTC (3.3 days):** 70 views, 0 likes. No change.
 
-**Check, 26 December 2026, 20:10 UTC (4 days):** 77 views in Studio, 1 comment. Videos 7, 8 and 10 moved the same day, this one did not. The thumbnail decision stays on 27 December, 20:00 UTC.
+**Check, 26 December 2026, 20:10 UTC (4 days):** 77 views in Studio, 1 comment. Videos 7, 8 and 10 moved the same day, this one did not. The thumbnail decision stays on 27 December, 20:00 UTC. **Overtaken the same evening:** see "NEW title and thumbnail" at the top.
 
 **Decision, 24 December 2026:** no change to the title or thumbnail before day 5 (Sunday 27 December, 20:00 UTC). If it has fewer than 100 views then, change the thumbnail (Videos 1, 2 and 4 all had about 100 or more by then). Make one with a different idea: the second choice has the same layout and words, so it would test little. If the owner's Studio numbers come first, use the rule below.
 

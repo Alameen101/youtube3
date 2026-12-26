@@ -1,5 +1,5 @@
 # Thumbnails for video 9, both 1920x1080 with the same words:
-#   thumbnail_video9_USE_THIS.jpg        two real men from the film, face to face (reels 127-R-3261 at 7:40.5 and 330-DIMOC-23489DN at
+#   thumbnail_video9_first_until_26_dec.jpg        two real men from the film, face to face (reels 127-R-3261 at 7:40.5 and 330-DIMOC-23489DN at
 #                                        4:57.3, stills made with channel/film_still.py). Only light, colour and background are changed.
 #   thumbnail_video9_second_choice.jpg   the owner's ChatGPT picture. Its soft cloth hat was repainted as the hard helmet liner that recruits
 #                                        wore. Never put REAL FOOTAGE on this one.
@@ -79,7 +79,7 @@ man = mask(np.r_[HEAD, SHIRT, JAW], 1.3, 3); q = crisp(skin(np.clip(np.clip(c, 0
 wall = np.minimum(blur(np.clip(c, 0, 1), 26), .62); gray = wall.mean(2, keepdims=True); wall = np.clip(gray + (wall - gray) * 1.45, 0, 1); wall = (.02 + .52 * wall) * (.62 + .5 * np.clip((yy - 40) / 800, 0, 1))[..., None]
 right = q * man[..., None] + wall * (1 - man[..., None])
 
-im = Image.new('RGB', (W, H)); im.paste(place(left, 1.09, 810, 77, 532, 204), (0, 0)); im.paste(place(right, .955, 868, 29, 444, 196), (W // 2, 0)); words(im, ['1960s', 'REAL', 'FOOTAGE'], 'thumbnail_video9_USE_THIS.jpg')
+im = Image.new('RGB', (W, H)); im.paste(place(left, 1.09, 810, 77, 532, 204), (0, 0)); im.paste(place(right, .955, 868, 29, 444, 196), (W // 2, 0)); words(im, ['1960s', 'REAL', 'FOOTAGE'], 'thumbnail_video9_first_until_26_dec.jpg')
 
 # ---------------------------------------------------------------------------------------------------- second choice: the ChatGPT picture
 g2 = Image.open(os.path.join(D, 'chatgpt_source', 'gpt_80_hard_helmet.png')).convert('RGB').filter(ImageFilter.UnsharpMask(2, 60, 2)); im = Image.new('RGB', (W, H), (6, 6, 8)); im.paste(g2, (int(W / 2 - 838 / 1672 * g2.width), 44))

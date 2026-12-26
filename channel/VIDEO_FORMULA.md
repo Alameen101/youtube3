@@ -4,6 +4,14 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 
 **Changed 22 December 2026 after the Video 9 research** (`research/REPORT_2026-12-22_video9_topic.md`): new lane, sharper title and thumbnail rules, 10–12 minutes. The new lane starts with Video 9, once the owner agrees to the topic.
 
+**Changed 26 December 2026 after the study of our own ten videos** (`research/STUDY_2026-12-26_our_ten_videos.md`). These rules win over older lines below:
+- **Lane:** men in service in the 1960s and Vietnam, Navy and Marines, from the hard side (worst, survived, mistakes, what happened when). Videos 7, 8 and 10 have 83% of all our views.
+- **Never again:** Cold War strategy, machines, "what if" stories (Videos 1 to 6, all flat).
+- **No "vs" titles and no two numbers in a title** (Video 9 stood still at 77 views; on channels up to 650 subscribers 55% of "vs" titles stay under 100 views, against 28% of all). Better forms there: "What happened ..." (71% over 1,000) and "Why ..." (none under 100). Few videos each, so a guide, not a law.
+- **No "part 2" of a hit right after it.** Same service with another angle, or the other service.
+- **The end screen leads to the video that is closest in subject.** Videos 7 and 8 lead to Video 6, another subject: about 1,200 views brought it 5.
+- **Open with one man and one decision that goes wrong** (Max in Video 10), not with a document. To be checked with the retention graph.
+
 ## What the evidence says (YouTube public search and channel pages, 15–16 December)
 - The biggest recent hits in this niche are about **how ordinary servicemen lived and survived** inside the machines, not about the machines:
   - "How Submarine Sailors Sleep, Eat, and Survive for Months Underwater": 4.0M in 10 months
@@ -22,13 +30,13 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - **Who does what:** on 24 December 2026 the owner wanted to do the topic research from Video 10 on; on 25 December the owner asked Claude to do it. So Claude does the research unless the owner sends a topic. Either way Claude checks that there is enough real film and that the facts have two sources before writing the script.
 - **Judge every topic by the last 7–14 days**, and list the misses next to the hits.
 - **Never copy a winning title.** Copies got a median of 366 views. Same crowd, new question.
-- **Best kind of question:** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000. Marines against the Army or Navy: weak.
+- **Best kind of question (22 December, no longer valid for us):** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000, but on bigger channels. Our own Video 9 tried it and stood still.
 - **Weak:** first night, first 24 hours, comparing all branches, "how difficult was…".
 - Give the lane three videos before judging it.
 - **Update 25 December 2026** (`research/REPORT_2026-12-25_video10_topic.md`): Video 8 (1960s Navy) went from 349 to 497 views overnight, Video 9 (boot camp) stayed at 67. So the 1960s Navy man is back on the list as a viewer. But a plain "life on a Navy ship" video is weak now on small channels (3% passed 10,000 views in the last 15 days). What works is **ranking ships, bases and places** (50% in 35 days, half of the hits from one channel), and the subject climbing fastest is **the 1960s draft**. Video 10 joins the three. The owner agreed on 25 December.
 
 ## 2. Title
-**Every title ends with "(Real Footage)"** and names a decade or the war. A question or a comparison that viewers have a side in. Search the exact wording before use.
+**Every title ends with "(Real Footage)"** and names a decade or the war. The title says what was at stake for the men. Search the exact wording before use.
 
 Words that went with views (716 videos on channels up to 6,000 subscribers, 25 December 2026; share that passed 10,000): "Worst" 42%, a place or base 37%, "Ranked" 33%, "Navy" 30%, "1960s" 30%, all titles 21%, "Vietnam" 18%. Best length: 71 to 85 characters, a few more do no harm. Share less than half of the key words with any earlier title.
 
@@ -37,7 +45,7 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 **List first, reason second.** "Worst" with a place, base or ship: 43% passed 10,000 (21 videos, channels up to 6,000 subscribers). A question first and a statement after it: 23%.
 
 ## 3. Thumbnail
-- **Two people or two sides facing off**, not one face alone. The left man looks to the right, the right man looks to the left.
+- **Real faces and one short line of two to six words.** No single layout wins (26 December 2026): Video 7 has one face, Video 8 a ChatGPT picture, Video 10 two photos, and all three move. The older rule "two sides facing off" is one way to do it, not a must; Video 9 had it and stood still.
 - One short line that speaks to the man who was there ("WERE YOU A TIN CAN SAILOR?" on Video 8, our best so far; "WHICH ONE WERE YOU?" on Video 9 did not help). People do answer it: under Video 8 a carrier sailor wrote "Nope, 3 Bird Farms here!". With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
 - A frame from the real film works as well as an AI picture, and only then may the red tag say "REAL FOOTAGE".
 - Real frames: make a clean still with `channel/film_still.py`, then darken the background behind the man and put light on his face (example: `videos/09-12-weeks-vs-8-weeks/edit/thumb9.py`).
