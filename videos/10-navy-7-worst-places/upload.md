@@ -109,4 +109,5 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
   - A sailor of River Division 521, April 1969 to June 1970 (number 2, the river boats). Nothing found about this division, so the reply only asks.
   - Joined the Navy in 1972 to avoid the draft, chose submarines, retired in 1993: exactly the man in our title. The reply links Video 6 (Polaris patrol).
 - **26 December 2026, 21:00 UTC:** the owner has answered the first three. A fourth viewer loaded weapons for an F-18 squadron on the carrier USS Coral Sea ("IYAOYAS", the motto of the Navy's ordnance crews) and would love to make one more Mediterranean cruise. Fits: the F-18 went to sea for the first time on that ship, October 1985.
-- For Video 12: corpsmen, river boats, submarines and flight decks all have people who write to us. Use this when the topic is chosen.
+- **26 December 2026, 21:45 UTC:** a fifth viewer writes that duty in Antarctica was better paid, and that after six months men were sent to New Zealand to recover. New Zealand fits: Navy men who had wintered on the ice came back through Christchurch (newspaper of 7 October 1961). The extra pay is not checked, so the reply thanks and asks, and does not confirm it.
+- For Video 12: corpsmen, river boats, Antarctica, submarines and flight decks all have people who write to us. Use this when the topic is chosen.
