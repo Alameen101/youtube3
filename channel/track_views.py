@@ -3,29 +3,31 @@
     python3 -I channel/track_views.py            read, show and save
     python3 -I channel/track_views.py --show     only show the log, no request
 
-One request to the channel page and nothing else: no watch pages, no repeats (a reading less than
-an hour old is shown again instead). If YouTube answers with a bot check, the script stops and
-saves nothing. The public pages lag far behind YouTube Studio while a video is moving (24 December 2026: 77
+One request to the channel page and, twelve seconds later, one to YouTube's own feed of the channel (likes).
+Nothing else: no watch pages, no repeats (a reading less than an hour old is shown again instead). If YouTube
+answers with a bot check, the script stops and saves nothing. The public pages lag far behind YouTube Studio while a video is moving (24 December 2026: 77
 against 256), so a Studio screenshot wins. They also lag behind each other a little, so changes are counted between
-channel page readings only, and "views" is the highest reading of the last three hours. Likes, comments, impressions and
+channel page readings only, and "views" is the highest reading of the last three hours. Comments, impressions and
 click-through rate are not public here: those come from YouTube Studio screenshots.
 """
-import csv, datetime as dt, json, os, re, subprocess, sys
+import csv, datetime as dt, json, os, re, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(HERE, 'views_log.csv')
 PAGE = 'https://www.youtube.com/@TheSteelAndStrategy/videos'
-# video number -> id, short name, time it went live (UTC; Video 1 to within half a day, the others to within an hour)
+FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=UCFgSWa77BfmkgYIpCdhT-ZA'   # YouTube's own feed of our channel: exact times and likes
+# video number -> id, short name, time it went live (UTC, from the feed)
 VIDEOS = {
-    1: ('VVeMnqdgQUg', 'Cold War', '2026-12-07 00:00'),
-    2: ('5xj9ngxY9xo', 'SR-71', '2026-12-08 22:50'),
-    3: ('1JQPdkJsqYs', 'Cuba', '2026-12-10 12:15'),
-    4: ('lwoW_ABSsaE', 'Typhoon', '2026-12-12 10:30'),
-    5: ('PkxHi5DqVkY', 'NORAD Santa', '2026-12-15 13:00'),
-    6: ('B9Iq4CH2Ua4', 'Polaris', '2026-12-15 23:45'),
-    7: ('t_jHtlOcSoA', 'Boot camp', '2026-12-17 08:45'),
-    8: ('k8Sjf7QZwI4', 'Tin cans', '2026-12-20 20:30'),
+    1: ('VVeMnqdgQUg', 'Cold War', '2026-12-06 15:55'),
+    2: ('5xj9ngxY9xo', 'SR-71', '2026-12-08 22:37'),
+    3: ('1JQPdkJsqYs', 'Cuba', '2026-12-10 12:16'),
+    4: ('lwoW_ABSsaE', 'Typhoon', '2026-12-12 10:33'),
+    5: ('PkxHi5DqVkY', 'NORAD Santa', '2026-12-15 13:11'),
+    6: ('B9Iq4CH2Ua4', 'Polaris', '2026-12-15 23:57'),
+    7: ('t_jHtlOcSoA', 'Boot camp', '2026-12-17 08:04'),
+    8: ('k8Sjf7QZwI4', 'Tin cans', '2026-12-20 20:50'),
     9: ('B_qCMbYbuvU', '12 vs. 8 weeks', '2026-12-22 19:58'),
+    10: ('hVGxXqpAFmo', '7 worst places', '2026-12-25 21:28'),
 }
 
 
@@ -55,6 +57,15 @@ def read_page():
         parts = [p.get('text', {}).get('content', '') for row in find(card, 'metadataParts', []) for p in row]
         if parts: views[card.get('contentId')] = number(parts[0])
     return views, number(subs.group(1)) if subs else ''
+
+
+def read_likes():
+    """likes of our newest fifteen videos; empty if the feed does not answer"""
+    s = subprocess.run(['curl', '-sS', '-m', '40', FEED], capture_output=True).stdout.decode('utf-8', 'ignore'); out = {}
+    for e in re.findall(r'<entry>(.*?)</entry>', s, re.S):
+        v, k = re.search(r'<yt:videoId>(.*?)<', e), re.search(r'starRating count="(\d+)"', e)
+        if v and k: out[v.group(1)] = int(k.group(1))
+    return out
 
 
 def log():
@@ -91,5 +102,6 @@ if __name__ == '__main__':
             w = csv.DictWriter(f, ['utc', 'video', 'views', 'subscribers', 'source'], lineterminator='\n')
             if not rows: w.writeheader()
             w.writerows(new)
-        rows += new; print('Subscribers:', subs)
+        rows += new; print('Subscribers:', subs); time.sleep(12); likes = read_likes()
+        if likes: print('Likes:', ', '.join(f'Video {n}: {likes[v[0]]}' for n, v in sorted(VIDEOS.items(), reverse=True) if v[0] in likes))
     show(rows)

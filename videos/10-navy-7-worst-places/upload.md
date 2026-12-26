@@ -1,5 +1,8 @@
 # Video 10: title, thumbnail, description and upload settings
 
+- **Live: https://youtu.be/hVGxXqpAFmo** (published 25 December 2026, 21:28 UTC, two days before the planned Sunday). Checked: right title, right thumbnail, 11:01 long.
+- **Check, 26 December 2026, 03:23 UTC (6 hours):** 10 views, 0 likes. Video 8 had 5 after two days and began to grow on day 4, so no change to title or thumbnail before Tuesday 29 December.
+
 ## File
 - `Video10_7_Worst_Places_Navy_final.mp4`: 11:00, 1920×1080, 24 fps, sound about −14.6 LUFS.
 - Subtitles: `subtitles.en.srt` (197 captions). Chapters: `chapters.txt`.
@@ -77,7 +80,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Playlist | Make "The 1960s Navy (Real Footage)" and put this video and Video 8 in it |
 
 ## After it is live
-- **Video 8, pinned comment** (the sailors are already there, so do this first): "Where did the Navy send you? Our new video counts down the 7 worst places, and we'd like to know which one was yours: [link to Video 10]"
+- **Video 8, pinned comment** (the sailors are already there, so do this first): "Which ship were you on, and what years? And what was the worst place the Navy ever sent you? Our new video counts down seven: https://youtu.be/hVGxXqpAFmo"
 - **Video 8, end screen:** put this video in it.
 - Answer every comment on Video 10 in the first two days.
 

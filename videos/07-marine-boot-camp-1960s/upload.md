@@ -94,4 +94,8 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 Between day 3 and day 5 it went from 12 to 142 views, then stopped. 1 comment.
 
 ## Comments
-- **26 December 2026.** A man who went through boot camp in the autumn of 1965 ("3 months") writes that it was stressful and was supposed to be: the best preparation there was for real combat. The Marine Corps cut boot camp from 12 weeks to 8 on 1 September 1965 (official chronology, see the plan of Video 9), so he may have been one of the last to get the full three months. A reply was written for the owner: it asks Parris Island or San Diego, and links to Video 9.
+- **26 December 2026.** A viewer who went through boot camp in the autumn of 1965 ("3 months") writes that it was stressful and was supposed to be: the best preparation there was for real combat. The Marine Corps cut boot camp from 12 weeks to 8 on 1 September 1965 (official chronology, see the plan of Video 9), so this viewer may have been one of the last to get the full three months. A reply was written for the owner: it asks Parris Island or San Diego, and links to Video 9.
+
+## Checks
+- **26 December 2026, 03:23 UTC (8.8 days):** 362 views, 6 likes. It stood at 147 to 151 until the evening of 24 December, when the new title went live; then 162, 197 and 362 (about 25 an hour in the last seven hours). The title may have helped; one video proves nothing.
+- Pinned comment, now that viewers are coming: "What year did you go to boot camp, and was it Parris Island or San Diego? Our new video settles an old argument: 12 weeks or 8, who had it harder? https://youtu.be/B_qCMbYbuvU"
