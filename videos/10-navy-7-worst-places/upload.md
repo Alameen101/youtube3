@@ -107,4 +107,5 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
   - A hospital corpsman: with the 1st Battalion, 7th Marines in 1965, on the destroyer USS Boyd (DD-544) on the gun line in 1968-69, and with the Marines' supply command at Red Beach, Da Nang, in 1970. That is three of our seven places (numbers 1, 5 and 4). The ship and the base fit what is published; the battalion was not checked.
   - A sailor of River Division 521, April 1969 to June 1970 (number 2, the river boats). Nothing found about this division, so the reply only asks.
   - Joined the Navy in 1972 to avoid the draft, chose submarines, retired in 1993: exactly the man in our title. The reply links Video 6 (Polaris patrol).
-- For Video 12: corpsmen, river boats and submarines all have men who write to us. Use this when the topic is chosen.
+- **26 December 2026, 21:00 UTC:** the owner has answered the first three. A fourth viewer loaded weapons for an F-18 squadron on the carrier USS Coral Sea ("IYAOYAS", the motto of the Navy's ordnance crews) and would love to make one more Mediterranean cruise. Fits: the F-18 went to sea for the first time on that ship, October 1985.
+- For Video 12: corpsmen, river boats, submarines and flight decks all have people who write to us. Use this when the topic is chosen.
