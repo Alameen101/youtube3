@@ -1,0 +1,28 @@
+VIDEO 9 THUMBNAIL: PROMPT FOR CHATGPT (only if the owner wants to try a ChatGPT picture)
+Video: "12 Weeks vs. 8 Weeks: Which 1960s Marines Had the Harder Boot Camp? (Real Footage)"
+
+First choice is the thumbnail from two real film frames: thumbnail_video9_USE_THIS.jpg
+The ChatGPT picture with our words is the second choice: thumbnail_video9_second_choice.jpg
+(The first ChatGPT picture had a soft cloth hat, so the line about the helmet is clearer now.)
+
+ChatGPT makes the PICTURE only, with NO words on it. No upload needed. Claude adds the words.
+
+======================================================================
+PROMPT
+======================================================================
+Photorealistic 16:9 landscape picture, in the style of a 1960s documentary photo. Two young adult U.S. Marine Corps
+recruits stand face to face, seen from the side, very close, staring each other down with serious faces.
+LEFT man: black and white, a hard, smooth, light silver 1960s army-style helmet (rigid shell with small rivets and a thin
+leather strap across the front; not a cloth hat, no fabric, no seams, no stitching), plain light work shirt.
+RIGHT man: faded 1960s Kodachrome colour, shaved head, no hat, plain green work shirt buttoned to the neck.
+The left half of the whole picture is black and white, the right half is in colour, split exactly in the middle.
+Both faces are big, sharp and brightly lit. Behind them, out of focus: 1960s barracks.
+Leave the top 20% of the picture empty and dark, with no heads in it. In the bottom 25% show only their shoulders and shirts.
+1960s details only: no modern gear, no weapons, no medals, no name tags, no beards, no tattoos.
+No text, no letters, no numbers, no logos, no watermark, no border.
+
+======================================================================
+WORDS CLAUDE WILL PUT ON (don't put them in ChatGPT)
+======================================================================
+"WHICH ONE WERE YOU?" / "12 WEEKS" (12 in yellow) / "8 WEEKS" (8 in yellow) / red tag "1960s • U.S. MARINES"
+(not "REAL FOOTAGE": a ChatGPT picture is not real footage)

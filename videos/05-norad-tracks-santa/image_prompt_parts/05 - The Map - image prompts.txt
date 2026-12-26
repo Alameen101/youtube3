@@ -1,0 +1,24 @@
+VIDEO 5 - PART 05: THE MAP  (7 images)
+Make each image in 16:9. Save it with the name shown, for example 05_001.png.
+Copy only the prompt text under each name.
+
+05_001   (line: "did something that was not in any manual...")
+An airman standing behind a huge transparent plexiglass plotting board, drawing with a grease pencil, seen from the front through the glass so his face is hidden by reflections, operations room in blue light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_002   (line: "Santa Claus and his sleigh, over the North Pole...")
+Close view of a transparent plexiglass map near the top of North America, a small hand-drawn grease-pencil sketch of a sleigh pulled by reindeer among simple aircraft plot marks, no text. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_003   (line: "people were frightened of nuclear war...")
+A 1950s American family in a living room watching a small black-and-white television in the evening, seen from behind, the screen glowing, a Christmas tree in the corner. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_004   (line: "the command's public affairs office...")
+A 1950s military press office, an officer handing a typed press release to two reporters with notebooks and hats, all seen from behind or side-on in shadow. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_005   (line: "On the twenty-third of December, 1955, the Associated Press...")
+A 1950s newsroom at night before Christmas, a teletype machine clattering, a Christmas wreath on the wall, snow falling outside the dark windows. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_006   (line: "guard Santa against possible attack...")
+Two 1950s US Air Force jet interceptors with no markings flying side by side over snowy mountains at dusk, a crescent moon, condensation trails. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_007   (line: "the skies over North America were being watched...")
+A rotating radar antenna on a snowy ridge at night, beams of a searchlight, a small guard hut with a warm window, stars above. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

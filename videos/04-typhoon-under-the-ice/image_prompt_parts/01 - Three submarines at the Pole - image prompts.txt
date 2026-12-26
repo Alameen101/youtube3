@@ -1,0 +1,24 @@
+VIDEO 4 - PART 01: THREE SUBMARINES AT THE POLE  (7 images)
+Make each image in 16:9. Save it with the name shown, for example 01_001.png.
+Copy only the prompt text under each name.
+
+01_001   (line: "The top of the world....")
+The frozen Arctic Ocean at the North Pole under a pale low sun, endless white sea ice with jagged pressure ridges to the horizon, no people, no ships. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_002   (line: "Then the ice cracks open...")
+The tall black sail of a 1980s US Navy Sturgeon-class nuclear attack submarine with a long black cylindrical hull and a tall narrow sail with diving planes on it, no hull numbers, no markings breaking up through thick sea ice, its diving planes turned vertical, slabs of ice tipping and sliding off, snow spray in the air, grey Arctic light. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_003   (line: "The United States Navy had come here to practise...")
+Three black submarine sails standing up through the sea ice a short distance apart under a low sun, small figures of sailors in heavy cold-weather parkas walking on the ice between them. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_004   (line: "Because somewhere beneath this same frozen ocean...")
+View from beneath the Arctic ice: the rough underside of the ice like a ceiling glowing faint blue where light comes through, and far below in the dark water the huge shadowy shape of a submarine gliding past. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_005   (line: "The largest submarine ever built....")
+A gigantic 1980s Soviet ballistic missile submarine with an enormously wide, blunt, rounded black hull, a broad flat deck in front of the sail with two rows of missile hatch covers, a tall streamlined sail set well back toward the stern, no numbers, no markings, on the surface in grey Arctic waters, seen from a low angle near the waterline so it looks enormous, waves breaking along its wide hull, low clouds. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_006   (line: "For years, American spy satellites watched it...")
+A large 1980s reconnaissance satellite with long solar panels in orbit high above the Arctic, the curve of the Earth below with clouds and white sea ice, black space above. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_007   (line: "The CIA studied it, counted it...")
+A 1980s intelligence office at night: analysts in shirts and ties bent over light tables covered with large black-and-white overhead photographs, magnifiers and rulers, desk lamps, a wall of filing cabinets. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

@@ -1,0 +1,68 @@
+# The channel formula (decided 16 December 2026)
+
+Use this for the next 8 videos, without changing it, then judge from YouTube Studio numbers (impressions, click-through rate, average view duration, retention graph).
+
+**Changed 22 December 2026 after the Video 9 research** (`research/REPORT_2026-12-22_video9_topic.md`): new lane, sharper title and thumbnail rules, 10–12 minutes. The new lane starts with Video 9, once the owner agrees to the topic.
+
+**Changed 26 December 2026 after the study of our own ten videos** (`research/STUDY_2026-12-26_our_ten_videos.md`). These rules win over older lines below:
+- **Lane:** men in service in the 1960s and Vietnam, Navy and Marines, from the hard side (worst, survived, mistakes, what happened when). Videos 7, 8 and 10 have 83% of all our views.
+- **Never again:** Cold War strategy, machines, "what if" stories (Videos 1 to 6, all flat).
+- **No "vs" titles and no two numbers in a title** (Video 9 stood still at 77 views; on channels up to 650 subscribers 55% of "vs" titles stay under 100 views, against 28% of all). Better forms there: "What happened ..." (71% over 1,000) and "Why ..." (none under 100). Few videos each, so a guide, not a law.
+- **No "part 2" of a hit right after it.** Same service with another angle, or the other service.
+- **The end screen leads to the video that is closest in subject.** Videos 7 and 8 lead to Video 6, another subject: about 1,200 views brought it 5.
+- **Open with one man and one decision that goes wrong** (Max in Video 10), not with a document. To be checked with the retention graph.
+
+## What the evidence says (YouTube public search and channel pages, 15–16 December)
+- The biggest recent hits in this niche are about **how ordinary servicemen lived and survived** inside the machines, not about the machines:
+  - "How Submarine Sailors Sleep, Eat, and Survive for Months Underwater": 4.0M in 10 months
+  - "How Bad is the Smell in a Cold War Submarine?": 2.57M in 6 months
+  - "How Aircraft Carrier Crews EAT, SLEEP & SURVIVE": 2.05M in 7 months
+  - "How U.S. Submarine Sailors Survive 6 Months With No Sunlight or Fresh Air": 1.6M in 7 months
+  - "13 Weeks of Hell: Inside Marine Corps Boot Camp San Diego": 921K in 4 months
+- **This is the only format where brand-new small channels are getting 100K+ views now**: 1960s Navy boot camp (190K, 136K, 102K in one month), 1960s Marine boot camp (339K, 90K), 1960s Air Force basic training (121K, 74K). The owner's friend's channel grows on the same thing.
+- Machine stories, "what if" stories and holiday stories gave us 3 views (videos 3 and 5).
+- Even big channels miss most of the time: Destinations of History's recent uploads mostly get 7K–40K, with one 1.6M breakout. Consistency matters more than any single video.
+
+## 1. Topic (lane changed 22 December 2026)
+**1960s Marine Corps boot camp and training, told with real footage.** National Archives film and photos only. No recruit deaths, no abuse cases, no combat gore.
+
+- **Why:** 32% of this lane's videos from the last 31 days passed 10,000 views (14% for military videos on small channels in general). Navy ship life, the lane of 20 December, had cooled to 0% for videos under a week old.
+- **Who does what:** on 24 December 2026 the owner wanted to do the topic research from Video 10 on; on 25 December the owner asked Claude to do it. So Claude does the research unless the owner sends a topic. Either way Claude checks that there is enough real film and that the facts have two sources before writing the script.
+- **Judge every topic by the last 7–14 days**, and list the misses next to the hits.
+- **Never copy a winning title.** Copies got a median of 366 views. Same crowd, new question.
+- **Best kind of question (22 December, no longer valid for us):** Marines arguing with Marines (which years, which depot, which era had it harder). Four of five such videos passed 30,000, but on bigger channels. Our own Video 9 tried it and stood still.
+- **Weak:** first night, first 24 hours, comparing all branches, "how difficult was…".
+- Give the lane three videos before judging it.
+- **Update 25 December 2026** (`research/REPORT_2026-12-25_video10_topic.md`): Video 8 (1960s Navy) went from 349 to 497 views overnight, Video 9 (boot camp) stayed at 67. So the 1960s Navy man is back on the list as a viewer. But a plain "life on a Navy ship" video is weak now on small channels (3% passed 10,000 views in the last 15 days). What works is **ranking ships, bases and places** (50% in 35 days, half of the hits from one channel), and the subject climbing fastest is **the 1960s draft**. Video 10 joins the three. The owner agreed on 25 December.
+
+## 2. Title
+**Every title ends with "(Real Footage)"** and names a decade or the war. The title says what was at stake for the men. Search the exact wording before use.
+
+Words that went with views (716 videos on channels up to 6,000 subscribers, 25 December 2026; share that passed 10,000): "Worst" 42%, a place or base 37%, "Ranked" 33%, "Navy" 30%, "1960s" 30%, all titles 21%, "Vietnam" 18%. Best length: 71 to 85 characters, a few more do no harm. Share less than half of the key words with any earlier title.
+
+**Test every title before the script** (new rule, 25 December 2026): type it into YouTube's search and look at the first 20 results. If they show another subject, change the words. Video 10's first title said only "the Draft", and YouTube showed football and basketball. With "the Vietnam Draft", 16 of 20 results were right.
+
+**List first, reason second.** "Worst" with a place, base or ship: 43% passed 10,000 (21 videos, channels up to 6,000 subscribers). A question first and a statement after it: 23%.
+
+## 3. Thumbnail
+- **Real faces and one short line of two to six words.** No single layout wins (26 December 2026): Video 7 has one face, Video 8 a ChatGPT picture, Video 10 two photos, and all three move. The older rule "two sides facing off" is one way to do it, not a must; Video 9 had it and stood still.
+- One short line that speaks to the man who was there ("WERE YOU A TIN CAN SAILOR?" on Video 8, our best so far; "WHICH ONE WERE YOU?" on Video 9 did not help). People do answer it: under Video 8 a carrier sailor wrote "Nope, 3 Bird Farms here!". With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.
+- A frame from the real film works as well as an AI picture, and only then may the red tag say "REAL FOOTAGE".
+- Real frames: make a clean still with `channel/film_still.py`, then darken the background behind the man and put light on his face (example: `videos/09-12-weeks-vs-8-weeks/edit/thumb9.py`).
+- Keep the bottom right corner clear for YouTube's time stamp: at 1920 pixels wide, words at the bottom end before 1670. Always look at it at phone size (360 pixels wide) with a time stamp drawn on it.
+- ChatGPT pictures: check hats, uniforms and gear against the real film before using them. Veterans see mistakes at once.
+
+## 4. Video structure (10–12 minutes, never over 12)
+1. **0:00–0:20, the hook.** Start inside the moment (the bus arriving, the hatch closing), with the strongest real clip. Say the hardship and the promise: what the viewer will find out. No logo, no title card, no "in this video".
+2. **0:20–0:45, the stakes.** Who he is, the year, why it mattered in the Cold War. One sentence each.
+3. **The body: 6–8 moments of 60–90 seconds**, in time order (day 1, week 1, …). Each moment opens with a question the viewer has ("Where did they sleep?") and ends pointing to the next one ("But the worst part came at night.").
+4. **Halfway (about 4:30), the worst part.** The hardest moment goes here to hold people in the middle.
+5. **The ending.** What it made of these men, then one line pointing to the next video, then the end screen (15–20 s). No long goodbye.
+- A comparison video uses rounds with a score on screen, and gives the verdict near the end.
+- End with a question viewers can answer from their own life (year, depot, weeks, platoon).
+- **No chapter title cards** that stop the story (the "FILE 01" cards in videos 4–6). Chapters stay in the description only.
+- A short subscribe ask once, around 2:00, after the first good moment.
+- Real people speaking: only from real archive film, with their real words.
+
+## 5. Schedule
+**Two videos a week** (owner's decision, 17 December 2026), on two fixed days: **Thursday and Sunday**. Each video gets at least 3 days before the next one goes up. Upload at the same time of day each time.

@@ -1,0 +1,21 @@
+VIDEO 3 - PART 05: THE WAY OUT  (6 images)
+Make each image in 16:9. Save it with the name shown, for example 05_001.png.
+Copy only the prompt text under each name.
+
+05_001   (line: "That night, President Kennedy made his choice....")
+Close view of a hand signing a letter on a large wooden desk at night, a fountain pen, a desk lamp, dark room. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_002   (line: "met the Soviet ambassador, Anatoly Dobrynin, in secret...")
+A government office at night, two men in suits seated across a desk talking quietly, seen in silhouette against a lamp, curtains drawn. Faces in shadow or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_003   (line: "Khrushchev publicly announced...")
+An American family in a 1962 kitchen gathered around a radio in the morning, listening with relief, coffee cups on the table. Faces in shadow or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_004   (line: "The invasion never came....")
+US Marines standing at ease on the deck of a grey ship at dawn, calm sea, a green coastline far away. Faces in shadow or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_005   (line: "the last of the warheads left the port of Mariel...")
+A Soviet cargo ship leaving a small tropical harbour at sunrise, gulls, calm water, the town behind it. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+05_006   (line: "known as the Hotline...")
+A 1960s teletype machine on a table in a quiet, plain government room, a single lamp, a chair, nothing else. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

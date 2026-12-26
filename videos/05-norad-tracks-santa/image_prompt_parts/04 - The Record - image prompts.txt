@@ -1,0 +1,21 @@
+VIDEO 5 - PART 04: THE RECORD  (6 images)
+Make each image in 16:9. Save it with the name shown, for example 04_001.png.
+Copy only the prompt text under each name.
+
+04_001   (line: "The first call came on the thirtieth of November, 1955....")
+A low 1950s military headquarters building in the morning after a snowfall, a flagpole, a few parked 1950s cars, mountains behind, late autumn light. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+04_002   (line: "the International News Service, sent a short story...")
+A 1950s teletype machine in a busy newsroom printing a long strip of paper, a reporter in shirt sleeves reading it, seen from behind, cigarette smoke in the lamplight. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+04_003   (line: "One of them, the Pasadena Independent, printed it....")
+A 1950s newspaper printing press with fresh newspapers rolling off in a long stream, ink-stained workers seen from behind, warm industrial light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+04_004   (line: "reversed two digits of the number...")
+Close view of a small child's finger turning the dial of a black 1950s rotary telephone, the dial blurred, warm kitchen light. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+04_005   (line: "he's not the one I worry about coming from that direction...")
+A large 1950s long-range jet bomber with no markings flying low over endless Arctic sea ice at night, green northern lights in the sky above. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+04_006   (line: "So which version is true?...")
+Two old newspapers laid side by side on a desk under a lamp with a magnifying glass between them, headlines blurred and unreadable, a cold cup of coffee, archive boxes behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

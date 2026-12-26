@@ -1,0 +1,113 @@
+# Video 10: title, thumbnail, description and upload settings
+
+- **Live: https://youtu.be/hVGxXqpAFmo** (published 25 December 2026, 21:28 UTC, two days before the planned Sunday). Checked: right title, right thumbnail, 11:01 long.
+- **Check, 26 December 2026, 03:23 UTC (6 hours):** 10 views, 0 likes. Video 8 had 5 after two days and began to grow on day 4, so no change to title or thumbnail before Tuesday 29 December.
+- **Check, 26 December 2026, 20:10 UTC (23 hours):** 646 views, 11 likes, 4 comments (Studio: 641). No earlier video had more than 71 that early. No change to title or thumbnail while it moves.
+- **Check, 26 December 2026, 21:17 UTC (24 hours):** about 1,400 views, 21 likes; channel at 24 subscribers (19 an hour earlier). The channel page shows it rounded and moves in steps, so the jump from 646 did not all happen in that hour. Already more than any other video of ours in its whole life.
+
+## File
+- `Video10_7_Worst_Places_Navy_final.mp4`: 11:00, 1920×1080, 24 fps, sound about −14.6 LUFS.
+- Subtitles: `subtitles.en.srt` (197 captions). Chapters: `chapters.txt`.
+- Every moving picture is real U.S. Navy, Marine Corps or Army film from the National Archives. No AI images. No scene from Videos 1 to 9 was used again (one reel, Camp Geiger 1962, was in Video 9 with other scenes).
+
+## Title
+
+**7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)**
+
+## Thumbnail
+**`thumbnail/thumbnail_video10_USE_THIS.jpg`** (1920×1080): "NAVY = SAFE?" Two real moments from the film. Left: sailors peeling potatoes on USS Henderson, August 1965 (reel 428-NPC-35606, in the video at 4:07). Right: a young sailor in a helmet on a Navy supply boat, 16 March 1968 (reel 428-NPC-39809, in the video at 5:23). Only light, colour and background were changed, so the red tag may say "REAL FOOTAGE". One thumbnail, no Test & compare. Same colours as the thumbnail of Video 8, our best one.
+
+## Description (paste as is)
+
+```
+In the 1960s, thousands of young men joined the Navy so that the Army couldn't draft them. It looked like the safe choice. These are seven places where the Navy sent them instead, from an ice station at 123 degrees below zero to the river boats and the jungle, told with the Navy's own film.
+
+Where did the Navy send you, or your dad? And what would you put at number one? Tell us in the comments.
+
+Chapters
+0:00 The barber who joined the Navy
+1:28 7: Antarctica
+2:53 6: The flight deck
+3:42 5: The gun line
+4:36 4: Da Nang
+5:28 3: The Seabees (and a bear)
+6:57 2: The river boats
+8:29 1: Where the Navy sent Max
+10:07 Was the Navy the safe choice?
+
+Next: Why Sailors Called Them Tin Cans, life on a 1960s Navy destroyer: https://youtu.be/k8Sjf7QZwI4
+
+Film (U.S. National Archives, catalog.archives.gov/id/ + number)
+• Navy, Antarctica: USS Burton Island, 1961 (82366), USS Edisto, 1963 (82477), South Pole Station, December 1968 (86900)
+• Navy, off Vietnam: USS Kitty Hawk, 1967 and 1968 (85596, 86228), USS Henderson, 1965 (84581), Operation Sea Dragon, 1966 (85518)
+• Navy, Da Nang, February 1966 (85068, 85069, 85080)
+• Navy supply boats, Cua Viet River, 16 March 1968 (86280)
+• Seabee camp, Chu Lai, 30 November 1965 (84759)
+• Navy river boats, 1966 and 1967 (87012, 85982, 86672)
+• Marine Corps: Vietnam, 1965 and 1966 (542324113, 542324999, 542324154), training at Camp Geiger, 1962 (542322311)
+• Army recruits, Fort Ord, 1970 (102047299)
+
+The film shows other men of the time, not the people named in the story. The label on each picture says what it is.
+
+Sources
+• Max's story: his interview with a newspaper in Lakeland, Florida: https://news.yahoo.com/cant-explain-lakeland-man-treated-103236822.html
+• Naval History and Heritage Command: Navy Medicine in Vietnam; Combat at Close Quarters; the histories of USS Kitty Hawk and USS O'Brien; Vietnam War highlights, June 1966; Seabee Team 1104 and Dong Xoai; biography of Master Chief Whittet
+• U.S. Naval Institute, Proceedings: August 1967, October 1968, March 1970, May 1970, May 1971, September 2021
+• Seabee Magazine; the Museum of Flight (photos of BooBoo the bear)
+• The Navy's medical historian, in Air Force Medicine: https://www.airforcemedicine.af.mil/News/Display/Article/1413458/their-brothers-keepers-medics-corpsmen-in-vietnam/
+• National Archives, Vietnam War casualty statistics: https://www.archives.gov/research/military/vietnam-war/casualty-statistics
+• Selective Service System, induction statistics
+• Map: made with Natural Earth
+
+How this video was made
+Script researched and written by Steel and Strategy. Narration is a synthetic voice. The archive film is silent, so the sound effects were added. All film is real U.S. government film.
+
+#Navy #VietnamWar #History
+```
+
+## Upload settings (YouTube Studio)
+
+| Setting | Value |
+|---|---|
+| Visibility | Publish on Sunday 27 December, or schedule it for that day |
+| Audience | **No, it's not made for kids** |
+| Category | Education |
+| Altered or synthetic content | **No** (real archive film; the description says that the narration is a synthetic voice) |
+| Language | English |
+| Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
+| Tags | US Navy, 1960s Navy, Navy veterans, Vietnam War, Vietnam draft, Navy in Vietnam, Seabees, Chu Lai, Da Nang, river patrol boat, PBR boat, brown water navy, Navy corpsman, flight deck, USS Kitty Hawk, destroyer, gun line, Operation Deep Freeze, Antarctica, real footage |
+| Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** | "Where did the Navy send you? Tell us the ship or the base, and the year. Was it your dad? Then tell us about him. And what would you put at number one?" |
+| End screen | From **10:44** to the end (11:00, about 16 seconds). Video element: Video 8 ("Why Sailors Called Them Tin Cans", https://youtu.be/k8Sjf7QZwI4) in the box; Subscribe element in the circle |
+| Playlist | Make "The 1960s Navy (Real Footage)" and put this video and Video 8 in it |
+
+## After it is live
+- **Video 8, pinned comment** (the sailors are already there, so do this first): "Which ship were you on, and what years? And what was the worst place the Navy ever sent you? Our new video counts down seven: https://youtu.be/hVGxXqpAFmo"
+- **Video 8, end screen:** put this video in it.
+- Answer every comment on Video 10 in the first two days.
+
+## Checks
+- Facts: sources for every line are in `plan.md`. A number with one source is said in the voice as that person's own ("one Navy officer wrote", "the Navy's medical historian").
+- Nobody on the film is called Max, Marvin Shields, a corpsman or a draft dodger. The labels say what each film is.
+- The South Pole film is from the summer; the voice says so. The shells landing on the coast are from a U.S. ship; the label says so.
+- Left out: wounded men, carrier fires, Max's last name in the video, anything about his wounds.
+
+## After upload: record these
+Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_log.csv`). The other numbers come from the owner's YouTube Studio screenshots.
+
+| Measure | 1 day | 48 hours | 7 days |
+|---|---|---|---|
+| Views | | | |
+| Impressions | | | |
+| Impressions click-through rate | | | |
+| Average view duration | | | |
+| Subscribers gained | | | |
+
+## Comments
+- **26 December 2026, the first three viewers' comments** (within a day; suggested replies sent to the owner in the chat):
+  - A hospital corpsman: with the 1st Battalion, 7th Marines in 1965, on the destroyer USS Boyd (DD-544) on the gun line in 1968-69, and with the Marines' supply command at Red Beach, Da Nang, in 1970. That is three of our seven places (numbers 1, 5 and 4). The ship and the base fit what is published; the battalion was not checked.
+  - A sailor of River Division 521, April 1969 to June 1970 (number 2, the river boats). Nothing found about this division, so the reply only asks.
+  - Joined the Navy in 1972 to avoid the draft, chose submarines, retired in 1993: exactly the man in our title. The reply links Video 6 (Polaris patrol).
+- **26 December 2026, 21:00 UTC:** the owner has answered the first three. A fourth viewer loaded weapons for an F-18 squadron on the carrier USS Coral Sea ("IYAOYAS", the motto of the Navy's ordnance crews) and would love to make one more Mediterranean cruise. Fits: the F-18 went to sea for the first time on that ship, October 1985.
+- **26 December 2026, 21:45 UTC:** a fifth viewer writes that duty in Antarctica was better paid, and that after six months men were sent to New Zealand to recover. New Zealand fits: Navy men who had wintered on the ice came back through Christchurch (newspaper of 7 October 1961). The extra pay is not checked, so the reply thanks and asks, and does not confirm it.
+- For Video 12: corpsmen, river boats, Antarctica, submarines and flight decks all have people who write to us. Use this when the topic is chosen.
