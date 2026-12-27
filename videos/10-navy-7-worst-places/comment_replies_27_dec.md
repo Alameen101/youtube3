@@ -57,3 +57,17 @@ The rude one-liner next to it gets no reply.
 ```
 Retired! So you spent a career taking care of sailors and Marines. Thank you, Doc. Where were you the longest: with the Marines, on a ship or in a hospital?
 ```
+
+# Two more (27 December, 17:32 UTC)
+
+**9. The ordnanceman whose second choice was corpsman**
+
+```
+So our number one was your second choice. That was close! Instead you got number six, the flight deck of a carrier. When you were with VF-32, was it still the Phantom, or already the Tomcat?
+```
+
+**10. The viewer from Diego Garcia**
+
+```
+Finally, somebody who got a good one! Our number three, the Seabees, were still building that base while you worked on your tan. Now we have to ask: how did a coconut crab rodeo work?
+```
