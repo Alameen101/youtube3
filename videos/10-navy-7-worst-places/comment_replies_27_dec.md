@@ -49,3 +49,11 @@ Good plan, until July 1965! That's when the first Coast Guard cutters reached Da
 ```
 
 The rude one-liner next to it gets no reply.
+
+# One more (27 December, 16:38 UTC)
+
+**8. The retired corpsman**
+
+```
+Retired! So you spent a career taking care of sailors and Marines. Thank you, Doc. Where were you the longest: with the Marines, on a ship or in a hospital?
+```
