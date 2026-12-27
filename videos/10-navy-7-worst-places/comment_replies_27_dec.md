@@ -25,3 +25,17 @@ Six at night to six in the morning, in a forward bunker. Thank you for watching 
 ```
 HM-8404, so you're one of the corpsmen from number one. Thank you, Doc! In the video, the Navy's own history calls that training a mini Marine boot camp. Is that how you remember it?
 ```
+
+# Two more (27 December, 14:41 UTC)
+
+**5. The viewer who did the gun line, Da Nang and Linebacker, and calls Guantanamo the worst**
+
+```
+Guantanamo! We didn't see that one coming. You did number five and number four on our list, plus Linebacker, and Guantanamo still beats them all. Was it refresher training, or were you stationed there?
+```
+
+**6. The viewer from the river assault boat** (the comment is cut off in the screenshot: read all of it before answering)
+
+```
+So you volunteered for the river to get away from the fleet. That's not in our video, and it should be! We only talked about the small fiberglass boats. Was yours a Tango boat, an Alpha boat or a Monitor?
+```
