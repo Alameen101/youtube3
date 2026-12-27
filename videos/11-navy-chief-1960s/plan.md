@@ -2,7 +2,7 @@
 
 Research: `research/REPORT_2026-12-27_video11_navy_chief.md`. Slot: Thursday 31 December 2026.
 
-- **Length:** 1,534 words of voiceover and 44 seconds of real voice from a Navy film. About 11:20 finished. Never over 12.
+- **Length:** 1,536 words of voiceover and 44 seconds of real voice from a Navy film. About 11:20 finished. Never over 12.
 - **Opening:** Elmo, twenty-one, a brand-new officer, comes aboard in a potato sack, and his chief tells him off. The man who tells the story, in his own voice, is the top admiral of the Navy, thirty years later, in a film made for master chiefs only.
 - **Shape:** what the chief owned. Your day (the hammers), your weekend (the card), a door of his own (the goat locker). Then why he was like that (the fog), then who took it away and the other half of the story.
 - **Hardest part:** the fog, about 7:00 to 9:00. The tensest scene in the middle: the destroyer Hawkins, about 4:30.
