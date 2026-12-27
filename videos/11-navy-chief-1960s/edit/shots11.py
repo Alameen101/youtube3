@@ -154,7 +154,7 @@ def build():
     PART = 5; CHAP.append((c('first do the math') - .2, 'One night in the fog'))
     q = c('first do the math'); film(q, 'BG', '4:54.0', win=('4:53.65', '5:00.6'), z=(1.0, 1.05), y=(.45, .45)); film(c('he had joined'), 'BG', '5:01.0', win=('5:00.8', '5:06.9'), y=(.45, .45)); ta, tb, tc, td = c("it's nineteen sixty", w=1), c('twenty years in'), c('he had joined', w=1), c('before pearl harbor') + .05
     over('total', ta - .05, None, ta=ta, tb=tb, tl=tb + .45); [fx(k, 'wax', .08, dur=.35) for k in (ta, tb, tb + .45)]
-    note(tc - .10, ['1940'], x=110, y=640, size=200, cps=14); paint([('PEARL HARBOR:', td), ('DECEMBER 1941', td + .25, WAX_)], x=690, y=690, size=96)
+    note(tc - .10, ['1940'], x=110, y=640, size=200, cps=14); paint([('PEARL HARBOR:', td), ('DECEMBER 1941', td + .25, WAX_)], x=690, y=690, size=96, gain=.042)
     film(c('jack townsend met'), 'BG', '5:18.9', win=('5:18.8', '5:23.6'), y=(.45, .45)); note(c('jack townsend met'), ['Jack,', 'San Diego, 1961'], x=110, y=640, size=110)
     film(c('on an old submarine'), 'BG', '4:12.0', win=('4:06.2', '4:16.8'), z=(1.05, 1.10), y=(.45, .45))
     film(c('most of the senior'), 'TR', '5:50.0', win=('5:48.1', '5:57.8'), z=(1.95, 2.10), x=(.97, .98), y=(1.0, .98), reuse=True)
