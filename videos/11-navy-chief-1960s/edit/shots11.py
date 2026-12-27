@@ -173,7 +173,7 @@ def build():
     over('water', q + .1, e, steps=[(q + .1, .10), (W1, .20), (W2, .38), (W3, .56)], marks=[(.20, 'BOONDOCKERS', W1 + .3), (.38, 'LEGS', W2 + .3), (.56, 'WAIST', W3 + .3)])
     film(c("out there he couldn't"), 'ST', '4:06.9', win=('4:01.7', '4:18.8'), y=(.4, .4), lift=46, night=.6)
     film(c('because if the submarine'), 'SU', '5:32.4', win=('5:32.0', '5:45.8'), z=(1.0, 1.08), y=(.5, .5), lift=46, night=.8)
-    film(c('i was scared'), 'VN', '1:34.0', win=('1:33.8', '1:44.4'), z=(1.0, 1.06), y=(.35, .35), lift=48, night=.6); note(c('i was scared'), ['"I was scared.', ('Really scared.', c('really scared')), ('But I had a job to do."', c('but i had a job'))], x=110, y=520, size=118)
+    film(c('i was scared'), 'VN', '1:34.0', win=('1:33.8', '1:44.4'), z=(1.0, 1.06), y=(.35, .35), lift=48, night=.6); note(c('i was scared'), ['"I was scared.', ('Really scared.', c('really scared')), ('But I had a job to do."', c('but i had a job'))], x=110, y=488, size=118)
     film(c('it was only a wave', 2), 'ST', '3:42.0', win=('3:39.2', '3:53.4'), y=(.4, .4), lift=56, night=.4); film(c('and he went on'), 'VN', '3:07.7', win=('3:07.5', '3:12.5'), y=(.4, .4), lift=54)
     q = c("that's what the blindfold"); film(q, 'VN', '3:12.7', win=('3:12.5', '3:20.4'), z=(1.0, 1.05), y=(.45, .45), lift=66); over('blindfold', q - LEAD - .30, c('the blindfold was for', w=2) + .25)
     film(c('so yes the chief'), 'BA', '5:12.4', win=('5:12.2', '5:18.0'), y=(.35, .35)); film(c('he owned your weekend'), 'LB', '0:43.0', win=('0:23.3', '0:58.4'), z=(1.05, 1.10), y=(.45, .45))
