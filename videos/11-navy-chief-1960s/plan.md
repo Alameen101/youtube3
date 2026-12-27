@@ -85,3 +85,7 @@ National Archives numbers. All real U.S. government film, 33 reels, about 180 sh
 **Never use:** 84439 (a commercial newsreel), 84410 (the man in khaki is an officer), 83179 from 2:05 to 4:43 as "the chief" (an officer), 84047 after 7:22, 83577 from 1:31 to 2:04 (a staged explosion), 85107's list of the dead, carrier fires, wounded men, explosions in the water.
 
 **Who made 84440?** Its narrator ends with "that's all, you guys, this has been a hell of a game", so it was made for the troops, not for cinemas. Seven seconds are used, without its sound.
+
+## From the recordings to the finished file
+
+`edit/make.sh STAGE BUILD_DIR FILM_DIR`: `get` (Navy films and speech model), `voice` (recordings against the script, word times, shot list), `render`, `check`, `final`. The recordings go to `media/audio/01.mp3` to `06.mp3`.
