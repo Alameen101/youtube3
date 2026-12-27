@@ -3,7 +3,7 @@
 **Day: Thursday 31 December 2026**, about the same time of day as Video 10 (21:30 UTC, 22:30 on the owner's clock).
 
 ## File
-- `Video11_Why_Sailors_Feared_the_Chief_final.mp4`: 10:51, 1920×1080, 24 fps, sound about −14.6 LUFS.
+- `Video11_Why_Sailors_Feared_the_Chief_final.mp4`: 10:51, 1920×1080, 24 fps, 296 MB, sound −14.8 LUFS.
 - Subtitles: `subtitles.en.srt`. Chapters: `chapters.txt`.
 - Every moving picture is real U.S. Navy film from the National Archives. No AI images. No scene from Videos 1 to 10 was used again.
 - New in this video: stencil paint and wax pencil instead of typed words, drawings on the film, a signal flag between the parts, and the real voice of the Navy's top admiral.
