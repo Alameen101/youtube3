@@ -9,7 +9,7 @@
 | **Title** | **Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)** |
 | Day | Thursday, 31 December 2026 |
 | Thumbnail idea | A real chief's face from a 1967 Navy film (USS Lind), and the words "WHO WAS YOUR CHIEF?" |
-| Question at the end | "Who was your chief, and which ship?" |
+| Question, early and at the end | "Who was your chief, and which ship were you on? Or your dad's chief?" |
 | Length | 10 to 12 minutes |
 
 **The story in one line:** on paper a chief could not punish anybody, only the captain could. So why was he the man a young sailor feared? And why do so many of those sailors still say his name with respect?
@@ -90,7 +90,7 @@ The National Archives' own shot lists name a chief in all of these:
 |---|---|
 | 86603 The Hunter Killers, 1967 | "Chief Petty Officer standing behind chair of sonarman, relaying instruction" on USS Lind: a long close-up of his face, in color |
 | 83921 Interiors of USS Biddle, 1964 | two chiefs at the mess table, bunks in the chiefs' quarters, four chiefs relaxing in the chiefs' lounge |
-| 85867 USS Enterprise, Yankee Station, 1967 | a chief at the gauges, his hand, his face very close |
+| 85867 USS Enterprise, Yankee Station, 1967 | a senior chief engineman at the gauges of the emergency generator room, his hand, his face very close (looked at: 3:30 to 5:50, the face from 5:15 to 5:45, sharp and in color) |
 | 86023 USS Ozbourn, 1967 | a chief and a sailor talking on the fantail |
 | 85107 Tonkin Gulf, 1966 | a chief and his crew around the depth charge rack |
 | 84410 and 84407 7th Fleet, 1965 | a chief looking on as two ships come alongside; a chief tossing mail bags |
@@ -106,6 +106,10 @@ For sailors at work (chipping paint, scrubbing, engine room, galley, refueling) 
 
 Careful: shot 1 of 86603 is described as a chief *warrant* officer, shot 5 as a chief petty officer. Use shot 5 only, and look at the collar again before the thumbnail. The chief on the Swift Boats in 85032 to 85039 is Coast Guard, not Navy. Reel 85492 is a burial at sea after a fire: not used.
 
+## What the study of the comments adds
+
+From `STUDY_2026-12-27_comments.md`: viewers write when they find their own job, ship or place. So every part of this video shows another chief, and only where the archive has him on film: on deck at refueling (83563, 83577, 84410), in a carrier's generator room (85867), at the sonar (86603), at the depth charges (85107), at the chart table (84047), with the Seabees in Vietnam (86050), and in the chiefs' own mess (83921). No chief was found on film in a galley, a sick bay or at boot camp.
+
 ## Facts found so far
 
 - Only a commanding officer (or an officer in charge) can hold mast and punish without a court. A chief cannot. (Navy JAG; Manual for Courts-Martial, Article 15)
@@ -116,7 +120,7 @@ Careful: shot 1 of 86603 is described as a chief *warrant* officer, shot 5 as a 
 
 ## Still open before the script
 
-1. **Real memories of fear.** Web searches gave no named sailor who says it in his own words. Without at least two, the title must change. The best source is our own viewers: a pinned question under Video 10 asks them. Only their written words are used, without names.
+1. **Real memories of fear.** Web searches gave no named sailor who says it in his own words. Without at least two, the title must change. The best source is our own viewers: the pinned comment under Video 10 gets one more question, about the chief (text in `videos/10-navy-7-worst-places/upload.md`). Only their written words are used, without names. If nobody writes about fear, the title changes.
 2. Reading veterans' stories on sites that are not allowed in this environment needs the owner's approval.
 3. No hazing, no abuse, no accidents. The chief is hard, not cruel, unless a named source says so.
 

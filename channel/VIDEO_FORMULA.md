@@ -61,10 +61,24 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 4. **Halfway (about 4:30), the worst part.** The hardest moment goes here to hold people in the middle.
 5. **The ending.** What it made of these men, then one line pointing to the next video, then the end screen (15–20 s). No long goodbye.
 - A comparison video uses rounds with a score on screen, and gives the verdict near the end.
-- End with a question viewers can answer from their own life (year, depot, weeks, platoon).
+- End with a question viewers can answer from their own life (year, ship, base, depot, platoon). From Video 11 on, ask the same question once in the first minute and a half too, in under five seconds (a test, see section 6).
 - **No chapter title cards** that stop the story (the "FILE 01" cards in videos 4–6). Chapters stay in the description only.
 - A short subscribe ask once, around 2:00, after the first good moment.
 - Real people speaking: only from real archive film, with their real words.
 
 ## 5. Schedule
 **Two videos a week** (owner's decision, 17 December 2026), on two fixed days: **Thursday and Sunday**. Each video gets at least 3 days before the next one goes up. Upload at the same time of day each time.
+
+## 6. What makes viewers write (new, 27 December 2026)
+
+From `research/STUDY_2026-12-27_comments.md` (13 people who wrote; a clue, not a proof). They do not write about the video. They write "I was there too".
+
+1. **Doors:** six or seven parts, each about one job, ship or place, called by its real name. Everybody looks for their own.
+2. **One man, one choice** that the viewer also had to make, at the start.
+3. **One question with a fact as the answer** (which ship, what year, who was your chief), the same in the voice and in the pinned comment. No opinions: "What would you put at number one?" got no answer.
+4. **Their words:** tin can, gun line, dream sheet. Checked first.
+5. **One thing left open** for them to fill in.
+6. **"Or your dad?"** every time.
+7. **Two or three viewers' comments in the next video**, without names.
+
+This is for the inside of the video. Title and thumbnail are still chosen for clicks: "you", a job or a place in a title did not win on channels that tried both. Measure: people who write per 1,000 views (Video 10: 1.0 at 9,216 views).

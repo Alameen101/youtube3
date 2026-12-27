@@ -3,6 +3,7 @@
 - **Live: https://youtu.be/hVGxXqpAFmo** (published 25 December 2026, 21:28 UTC, two days before the planned Sunday). Checked: right title, right thumbnail, 11:01 long.
 - **Check, 26 December 2026, 03:23 UTC (6 hours):** 10 views, 0 likes. Video 8 had 5 after two days and began to grow on day 4, so no change to title or thumbnail before Tuesday 29 December.
 - **Check, 26 December 2026, 20:10 UTC (23 hours):** 646 views, 11 likes, 4 comments (Studio: 641). No earlier video had more than 71 that early. No change to title or thumbnail while it moves.
+- **Check, 27 December 2026, 05:22 UTC (32 hours):** 8,700 views on the channel page (7,900 an hour earlier; the page runs behind Studio, which had 9,216 at 04:20), 53 likes; channel at 41 subscribers.
 - **Check, 26 December 2026, 21:17 UTC (24 hours):** about 1,400 views, 21 likes; channel at 24 subscribers (19 an hour earlier). The channel page shows it rounded and moves in steps, so the jump from 646 did not all happen in that hour. Already more than any other video of ours in its whole life.
 
 ## File
@@ -77,7 +78,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | US Navy, 1960s Navy, Navy veterans, Vietnam War, Vietnam draft, Navy in Vietnam, Seabees, Chu Lai, Da Nang, river patrol boat, PBR boat, brown water navy, Navy corpsman, flight deck, USS Kitty Hawk, destroyer, gun line, Operation Deep Freeze, Antarctica, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
-| **Pinned comment** | "Where did the Navy send you? Tell us the ship or the base, and the year. Was it your dad? Then tell us about him. And what would you put at number one?" |
+| **Pinned comment** (from 27 December 2026) | "Where did the Navy send you? Tell us the ship or the base, the year, and what your chief was like. If it was your dad who served, tell us about him. Some of your answers will be in a coming video (no names)." (before: "Where did the Navy send you? Tell us the ship or the base, and the year. Was it your dad? Then tell us about him. And what would you put at number one?" Nobody answered the last part.) |
 | End screen | From **10:44** to the end (11:00, about 16 seconds). Video element: Video 8 ("Why Sailors Called Them Tin Cans", https://youtu.be/k8Sjf7QZwI4) in the box; Subscribe element in the circle |
 | Playlist | Make "The 1960s Navy (Real Footage)" and put this video and Video 8 in it |
 
@@ -115,8 +116,8 @@ Views by hour, read from the Studio curve: 18 h 241, 20 h 374, 21 h 508, 22 h 1,
 - **26 December 2026, 21:00 UTC:** the owner has answered the first three. A fourth viewer loaded weapons for an F-18 squadron on the carrier USS Coral Sea ("IYAOYAS", the motto of the Navy's ordnance crews) and would love to make one more Mediterranean cruise. Fits: the F-18 went to sea for the first time on that ship, October 1985.
 - **26 December 2026, 21:45 UTC:** a fifth viewer writes that duty in Antarctica was better paid, and that after six months men were sent to New Zealand to recover. New Zealand fits: Navy men who had wintered on the ice came back through Christchurch (newspaper of 7 October 1961). The extra pay is not checked, so the reply thanks and asks, and does not confirm it.
 - **27 December 2026, 04:20 UTC:** four more (replies in `comment_replies_27_dec.md`):
-  - A submarine man who enlisted in 1966. His father was a pharmacist's mate with the Marines on Saipan, his brother served on Essex-class carriers. He writes that at submarine school the rumor was: quit, and you go to the river boats. We found nothing that confirms the rumor, so the reply does not say it is true.
-  - A corpsman whose orders to the Marines were canceled because he was a witness at a court martial; he went to a destroyer on the gun line instead. His draft notice came three weeks into boot camp.
+  - A submarine sailor who enlisted in 1966, with a father who was a pharmacist's mate with the Marines on Saipan and a brother on Essex-class carriers. The comment says that at submarine school the rumor was: quit, and you go to the river boats. We found nothing that confirms the rumor, so the reply does not say it is true.
+  - A corpsman whose orders to the Marines were canceled because of a court martial that needed them as a witness; they went to a destroyer on the gun line instead. The draft notice came three weeks into boot camp.
   - A guard at Naval Support Activity Da Nang, June 1969 to June 1970: nights from six to six in a forward bunker behind the hospital. Camp Carter is a listed unit there. "Fetter" may be a man or a dog, so the reply asks.
   - A corpsman trained at Camp Pendleton for the Marines (HM-8404).
 - For later videos: corpsmen, river boats, Antarctica, submarines, Da Nang and flight decks all have people who write to us. Three of the first nine comments are from corpsmen.
