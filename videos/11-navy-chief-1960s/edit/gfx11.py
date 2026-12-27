@@ -169,7 +169,7 @@ def wave(img, t, t0, t1, env, fps=48):
     return img
 def spoken(img, t, t0, t1, lines, full_pic=None):
     """what he says, big; every word lights up when he says it. lines: [(start, end, [(word, time), ...]), ...]"""
-    full_pic = any(a <= t < b for a, b in full_pic or ())
+    full_pic = any(a <= t < b for a, b in full_pic or ()); left = 160 if full_pic else 0        # in the big picture the words stand left of his medals
     for a, b, ws in lines:
         if not a - .12 <= t < b: continue
         f = font(PLAIN, 54); sp = f.getlength(' '); rows, run, w = [], [], 0
@@ -181,8 +181,8 @@ def spoken(img, t, t0, t1, lines, full_pic=None):
         rows.append((run, w - sp)); y = 940 if len(rows) > 1 else 972; al = clamp((t - a + .12) / .12) * clamp((b - t) / .10); lay = Image.new('RGBA', (W, 150)); d = ImageDraw.Draw(lay)
         for r, (run, w) in enumerate(rows):
             for x, tt, xx in run:
-                on = clamp((t - tt + .04) / .10); c = tuple(int(lerp(p, q, on)) for p, q in zip((132, 130, 124), (250, 247, 238))); X, Y = (W - w) / 2 + xx, r * 66 + (y - 940); d.text((X + 2, Y + 3), x, font=f, fill=(0, 0, 0, int(200 * al))); d.text((X, Y), x, font=f, fill=c + (int(255 * al),))
-        if full_pic: img = shade(img, (W / 2 - max(w for _, w in rows) / 2, y, W / 2 + max(w for _, w in rows) / 2, y + 66 * len(rows)), .72 * al, 46)
+                on = clamp((t - tt + .04) / .10); c = tuple(int(lerp(p, q, on)) for p, q in zip((132, 130, 124), (250, 247, 238))); X, Y = (W - w) / 2 + xx - left, r * 66 + (y - 940); d.text((X + 2, Y + 3), x, font=f, fill=(0, 0, 0, int(200 * al))); d.text((X, Y), x, font=f, fill=c + (int(255 * al),))
+        if full_pic: img = shade(img, (W / 2 - left - max(w for _, w in rows) / 2, y, W / 2 - left + max(w for _, w in rows) / 2, y + 66 * len(rows)), .72 * al, 46)
         img.paste(lay, (0, 938), lay)
     return img
 
@@ -272,7 +272,7 @@ def heights(img, t, t0, t1, marks, x=168, y0=1010, foot=560, low=5.0):
 def total(img, t, t0, t1, ta, tb, tl, x=200, y=190):
     """1960 - 20, written out, with the line under it; the answer comes on the next picture"""
     if t < t0 or t > t1: return img
-    img = shade(img, (x - 20, y, x + 520, y + 330), .50 * ease_out((t - t0) / .3) * clamp((t1 - t) / .18), 90); r = lambda s, a, yy: written(img, t, a, t1, [(s, None, None)], x + 480, yy, 170, align='r', dark=0, cps=14)
+    img = shade(img, (x - 20, y, x + 520, y + 330), .14 * ease_out((t - t0) / .3) * clamp((t1 - t) / .18), 90); r = lambda s, a, yy: written(img, t, a, t1, [(s, None, None)], x + 480, yy, 170, align='r', dark=0, cps=14)
     img = r('1960', ta, y - 30)
     if t >= tb: img = r('- 20', tb, y + 120)
     return sketch(img, t, tl, t1, ('sumline', x, y), [line_pts(x + 20, y + 318, x + 500, y + 312, 5, .012)], 12, 2600) if t >= tl else img
@@ -344,7 +344,7 @@ def subscribe(img, t, t0, t1, tr=None):
     if 'sub' not in _cd:
         w, h = 760, 176; q = Image.new('RGB', (w, h), PLATE); n = (noise(w, h, 40, 8) - .5) * 28 + (noise(w, h, 2, 9) - .5) * 10; q = Image.fromarray((np.asarray(q, np.float32) + n[..., None]).clip(0, 255).astype(np.uint8)); d = ImageDraw.Draw(q); d.rounded_rectangle([9, 9, w - 10, h - 10], 12, outline=INK, width=4); d.text((w / 2, h / 2 + 4), 'SUBSCRIBE', font=font(SIGN, 118), fill=INK, anchor='mm'); m = Image.new('L', (w, h)); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], 18, fill=255); [ImageDraw.Draw(q).ellipse([a - 8, b - 8, a + 8, b + 8], fill=(120, 98, 30), outline=INK) for a in (28, w - 29) for b in (28, h - 29)]; _cd['sub'] = (q, m)
     q, m = _cd['sub']; u = ease_out((t - t0) / .32); g = ease_in((t - t1 + .3) / .3); x, y = 580, int(lerp(H + 30, 470, u) + g * 680); img = shade(img, (x, y, x + q.width, y + q.height), .4 * u * (1 - g), 80); img.paste((0, 0, 0), (x + 8, y + 12), m.point(lambda v: int(v * .5))); img.paste(q, (x, y), m)
-    if tr and t > tr and g <= 0: draw(img, stroke('subring', ring_pts(960, 558, 470, 142, 5), 13, 5), clamp((t - tr) / .55), PAINT)
+    if tr and t > tr and g <= 0: draw(img, stroke('subring', ring_pts(960, 558, 470, 142, 5), 15, 5), clamp((t - tr) / .55), LEAD_)
     return img
 def end_card(img, t, t0, t1, lines=('7 WORST PLACES', 'THE NAVY', 'SENT YOU')):
     """left: what comes next, painted; right: an empty frame for the video; below: a circle for the subscribe button"""

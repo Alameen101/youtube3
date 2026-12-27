@@ -1,6 +1,6 @@
 # Video 11 plan: Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)
 
-Research: `research/REPORT_2026-12-27_video11_navy_chief.md`. Slot: Thursday 31 December 2026.
+Research: `research/REPORT_2026-12-27_video11_navy_chief.md`. Slot: Sunday 27 December 2026 (a new video every two days).
 
 - **Length:** 1,536 words of voiceover and 41 seconds of real voice from a Navy film. About 11:40 finished with a made-up reading of the usual speed. Never over 12.
 - **Opening:** Elmo, twenty-one, a brand-new officer, comes aboard in a potato sack, and his chief tells him off. The man who tells the story, in his own voice, is the top admiral of the Navy, thirty years later, in a film made for master chiefs only.

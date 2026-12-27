@@ -61,8 +61,7 @@ def build():
     film(c('different jobs'), 'RV', '4:00.0', win=('3:59.5', '4:10.8'), y=(.35, .35))
     film(c('but every one of you'), 'NK', '2:05.85', win=('2:05.8', '2:12.6'), y=(.35, .35))
     film(c('so keep those'), 'TJ', '1:52.0', win=('1:50.2', '2:21.6'), z=(1.0, 1.04), y=(.35, .35))
-    q = c("you're new here subscribe", w=3); fx(q, 'clank', .10); fx(q + .75, 'wax', .08, dur=.55); fx(q + .75, 'bell', .10, n=2); over('subscribe', q - .05, c('all told with real film', d=-.1), tr=round(q + .75, 3))
-    film(c('all told with real'), 'HM', '4:34.0', win=('4:33.4', '4:44.4'), y=(.4, .4), lift=56)
+    q = c("you're new here subscribe", w=3); fx(q, 'clank', .10); fx(q + .75, 'wax', .08, dur=.55); fx(q + .75, 'bell', .10, n=2); over('subscribe', q - .05, None, tr=round(q + .75, 3))
     film(c('the first thing a'), 'BA', '4:43.0', win=('4:42.7', '4:56.2'), y=(.35, .35)); paint([('YOUR DAY', c('was your day', w=1), WAX_)], c('and if you were new') + .7, x=110, y=680, size=190)
     film(c('and if you were new'), 'NJ', '6:46.0', win=('6:42.9', '6:49.7'), y=(.3, .3)); film(c('that often meant a'), 'NJ', '0:19.45', win=('0:19.35', '0:23.0'), z=(1.05, 1.12), y=(.6, .6))
     film(c('in nineteen sixty dex'), 'NF', '5:28.9', win=('5:28.8', '5:33.4'), y=(.5, .5)); note(c('dex was nineteen'), ['Dex, 19'], x=120, y=740, size=130)
@@ -119,7 +118,7 @@ def build():
     film(c('the navy only stopped'), 'TI', '0:22.0', win=('0:21.4', '0:37.8'), y=(.35, .35)); paint([('UNTIL 2019', c('twenty nineteen'), WAX_)], x=110, y=680, size=170)
     film(c('but remember that morning'), 'LI', '6:08.4', win=('6:07.8', '6:13.6'), z=(1.0, 1.04), y=(.55, .55), lift=92)
     film(c('in front of the captain', 2), 'TR', '5:41.9', win=('5:41.2', '5:47.8'), z=(1.0, 1.0), y=(.3, .3), tagright=True)
-    q = c("you weren't always alone"); fx(q, 'wax', .08, dur=.9); over('art', q, last(3) + .4, what='man', x=165, y=780, s=.92, dash=True, speed=4200, width=13); note(c('always alone up there', w=1), ['?'], last(3) + .4, x=165, y=640, size=250, align='c', dark=0, cps=6)
+    q = c("you weren't always alone"); fx(q, 'wax', .08, dur=.9); over('art', q, last(3) + .4, what='man', x=178, y=780, s=.78, dash=True, speed=3600, width=12); note(c('always alone up there', w=1), ['?'], last(3) + .4, x=178, y=668, size=210, align='c', dark=0, cps=6)
     # ------------------------------------------------------------- flags: GOAT -------------------------------------------------------------
     film(last(3) + .62, 'TR', '4:12.0', win=('4:07.0', '4:34.5'), z=(1.0, 1.04), y=(.4, .4), lead=0); flags(3, 'GOAT')
     # ===================================================== PART 4: the door =====================================================
@@ -194,7 +193,7 @@ def build():
     (a0, a1, t0), = CLIP['B']['pieces']; p = 679.68
     screen(t0 - .30, a0 - .30, z=(1.0, 1.04), y=(.3, .3), first=True); screen(t0 + p - a0, p, z=(1.0, 1.05), y=(.2, .2), full=True); voice('B', t0 + p - a0 - LEAD, wave=True)
     film(c("it's hard to imagine"), 'VN', '2:20.0', win=('2:18.5', '2:24.2'), z=(1.42, 1.52), x=(.36, .36), y=(.5, .5), lift=54, reuse=True)
-    film(c('but do you remember'), 'TR', '5:42.6', win=('5:41.2', '5:47.8'), z=(1.0, 1.0), y=(.3, .3), reuse=True, tagright=True); over('art', c('but do you remember') + .2, None, what='man', x=165, y=780, s=.92, dash=True, speed=9000, width=13); fx(c('but do you remember') + .2, 'wax', .07, dur=.6)
+    film(c('but do you remember'), 'TR', '5:42.6', win=('5:41.2', '5:47.8'), z=(1.0, 1.0), y=(.3, .3), reuse=True, tagright=True); over('art', c('but do you remember') + .2, None, what='man', x=178, y=780, s=.78, dash=True, speed=7600, width=12); fx(c('but do you remember') + .2, 'wax', .07, dur=.6)
     film(c('in nineteen fifty seven'), 'BI', '4:14.1', win=('4:14.05', '4:18.75'), z=(1.0, 1.06), y=(.5, .5)); film(c('what the old chiefs used'), 'TI', '6:25.4', win=('6:24.9', '6:44.7'), y=(.3, .3))
     q = c('when a good man'); film(q, 'TR', '5:36.9', win=('5:36.8', '5:41.2'), y=(.35, .35)); q = c('his chief went up'); still(q, 'triton_three_men.png', 'TR', '5:58.3', z=(1.10, 1.30), x=(.70, .82), y=(.38, .42)); ring(c('he stood next to'), 1110, 480, 615, 425, seed=9, width=14, dur=.9)
     still(c('it was the same kind'), 'triton_chief_raw.png', 'TR', '5:53.5', z=(2.1, 2.4), x=(.95, .95), y=(.42, .42))

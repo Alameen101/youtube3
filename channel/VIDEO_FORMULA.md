@@ -63,11 +63,11 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 - A comparison video uses rounds with a score on screen, and gives the verdict near the end.
 - End with a question viewers can answer from their own life (year, ship, base, depot, platoon). From Video 11 on, ask the same question once in the first minute and a half too, in under five seconds (a test, see section 6).
 - **No chapter title cards** that stop the story (the "FILE 01" cards in videos 4–6). Chapters stay in the description only.
-- A short subscribe ask once, around 2:00, after the first good moment.
+- A short subscribe ask once, around 2:00, after the first good moment. Don't say how many videos a week there are: the number gets old (it had to be cut out of Video 11).
 - Real people speaking: only from real archive film, with their real words.
 
 ## 5. Schedule
-**Two videos a week** (owner's decision, 17 December 2026), on two fixed days: **Thursday and Sunday**. Each video gets at least 3 days before the next one goes up. Upload at the same time of day each time.
+**A new video every two days** (owner's rule, 27 December 2026; before that it was two a week, on Thursday and Sunday). Upload at the same time of day each time. Research for the next video starts only when the owner says so.
 
 ## 6. What makes viewers write (new, 27 December 2026)
 

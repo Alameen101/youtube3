@@ -28,6 +28,11 @@ for s in range(1, 7):
         for q_ in AL[s][i + 1:]: q_[1] = round(q_[1] + more, 3); q_[2] = round(q_[2] + more, 3)
         add_ += more; start = cut
     AUD[s].append((round(start, 3), round(REC[s], 3), round(start + add_, 3))); DUR[s] = REC[s] + add_
+# a sentence of the recording that is left out (27 December): it promises two videos a week, and the channel brings one every two days. The text, and by how much the part gets shorter (84 whole pictures)
+LEFT = {} if DRAFT else {2: ('There are two new videos every week, all told with real film.', 3.5)}
+for s, (txt, less) in LEFT.items():
+    ws = [w for w, _, _ in AL[s]]; q = toks(txt); i = next(i for i in range(len(ws)) if ws[i:i + len(q)] == q); j = i + len(q); a, b = AL[s][i - 1][2] + .20, AL[s][j][1] - .24
+    AUD[s] = [(0.0, round(a, 3), 0.0), (round(b, 3), round(REC[s], 3), round(b - less, 3))]; AL[s] = AL[s][:i] + [[w, round(x - less, 3), round(y - less, 3)] for w, x, y in AL[s][j:]]; DUR[s] -= less
 OFF = {1: 0.25}
 for s in range(2, 7): OFF[s] = round(OFF[s - 1] + DUR[s - 1] + GAP, 3)
 for k, v in CLIP.items(): v['pieces'] = [(a, b, round(OFF[v['part']] + t, 3)) for a, b, t in v['pieces']]; v['end'] = round(OFF[v['part']] + v['end'], 3)
@@ -188,6 +193,7 @@ def wrap(s, w=44):
     ws = s.split(); best = min(range(1, len(ws)), key=lambda i: abs(len(' '.join(ws[:i])) - len(' '.join(ws[i:])))); return [' '.join(ws[:best]), ' '.join(ws[best:])]
 def subtitles():
     boxes = re.findall(r'```\n(.*?)```', open(os.path.join(VID, 'voiceover.md')).read(), re.S); cues = []
+    for s, (txt, _) in LEFT.items(): assert boxes[s - 1].count(txt) == 1; boxes[s - 1] = boxes[s - 1].replace(txt, '')
     for s in range(1, 7):
         al = AL[s]; k = 0
         for sent in sentences(boxes[s - 1]):
