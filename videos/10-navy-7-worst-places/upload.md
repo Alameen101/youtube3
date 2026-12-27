@@ -108,7 +108,7 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 Views by hour, read from the Studio curve: 18 h 241, 20 h 374, 21 h 508, 22 h 1,122, 23 h 2,672, 24 h 4,249, 26 h 5,265, 28 h 6,868, 30 h 8,685, 31 h 9,220. YouTube started to show it widely 21 hours after the upload. Impressions, click-through and watch time come later than the views, so they do not match yet (43,000 x 4.9% is only about 2,100 views).
 
-About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K views, 713 hours of watch time. 15:33 UTC: 19.7K views, 766 hours. 16:38 UTC: 21.7K views, 830 hours.
+About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K views, 713 hours of watch time. 15:33 UTC: 19.7K views, 766 hours. 16:38 UTC: 21.7K views, 830 hours. 18:50 UTC: 26.4K views, 989 hours.
 
 ## Comments
 - **26 December 2026, the first three viewers' comments** (within a day; suggested replies sent to the owner in the chat):
@@ -132,4 +132,5 @@ About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K vie
 - **27 December 2026, 17:32 UTC:** two more. The "Unresponded" filter shows only these two, so the others are answered.
   - An aviation ordnanceman (VT-22, then VF-32 on USS John F. Kennedy) who learned in boot camp that the Marines' medics are Navy corpsmen, and was glad that corpsman was only the second choice. That is the surprise of our number 1, told by somebody who was never a corpsman: a second sign for the corpsman as a subject. VF-32 changed from the Phantom to the Tomcat in 1974, so the reply asks which one it was.
   - A sailor whose first duty station was Diego Garcia in 1979 (coconut crab rodeos). The Seabees worked on that base from 1971 to 1982 (Navy history), so the reply says that they were still building it.
+- **27 December 2026, 18:50 UTC:** one more: joined in 1968 to stay out of the draft, from a family with Navy men since the Second World War. Exactly the man in our title. The rest of the comment is cut off in the screenshot, so the reply asks about the family and not about the ship.
 - For later videos: corpsmen, river boats, Antarctica, submarines, Da Nang and flight decks all have people who write to us. Three of the first nine comments are from corpsmen. Guantanamo is the first place a viewer added to our list.

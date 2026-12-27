@@ -71,3 +71,11 @@ So our number one was your second choice. That was close! Instead you got number
 ```
 Finally, somebody who got a good one! Our number three, the Seabees, were still building that base while you worked on your tan. Now we have to ask: how did a coconut crab rodeo work?
 ```
+
+# One more (27 December, 18:50 UTC)
+
+**11. The viewer who joined in 1968 to stay out of the draft** (the comment is cut off in the screenshot: read all of it before answering)
+
+```
+The draft behind you, and a whole family of sailors in front of you. Of course it was the Navy! You're exactly who we made this video for. What did the men in your family tell you about Navy life before you left?
+```
