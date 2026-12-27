@@ -108,7 +108,7 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 Views by hour, read from the Studio curve: 18 h 241, 20 h 374, 21 h 508, 22 h 1,122, 23 h 2,672, 24 h 4,249, 26 h 5,265, 28 h 6,868, 30 h 8,685, 31 h 9,220. YouTube started to show it widely 21 hours after the upload. Impressions, click-through and watch time come later than the views, so they do not match yet (43,000 x 4.9% is only about 2,100 views).
 
-About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K views, 713 hours of watch time.
+About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K views, 713 hours of watch time. 15:33 UTC: 19.7K views, 766 hours.
 
 ## Comments
 - **26 December 2026, the first three viewers' comments** (within a day; suggested replies sent to the owner in the chat):
@@ -125,4 +125,7 @@ About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K vie
 - **27 December 2026, 14:41 UTC:** two more (replies in `comment_replies_27_dec.md`):
   - A sailor who did the gun line, Da Nang (numbers 5 and 4) and Linebacker, and calls Guantanamo the worst place of all. The Atlantic Fleet's ships went there for refresher training (Navy history of the Fleet Training Group; cruise history of USS Shenandoah), so the reply asks if it was that or a posting.
   - A sailor of a river assault boat; the crew were mostly volunteers who wanted to get out of the fleet. The rest of the comment is cut off in the screenshot. Our number 2 is only about the small patrol boats, so the reply says so and asks which kind of boat: Tango (troop carrier), Alpha (support patrol boat) or Monitor.
+- **27 December 2026, 15:33 UTC:** two short ones:
+  - A rude one-liner without a reason. No reply, no heart, not deleted. Rule: we answer a bad comment only when it names something that is wrong; then we check it first.
+  - A joke: next time, go Coast Guard. The reply says that the Coast Guard went to Vietnam too (first cutters at Da Nang on 20 July 1965, about 8,000 Coast Guardsmen in the war; both from the Coast Guard's own history) and asks if the viewer was one of them.
 - For later videos: corpsmen, river boats, Antarctica, submarines, Da Nang and flight decks all have people who write to us. Three of the first nine comments are from corpsmen. Guantanamo is the first place a viewer added to our list.

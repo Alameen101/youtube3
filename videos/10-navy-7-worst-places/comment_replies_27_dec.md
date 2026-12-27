@@ -39,3 +39,13 @@ Guantanamo! We didn't see that one coming. You did number five and number four o
 ```
 So you volunteered for the river to get away from the fleet. That's not in our video, and it should be! We only talked about the small fiberglass boats. Was yours a Tango boat, an Alpha boat or a Monitor?
 ```
+
+# One more (27 December, 15:33 UTC)
+
+**7. The Coast Guard joke**
+
+```
+Good plan, until July 1965! That's when the first Coast Guard cutters reached Da Nang, our number four. About 8,000 Coast Guardsmen served in Vietnam. Were you one of them?
+```
+
+The rude one-liner next to it gets no reply.
