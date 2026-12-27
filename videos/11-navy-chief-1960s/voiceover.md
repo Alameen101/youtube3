@@ -15,7 +15,7 @@ Words to listen for. If one comes out wrong, type the spelling in brackets inste
 - **Norfolk** (Nor-fik)
 - **Triton** (Try-ton)
 - **Da Nang** (Dah Nang)
-- **corpsman** (core-man, never corpse-man)
+- **corpsman** (core-man)
 - **khaki** (kack-ee)
 - **boondockers** (boon-dockers)
 - **Aye, aye** (eye, eye)
