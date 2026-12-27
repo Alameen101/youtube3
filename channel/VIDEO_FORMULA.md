@@ -82,3 +82,16 @@ From `research/STUDY_2026-12-27_comments.md` (13 people who wrote; a clue, not a
 7. **Two or three viewers' comments in the next video**, without names.
 
 This is for the inside of the video. Title and thumbnail are still chosen for clicks: "you", a job or a place in a title did not win on channels that tried both. Measure: people who write per 1,000 views (Video 10: 1.0 at 9,216 views).
+
+## 7. Nothing repeated (owner's rule, 27 December 2026)
+
+YouTube doesn't pay channels whose videos look as if they come from one template: "content that looks like it's made with a template, or that may feel repetitive to viewers after watching several videos in a row from the same channel" ([YouTube Help](https://support.google.com/youtube/answer/1311392)). A short intro or ending may stay the same if most of the video is different. So, for every video:
+
+1. **New film.** Before the edit, run `python3 channel/used_film.py REEL FROM-TO`. It knows every scene we have shown. No scene comes back.
+2. **New lettering.** Another letter type and another way to appear than in the last three videos.
+3. **New tricks.** They come out of this story (the chief: a wax ring, a liberty card, a signal flag), not out of a kit. List them in the video's `plan.md` and look at the lists of the last three videos first.
+4. **New sounds**, made from what is in the story.
+5. **Another shape.** Countdown, comparison, one man's day, a question that gets answered: not the same shape twice in a row.
+6. **What may stay the same:** the narrator, the real film, the yellow in the thumbnail, a label on every picture, the question to the viewers, the subscribe line around 2:00.
+
+Used so far: typewriter words, red bars, black label boxes, number lists with strike-through, split screens, thermometer, day bars, map, paper and desk, countdown clock (Videos 6 to 10); stencil paint, wax pencil, yellow bulkhead plates, signal flags, drawings on the film, projector screen, card and box, ruler, tally marks, blindfold, rising water (Video 11).

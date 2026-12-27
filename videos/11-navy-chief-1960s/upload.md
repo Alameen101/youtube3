@@ -1,0 +1,95 @@
+# Video 11: title, thumbnail, description and upload settings
+
+**Day: Thursday 31 December 2026**, about the same time of day as Video 10 (21:30 UTC, 22:30 on the owner's clock).
+
+## File
+- `Video11_Why_Sailors_Feared_the_Chief_final.mp4`: LENGTH, 1920×1080, 24 fps, sound about −14.6 LUFS.
+- Subtitles: `subtitles.en.srt`. Chapters: `chapters.txt`.
+- Every moving picture is real U.S. Navy film from the National Archives. No AI images. No scene from Videos 1 to 10 was used again.
+- New in this video: stencil paint and wax pencil instead of typed words, drawings on the film, a signal flag between the parts, and the real voice of the Navy's top admiral.
+
+## Title
+
+**Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)**
+
+## Thumbnail
+**`thumbnail/thumbnail_video11_USE_THIS.jpg`** (1920×1080): "HE RAN THE SHIP". A real film picture: the captain, the chief of the boat and a sailor on the submarine Triton, 10 May 1960 (reel 428-NPC-28475, in the video at THUMBTIME). Only light, colour and background were changed. One thumbnail, no Test & compare.
+
+## Description (paste as is)
+
+```
+On paper, a Navy chief couldn't punish anybody. So why was a whole ship afraid of him? This is what the chief owned on a 1960s Navy ship: your day, your weekend, and a door that even the captain asked to go through. Told with the Navy's own film, and with the real voice of the admiral who came aboard his first ship in a potato sack.
+
+Who was your first chief, and what ship? Or your dad's? And if you were the chief, tell us your side in the comments.
+
+Chapters
+CHAPTERS
+
+Next: 7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft: https://youtu.be/hVGxXqpAFmo
+
+Film (U.S. National Archives, catalog.archives.gov/id/ + number)
+• The admiral's voice: "CPO Special", a Navy film for master chiefs, 1972 (75243)
+• Submarines: USS Triton, 1960 (83179, 83185), a U.S. submarine, 1961 (83290), USS Bluegill, 1962 (83560)
+• Destroyers: USS Biddle, 1964 (83920, 83921), USS Turner Joy and USS Maddox, 1964 (84044, 84047, the Maddox scenes were staged for the camera), USS Braine, 1965 (84574), USS Lind, 1967 (86603), Newport, 1967 (85681), USS Halsey Powell, 1968 (86240)
+• Bigger ships: USS Bayfield, 1961 (83577), USS America, 1965 (84170), USS Enterprise, 1967 (85867), USS New Jersey, 1968 (86204)
+• From ship to ship by rope: 1965 and 1966 (84431, 85280)
+• Norfolk, 1962, 1967 and 1970 (83682, 85696, 87858), Hong Kong, 1962 (83619), going on liberty, 1963 (84905)
+• Vietnam: patrol, 1962 (83563), Seabees, 1966 (86050), river boats, 1967 and 1968 (86054, 86168), corpsmen, 1970 (87988)
+• Storm at sea, 1967 (85961), Army-Navy game, 1944 (84440)
+
+The film shows other men of the time. Only Admiral Zumwalt and the men of the Triton are the real people of the story. The yellow plate on each picture says what it is.
+
+Sources
+• Elmo Zumwalt and Chief Harrison: the admiral's own words in the 1972 film
+• Jack Townsend and Blackie: The Submarine Review, August 2015: https://archive.navalsubleague.org/2015/an-open-call-to-the-naval-submarine-league-professional-development-response-becoming-a-brother-of-the-pfin
+• Dex and the hammers: Bob "Dex" Armstrong, The Submarine Review, April 2009: https://archive.navalsubleague.org/2009/the-submarine-community-recollections-of-an-after-battery-rat
+• The Hawkins: Jim Jewell, "A Tale of the Sea and Me", 17 and 22: https://jimjewell.com/sea-stories/a-tale-of-the-sea-and-me-for-sam-installment-17/
+• The lost liberty card, Stockton, 1962: https://oldbluejacket.com/pacresflt.html
+• The old chiefs at captain's mast: Don Kelso, Proceedings, April 1957: https://www.usni.org/magazines/proceedings/1957/april/role-chief-petty-officer-modern-navy
+• The end of the liberty cards: Proceedings, May 1971. The new rules and the chiefs: Naval History, December 2020, and Proceedings, October 2016
+• Naval History and Heritage Command: the Navy goat; Z-grams 5 and 68
+• Bread and water until 2019: Military Times, December 2018
+
+How this video was made
+Script researched and written by Steel and Strategy. Narration is a synthetic voice. Admiral Zumwalt's voice is real, from the 1972 film. The other film is shown without its sound, and the sound effects were added. Some daytime film was darkened, and fog was added, for the night scenes. The drawings, the card and the steel box were made for this video. All film is real U.S. government film.
+
+#Navy #NavyChief #History
+```
+
+## Upload settings (YouTube Studio)
+
+| Setting | Value |
+|---|---|
+| Visibility | Publish on Thursday 31 December, or schedule it for that day |
+| Audience | **No, it's not made for kids** |
+| Category | Education |
+| **AI use** (YouTube's new name for "Altered or synthetic content") | **No.** Checked on 27 December 2026 in [YouTube Help](https://support.google.com/youtube/answer/14328491): light, colour and effect filters, voice-over with a cloned own voice and repaired sound don't have to be marked. No picture was made with AI, and nobody real is shown doing or saying something that they didn't. The description says what was changed |
+| Language | English |
+| Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
+| Tags | US Navy, Navy chief, chief petty officer, 1960s Navy, Navy veterans, goat locker, liberty card, captain's mast, destroyer sailor, tin can sailor, submarine sailor, diesel submarine, USS Triton, Admiral Zumwalt, Z-grams, Navy life, Navy humor, sea stories, Cold War Navy, real footage |
+| Comments | On; hold potentially inappropriate comments for review |
+| **Pinned comment** | "Who was your first chief, and what ship and year? If it was your dad who served, tell us about his. And if you were the chief, tell us your side." |
+| End screen | From **ENDCARD** to the end. Video element: Video 10 ("7 Worst Places the Navy Sent You", https://youtu.be/hVGxXqpAFmo) in the box; Subscribe element in the circle |
+| Playlist | "The 1960s Navy (Real Footage)", with Videos 8 and 10 |
+
+## After it is live
+- **Video 10, end screen:** put this video in it. Its viewers are the same men.
+- **Video 10, pinned comment:** answer it yourself with one line: "Here is the video about the chief: LINK".
+- Answer every comment in the first two days.
+
+## Checks
+- Facts: the source of every line is in `plan.md`. One man's memory is told as his memory ("here's how Dex tells it", "one sailor remembers", "Jewell wrote").
+- The sailor on the Hawkins has no name in the video. Nobody on the film is called Dex, Jack, Blackie, Jewell or Kelso.
+- Left out: hazing, chiefs' initiations, accidents, swearing, the re-enlistment numbers.
+
+## After upload: record these
+
+| Measure | 1 day | 48 hours | 7 days |
+|---|---|---|---|
+| Views | | | |
+| Impressions | | | |
+| Impressions click-through rate | | | |
+| Average view duration | | | |
+| Watch time | | | |
+| Subscribers gained | | | |
+| People who write per 1,000 views (Video 10: 1.0) | | | |

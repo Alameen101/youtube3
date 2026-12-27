@@ -117,7 +117,8 @@ def build():
     film(c('on a ship he could'), 'DO', '4:28.8', win=('4:28.6', '4:41.5'), y=(.45, .45)); fx(c('lock up a young') - .1, 'dogs', .22); paint([('3 DAYS', c('for three days', w=1), WAX_)], c('on bread and water') - LEAD, x=110, y=640, size=180)
     film(c('on bread and water'), 'TI', '0:57.0', win=('0:56.3', '1:55.9'), y=(.45, .45))
     film(c('the navy only stopped'), 'TI', '0:22.0', win=('0:21.4', '0:37.8'), y=(.35, .35)); paint([('UNTIL 2019', c('twenty nineteen'), WAX_)], x=110, y=680, size=170)
-    film(c('but remember that morning'), 'TR', '5:42.6', win=('5:41.2', '5:47.8'), z=(1.0, 1.0), y=(.3, .3), reuse=True, tagright=True)
+    film(c('but remember that morning'), 'LI', '6:08.4', win=('6:07.8', '6:13.6'), z=(1.0, 1.04), y=(.55, .55), lift=92)
+    film(c('in front of the captain', 2), 'TR', '5:41.9', win=('5:41.2', '5:47.8'), z=(1.0, 1.0), y=(.3, .3), reuse=True, tagright=True)
     q = c("you weren't always alone"); fx(q, 'wax', .08, dur=.9); over('art', q, last(3) + .4, what='man', x=165, y=780, s=.92, dash=True, speed=4200, width=13); note(c('always alone up there', w=1), ['?'], last(3) + .4, x=165, y=640, size=250, align='c', dark=0, cps=6)
     # ------------------------------------------------------------- flags: GOAT -------------------------------------------------------------
     film(last(3) + .62, 'TR', '4:12.0', win=('4:07.0', '4:34.5'), z=(1.0, 1.04), y=(.4, .4), lead=0); flags(3, 'GOAT')

@@ -2,7 +2,7 @@
 
 Research: `research/REPORT_2026-12-27_video11_navy_chief.md`. Slot: Thursday 31 December 2026.
 
-- **Length:** 1,536 words of voiceover and 44 seconds of real voice from a Navy film. About 11:20 finished. Never over 12.
+- **Length:** 1,536 words of voiceover and 41 seconds of real voice from a Navy film. About 11:40 finished with a made-up reading of the usual speed. Never over 12.
 - **Opening:** Elmo, twenty-one, a brand-new officer, comes aboard in a potato sack, and his chief tells him off. The man who tells the story, in his own voice, is the top admiral of the Navy, thirty years later, in a film made for master chiefs only.
 - **Shape:** what the chief owned. Your day (the hammers), your weekend (the card), a door of his own (the goat locker). Then why he was like that (the fog), then who took it away and the other half of the story.
 - **Hardest part:** the fog, about 7:00 to 9:00. The tensest scene in the middle: the destroyer Hawkins, about 4:30.
@@ -10,7 +10,17 @@ Research: `research/REPORT_2026-12-27_video11_navy_chief.md`. Slot: Thursday 31 
 - **Comment question:** your first chief and your ship. Asked at about 1:00 and again at the end, also for dads and for the chiefs themselves.
 - **One thing left open:** why it is called the goat locker.
 - **End screen:** Video 10 (7 Worst Places the Navy Sent You).
-- **Thumbnail, two ideas to test at phone size:** the captain, the chief and the sailor side by side (Triton, 1960) with a circle around the chief and HE RAN THE SHIP, or one chief's face and WHO WAS YOUR CHIEF? One clear pick when the video is edited.
+- **Thumbnail:** `thumbnail/thumbnail_video11_USE_THIS.jpg`. The captain, the chief and the sailor on the Triton, 10 May 1960, the chief in the middle with a yellow ring, HE RAN THE SHIP. A real film picture.
+
+## Nothing repeated (owner's rule, 27 December 2026)
+
+YouTube doesn't pay channels whose videos look as if they come from one template, and it says so itself: "content that looks like it's made with a template, or that may feel repetitive to viewers after watching several videos in a row from the same channel" ([YouTube Help](https://support.google.com/youtube/answer/1311392)). So this video shares nothing with Videos 6 to 10 except the narrator and the real film:
+
+- **Film:** no scene from an earlier video. `channel/used_film.py` lists every scene that we have shown, and the edit stops if one comes back. Eight reels are used for the first time.
+- **Lettering:** stencil paint and a yellow wax pencil, the two things a ship is marked with. No typewriter, no black boxes, no red bars.
+- **Labels:** a yellow plate, like the ones on a ship's bulkhead, with the ship and the date.
+- **Tricks:** find the chief (a wax ring around him), drawings on the film, a flag hoist with the ship's bell between the parts, the walk through the steel door, a liberty card and a steel box, a ruler for the two men, tally marks for the two weeks, a blindfold, rising water, a projector screen for the admiral with his words lighting up. No countdown, no map, no number rows.
+- **Sounds:** ship's bell, bosun's pipe, wax pencil, paint spray, projector, steel door, foghorn, sea. None from an earlier video.
 
 ## Real voices in the film
 
@@ -18,11 +28,11 @@ From **CPO SPECIAL - CNO SITREP** (National Archives 75243, 428-MN-11046H, color
 
 | Clip | Where in our video | Time in the film | Words |
 |---|---|---|---|
-| A | Part 1, after "he met his chief" | 3:07.4 to 3:12 and 3:14 to 3:27.5 | "...Chief Electrician's Mate Harrison stepped up ... and said, 'Ensign Zumwalt, there's only two times that I want to see you. One is at morning quarters, and the other is when I bring someone around for you to put on report.'" |
-| B | Part 6, after "has to say to them" | 11:05.8 to 11:21.5 | "There's been much concern about whether or not you fellows have the authority to nail someone who's obviously wearing disreputable dungarees, or who has gone beyond the limits of the to-and-from rule. And you certainly have all the authority in the world." |
-| C | Part 6, after "Chief Harrison" | 3:35.7 to 3:39.7 and 3:49.3 to 3:56.7 | "...he then proceeded to take me under his wing and educate me ... And I'll always be very grateful to him for the fact that he did help me get started right." |
+| A | Part 1, after "he met his chief" | 3:07.3 to 3:11.8 and 3:16.0 to 3:24.9 | "...Chief Electrician's Mate Harrison stepped up ... and said, 'Ensign Zumwalt, there's only two times that I want to see you. One is at morning quarters, and the other is when I bring someone around for you to put on report.'" |
+| B | Part 6, after "has to say to them" | 11:05.6 to 11:22.3 | "There's been much concern about whether or not you fellows have the authority to nail someone who's obviously wearing disreputable dungarees, or who has gone beyond the limits of the to-and-from rule. And you certainly have all the authority in the world." |
+| C | Part 6, after "Chief Harrison" | 3:35.9 to 3:39.5 and 3:49.2 to 3:56.2 | "...he then proceeded to take me under his wing and educate me ... And I'll always be very grateful to him for the fact that he did help me get started right." |
 
-The cuts inside A and C leave out half a sentence each and change nothing in the meaning. Show the cut with a picture of the room.
+The cuts inside A and C leave out half a sentence each and change nothing in the meaning. The words in the notes above were checked with a speech program. His voice is cleaned of a little noise and brought to the loudness of the narrator, nothing else.
 
 ## Facts and sources
 
@@ -59,17 +69,19 @@ The cuts inside A and C leave out half a sentence each and change nothing in the
 
 ## Film for each part
 
-National Archives numbers. All real Navy film.
+National Archives numbers. All real Navy film, 31 reels, 178 shots. The exact times are in `edit/shots11.py`, the cuts of every reel in `edit/data/scenes.json`.
 
 | Part | Film |
 |---|---|
-| 1 | High line: 85280, 3:20-4:35 (July 1966) and 84431, 7:35-8:05 (May 1965), the dark shots for "in the dark". Admiral and room: 75243, 3:02, 3:08-3:28, 4:28, end card 17:00. The chief looks at you: 86603, 3:20-4:10 (USS Lind, 1967). Row of chiefs: 84170, 4:16 (USS America, January 1965). Three men: 83185, 5:45-6:08 (Triton, 10 May 1960), with the words CAPTAIN, CHIEF, SAILOR one by one |
-| 2 | Engine room: 85867, 5:15-5:45 (Enterprise, 1967). Sonar: 86603. Chart: 84047, 6:05-7:18 (August 1964, a re-creation, say so on the label). Da Nang: 86050, 0:58-1:25 (Seabees, 3 August 1966). Viewers: signal lamp 84044, 1:25-1:40; corpsman and river boats from the Video 10 film. **Seaman with a hammer: 86204, 0:15-0:50 (New Jersey, April 1968)**, painting and scrubbing 0:55-2:50, 6:40-7:35. Norfolk harbor and submarines: 83682, 2:33-6:20 (November 1962) |
-| 3 | **Liberty party leaves the ship in dress blues: 84905, 0:15-1:05 (March 1966).** Quarters: 83577, 4:51, 5:08, 11:19 (November 1961; never 1:37-1:54, a staged explosion). Hawkins: photo of the ship, about 1965. Inside a destroyer: 83921 (Biddle, February 1964), ladders and bunks. Captain on the bridge: 84044, 0:20-1:05. Bread: galley film from Video 8 |
-| 4 | Chiefs' table, bunks and lounge: 83921, 3:34, 5:10-5:20. A Navy goat: photo to find. Norfolk, cars and families: 85696 (1967). Triton at sea 1:31-3:09, WELCOME HOME TRITON 3:34-3:58, the medal 7:30-7:42: 83185 |
-| 5 | Old submarine: 83560, 3:50-5:45 (Bluegill, spring 1962). Dolphins and ribbons: 83185, 5:49. Gray sea and dark deck: 83185, 1:31-3:09, 4:11-4:50. Fog, night sea and a lookout: to find |
-| 6 | Admiral and room: 75243, 9:50, 11:05-11:22, 16:17-16:38. Young sailors with beards, about 1971: to find. Mast: captain and chief side by side again, 83185, 6:01. Chief Doyle with his family: 83682, 2:18-2:28 (Norfolk, November 1962). End screen 15 to 20 seconds with Video 10 |
+| 1 | The man on the rope between two ships: 85280, 3:43 to 3:51 (July 1966) and the pulley, 84431, 7:32 (May 1965), darkened to a night, with a potato sack drawn over the real man. Admiral and room: 75243. Three men: 83185, 5:57 to 6:13 (Triton, 10 May 1960), CAPTAIN, CHIEF, SAILOR one by one |
+| 2 | Engine room: 85867 (Enterprise, 1967). Sonar: 86603 (USS Lind, 1967). Chart: 84047 (USS Maddox, August 1964, staged for the camera, and the label says so). Da Nang: 86050 (Seabees, 3 August 1966). Viewers: signal lamp and flag 84044, corpsman 87988, river boats 86054 and 86168. Hammer and paint: 83577, 86204, 86240. Norfolk harbor: 83682 (November 1962) |
+| 3 | Going on liberty: 84905 (March 1963, read from its slate). The chief comes down: 83920 (USS Biddle, 1964). Destroyers: 85681 (Newport, 25 April 1967). The new officer: 83179, 2:20. Faces: 85867, 84170, 87858. Captain: 86603, 6:22. Bread: 83179 (Triton's baker) |
+| 4 | The door: 84574 (USS Braine, July 1965). Chiefs' table and lounge: 83921 (USS Biddle, February 1964). A Navy goat: 84440 (Army-Navy game, 1944). A real chief with a family: 83682, 2:17. Triton comes home and the medal: 83185 |
+| 5 | Old submarine: 83560 (Bluegill, 1 April 1962). Sea, night and fog: 83290 (submarine, 3 March 1961), 85961 (storm, November 1967), 83563 (February 1962), 83185. Day film darkened, fog added, and the description says so |
+| 6 | Admiral and room: 75243, with one bearded man. Norfolk, 21 July 1970: 87858. Families: 85696 (1967). End card: the Triton's crew, 83185, 6:56 |
 
-**Still to find before the edit:** a goat photo, fog at sea or a night sea, sailors with beards about 1971, a photo of the Phelps and of the Hawkins (Wikimedia Commons has ship photos).
+**No pictures of the Phelps, the Hawkins or the Requin** were found that could be used, so nothing on the screen is called by those names.
 
-**Never use:** 84410 (the man in khaki is an officer), 84047 after 7:25 and 85107's list of the dead, carrier fires, wounded men.
+**Never use:** 84439 (a commercial newsreel), 84410 (the man in khaki is an officer), 83179 from 2:05 to 4:43 as "the chief" (an officer), 84047 after 7:22, 83577 from 1:31 to 2:04 (a staged explosion), 85107's list of the dead, carrier fires, wounded men, explosions in the water.
+
+**Who made 84440?** Its narrator ends with "that's all, you guys, this has been a hell of a game", so it was made for the troops, not for cinemas. Seven seconds are used, without its sound.
