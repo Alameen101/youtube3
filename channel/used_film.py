@@ -10,8 +10,9 @@ sys.path.insert(0, sys.argv[1]); T = __import__(sys.argv[2]); r = T.build(); S =
 for i, a in enumerate(S):
     t1 = a.get('t1') or (S[i + 1]['t0'] if i + 1 < len(S) else a['t0'] + 15)
     for q in (a, a.get('left'), a.get('right')):
-        if isinstance(q, dict) and 'reel' in q and 'tin' in q and a.get('kind') != 'still':
-            n = R.get(q['reel'], q['reel']); n = n[0] if isinstance(n, (tuple, list)) else n; out.append([str(n), round(q['tin'], 2), round(q['tin'] + (t1 - a['t0']) * q.get('speed', 1.0), 2)])
+        if isinstance(q, dict) and 'reel' in q and 'tin' in q:       # a still made from the film counts as one second of it
+            n = R.get(q['reel'], q['reel']); n = n[0] if isinstance(n, (tuple, list)) else n; tin = q['tin']
+            if isinstance(tin, (int, float)): out.append([str(n), round(tin, 2), round(tin + (1.0 if a.get('kind') == 'still' else (t1 - a['t0']) * q.get('speed', 1.0)), 2)])
 print('JSON' + json.dumps(out))
 '''
 def build():

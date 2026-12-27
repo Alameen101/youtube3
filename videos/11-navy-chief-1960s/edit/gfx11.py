@@ -269,15 +269,13 @@ def heights(img, t, t0, t1, marks, x=168, y0=1010, foot=560, low=5.0):
     for f, lab, tt in marks:
         if t >= tt: img = sketch(img, t, tt, t1, ('mark', x, f, y0), [line_pts(x, Y(f), x + 150, Y(f) - 2, 4, .02)], 16, 2600); img = written(img, t, tt + .1, t1, [(lab, None, None)], x + 170, Y(f) - 80, 116, dark=0, cps=18)
     return img
-def total(img, t, t0, t1, ta, tb, tc, td=None, x=200, y=190):
-    """1960 - 20 = 1940, written out; td: Pearl Harbor comes in below"""
+def total(img, t, t0, t1, ta, tb, tl, x=200, y=190):
+    """1960 - 20, written out, with the line under it; the answer comes on the next picture"""
     if t < t0 or t > t1: return img
-    img = shade(img, (x - 20, y, x + 520, y + 470), .50 * ease_out((t - t0) / .3) * clamp((t1 - t) / .18), 90); r = lambda s, a, yy: written(img, t, a, t1, [(s, None, None)], x + 480, yy, 170, align='r', dark=0, cps=14)
+    img = shade(img, (x - 20, y, x + 520, y + 330), .50 * ease_out((t - t0) / .3) * clamp((t1 - t) / .18), 90); r = lambda s, a, yy: written(img, t, a, t1, [(s, None, None)], x + 480, yy, 170, align='r', dark=0, cps=14)
     img = r('1960', ta, y - 30)
     if t >= tb: img = r('- 20', tb, y + 120)
-    if t >= tc - .25: img = sketch(img, t, tc - .25, t1, ('sumline', x, y), [line_pts(x + 20, y + 318, x + 500, y + 312, 5, .012)], 12, 2600)
-    if t >= tc: img = r('1940', tc, y + 306)
-    return painted(img, t, td, t1, [('PEARL HARBOR:', td, None), ('DECEMBER 1941', td + .3, WAX)], x=1000, y=500, size=92, dark=.5) if td and t >= td else img
+    return sketch(img, t, tl, t1, ('sumline', x, y), [line_pts(x + 20, y + 318, x + 500, y + 312, 5, .012)], 12, 2600) if t >= tl else img
 def form(img, t, t0, t1, rows, x=130, y=600, size=84, gap=1.42, w=760, dark=.55):
     """painted questions with empty lines to fill in. rows: (text, time)"""
     if t < t0 or t > t1: return img

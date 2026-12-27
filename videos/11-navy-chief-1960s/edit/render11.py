@@ -117,7 +117,7 @@ FN = {'painted': L.painted, 'written': L.written, 'ring': G.ring, 'art': G.art, 
 ORDER = {'through': 0, 'water': 1, 'plate': 2, 'blindfold': 3, 'flags': 9}
 def overlays(img, t, evs, door=None):
     for o in evs:
-        if not (o['t0'] - 1e-6 <= t < o['t1']): continue
+        if not (o['t0'] - 1e-6 <= t + .5 / FPS < o['t1']): continue        # counted like the cuts, so a drawing starts on the first picture of its shot
         n, kw = o['name'], o['kw']
         if n == 'plate': img = L.plate(img, t, o['t0'], o['t1'], kw['lines'][0], kw['lines'][1], right=kw['right'], y=kw.get('y'))
         elif n == 'through': img = G.through(img, t, o['t0'], o['t1'], door=door, **kw)
