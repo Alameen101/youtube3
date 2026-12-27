@@ -93,7 +93,7 @@ The National Archives' own shot lists name a chief in all of these:
 | 85867 USS Enterprise, Yankee Station, 1967 | a senior chief engineman at the gauges of the emergency generator room, his hand, his face very close (looked at: 3:30 to 5:50, the face from 5:15 to 5:45, sharp and in color) |
 | 86023 USS Ozbourn, 1967 | a chief and a sailor talking on the fantail |
 | 85107 Tonkin Gulf, 1966 | a chief and his crew around the depth charge rack |
-| 84410 and 84407 7th Fleet, 1965 | a chief looking on as two ships come alongside; a chief tossing mail bags |
+| 84407 7th Fleet, 1965 | a chief tossing mail bags (84410 was on this list too: the man there is an officer) |
 | 83563 South Vietnam operations, 1962 | the chief boatswain's mate and his refueling crew |
 | 83577 First Fleet, 1961 | a chief boatswain's mate giving signals on the bow |
 | 84047 Tonkin Gulf, 1964 | a chief quartermaster at the chart |
@@ -108,7 +108,7 @@ Careful: shot 1 of 86603 is described as a chief *warrant* officer, shot 5 as a 
 
 ## What the study of the comments adds
 
-From `STUDY_2026-12-27_comments.md`: viewers write when they find their own job, ship or place. So every part of this video shows another chief, and only where the archive has him on film: on deck at refueling (83563, 83577, 84410), in a carrier's generator room (85867), at the sonar (86603), at the depth charges (85107), at the chart table (84047), with the Seabees in Vietnam (86050), and in the chiefs' own mess (83921). No chief was found on film in a galley, a sick bay or at boot camp.
+From `STUDY_2026-12-27_comments.md`: viewers write when they find their own job, ship or place. So every part of this video shows another chief, and only where the archive has him on film: on deck at refueling (83563, 83577), in a carrier's generator room (85867), at the sonar (86603), at the depth charges (85107), at the chart table (84047), with the Seabees in Vietnam (86050), and in the chiefs' own mess (83921). No chief was found on film in a galley, a sick bay or at boot camp.
 
 ## Facts found so far
 
@@ -118,11 +118,41 @@ From `STUDY_2026-12-27_comments.md`: viewers write when they find their own job,
 - The Navy's own history says that chiefs, up to the Second World War, became disciplinarians with "a great deal of unwritten naval law". (history of the rank, Navy history site; exact words to be checked)
 - A Fletcher-class destroyer had 14 officers and 236 enlisted men, about 12 of them chiefs, and the chief boatswain's mate also acted as the ship's police. (Captain George Stewart, Naval Historical Foundation; to be checked on the page)
 
-## Still open before the script
+## Back-test, 27 December, about 08:45 UTC
 
-1. **Real memories of fear.** Web searches gave no named sailor who says it in his own words. Without at least two, the title must change. The best source is our own viewers: the pinned comment under Video 10 gets one more question, about the chief (text in `videos/10-navy-7-worst-places/upload.md`). Only their written words are used, without names. If nobody writes about fear, the title changes.
-2. Reading veterans' stories on sites that are not allowed in this environment needs the owner's approval.
-3. No hazing, no abuse, no accidents. The chief is hard, not cruel, unless a named source says so.
+The owner asked for the title to be tested once more before the script. **The title stays.**
+
+- **The exact wording, typed into YouTube's search:** the first result is "The Most Feared Officer on a Navy Ship Isn't the Captain" (Lights Out Aboard, 436 subscribers), 38,284 views in 5 days. Four hours earlier it had 37,358, so it is still climbing. Nearly all the neighbors are ships and sailors.
+- **New chief videos this month:** six searches, no new video about the 1960s chief by anybody. "Navy chief" alone brings a murder case and foreign navy chiefs, so "Chief on a 1960s Navy Ship" stays together.
+- **The chief videos of the last 62 days today:** Eli Morrow 58,033, Lights Out Aboard's goat locker 31,458 (almost stopped), Camo Explained 23,094, Duty Station 17,371, The Tin Can Log 1,045 (stopped).
+- **Title forms, Navy ship life on channels up to 6,000 subscribers** (235 videos on 65 channels, middle 2,400):
+
+| Form | Videos on channels | Middle | Over 1,000 | Over 10,000 |
+|---|---|---|---|---|
+| "Why ..." | 10 on 8 | **4,150** | 80% | 30% |
+| chief, officer or captain in the title | 9 on 4 | **4,600** | 78% | 44% |
+| number first | 57 | 4,700 | 65% | 40% |
+| "What ... did to ..." | 6 | 906 | 33% | 0% |
+| all | 235 on 65 | 2,400 | 60% | 34% |
+
+- **After a first hit, the same men next:** middle 3,750, 30% over 10,000. Other men: middle 380, 2%.
+- **What to expect, honestly:** about one chance in three to pass 10,000. Few videos per form, so a guide and not a promise.
+
+## What was open, and is solved now
+
+1. **Real memories: four men, all named, all in print or on film.**
+   - Admiral Elmo Zumwalt tells a room of chiefs how his own first chief put him in his place. It is on film, in his own voice (75243).
+   - Jack Townsend, submarine, San Diego, January 1961: his chief of the boat was "the absolute god ON THAT SUBMARINE". "I was scared, really scared, but I had a job to do."
+   - Jim Jewell, destroyer Hawkins, 1968: "That was when I realized the power of chief petty officers."
+   - Bob "Dex" Armstrong, submarine Requin, Norfolk, 1960: the hammers went over the side whenever the chief went below.
+   - And a sailor in Stockton, 1962: the chief "lost" a late man's liberty card for about two weeks.
+2. **The film is better than expected.** "CPO Special" is from April 1972 and carries the archive's note "Distribution limited to master chief petty officers only". Two YouTube searches for it brought no copy.
+3. **The Triton, 10 May 1960 (83185):** the captain, the chief of the boat and a young petty officer side by side, faces sharp, in color. Also a thumbnail idea: a circle around the chief, HE RAN THE SHIP.
+4. **The liberty card has more sources:** a Navy destroyer handbook, two sailors' memories, and the Navy's notice of May 1970.
+5. **Correction:** the man in khaki in reel 84410 wears an officer's bar. He is not a chief. Don't use him.
+6. **No hazing, no accidents.** One rough moment stays in: the chief of the Hawkins takes a sailor by the shirt. Nobody is hurt, the officer who saw it tells it, and the script says that it was against the rules.
+
+The script, the sources for every line and the film list are in `videos/11-navy-chief-1960s/`.
 
 ## How it was checked
 
