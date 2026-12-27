@@ -98,7 +98,7 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 | Measure | 1 day | About 31 hours (Studio, 27 December 2026, 04:20 UTC) | 48 hours | 7 days |
 |---|---|---|---|---|
-| Views | 4,249 | 9,216 | | |
+| Views | 4,249 | 9,216 | 26,400 (at 45 hours) | |
 | Impressions | | 43,000 | | |
 | Impressions click-through rate | | 4.9% | | |
 | Average view duration | | about 4 and a half minutes, a little over 40% (the line is cut off in the screenshot) | | |
@@ -108,7 +108,7 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 Views by hour, read from the Studio curve: 18 h 241, 20 h 374, 21 h 508, 22 h 1,122, 23 h 2,672, 24 h 4,249, 26 h 5,265, 28 h 6,868, 30 h 8,685, 31 h 9,220. YouTube started to show it widely 21 hours after the upload. Impressions, click-through and watch time come later than the views, so they do not match yet (43,000 x 4.9% is only about 2,100 views).
 
-About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K views, 713 hours of watch time. 15:33 UTC: 19.7K views, 766 hours. 16:38 UTC: 21.7K views, 830 hours. 18:50 UTC: 26.4K views, 989 hours.
+About 41 hours after the upload (Studio, 27 December 2026, 14:41 UTC): 18.0K views, 713 hours of watch time. 15:33 UTC: 19.7K views, 766 hours. 16:38 UTC: 21.7K views, 830 hours. 18:50 UTC: 26.4K views, 989 hours. 20:05 UTC (47 hours): 25K on the public page, which lags behind, 115 likes; the channel has 70 subscribers (46 in the morning).
 
 ## Comments
 - **26 December 2026, the first three viewers' comments** (within a day; suggested replies sent to the owner in the chat):

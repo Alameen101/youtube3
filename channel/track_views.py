@@ -10,7 +10,7 @@ against 256), so a Studio screenshot wins. They also lag behind each other a lit
 channel page readings only, and "views" is the highest reading of the last three hours. Comments, impressions and
 click-through rate are not public here: those come from YouTube Studio screenshots.
 """
-import csv, datetime as dt, json, os, re, subprocess, sys, time
+import csv, datetime as dt, html, json, os, re, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(HERE, 'views_log.csv')
@@ -59,12 +59,16 @@ def read_page():
     return views, number(subs.group(1)) if subs else ''
 
 
+TITLES = {}
+
+
 def read_likes():
-    """likes of our newest fifteen videos; empty if the feed does not answer"""
+    """likes (and, in TITLES, the titles that are live) of our newest fifteen videos; empty if the feed does not answer"""
     s = subprocess.run(['curl', '-sS', '-m', '40', FEED], capture_output=True).stdout.decode('utf-8', 'ignore'); out = {}
     for e in re.findall(r'<entry>(.*?)</entry>', s, re.S):
-        v, k = re.search(r'<yt:videoId>(.*?)<', e), re.search(r'starRating count="(\d+)"', e)
+        v, k = re.search(r'<yt:videoId>(.*?)<', e), re.search(r'starRating count="(\d+)"', e); name = re.search(r'<title>(.*?)</title>', e, re.S)
         if v and k: out[v.group(1)] = int(k.group(1))
+        if v and name: TITLES[v.group(1)] = html.unescape(name.group(1))
     return out
 
 
@@ -104,4 +108,5 @@ if __name__ == '__main__':
             w.writerows(new)
         rows += new; print('Subscribers:', subs); time.sleep(12); likes = read_likes()
         if likes: print('Likes:', ', '.join(f'Video {n}: {likes[v[0]]}' for n, v in sorted(VIDEOS.items(), reverse=True) if v[0] in likes))
+        for n, v in sorted(VIDEOS.items(), reverse=True)[:3]: print(f'Title of Video {n}:', TITLES.get(v[0], 'not in the feed'))
     show(rows)

@@ -120,6 +120,8 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 **Check, 26 December 2026, 20:10 UTC (4 days):** 77 views in Studio, 1 comment. Videos 7, 8 and 10 moved the same day, this one did not. The thumbnail decision stays on 27 December, 20:00 UTC. **Overtaken the same evening:** see "NEW title and thumbnail" at the top.
 
+**Check, 27 December 2026, 20:05 UTC (5 days):** 84 views, 0 likes. The old title is still live, so the change has not started yet. It cannot be judged on 29 December: count two and a half days from the moment it goes live.
+
 **Decision, 24 December 2026:** no change to the title or thumbnail before day 5 (Sunday 27 December, 20:00 UTC). If it has fewer than 100 views then, change the thumbnail (Videos 1, 2 and 4 all had about 100 or more by then). Make one with a different idea: the second choice has the same layout and words, so it would test little. If the owner's Studio numbers come first, use the rule below.
 
 What to do with the Studio numbers (same rule as Video 4):
