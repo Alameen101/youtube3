@@ -1,6 +1,6 @@
 # Video 11: title, thumbnail, description and upload settings
 
-**Day: tonight, Sunday 27 December 2026**, two days after Video 10.
+**Day: Sunday 27 December 2026**, two days after Video 10. The owner has scheduled it for 23:00 UTC (12 a.m. on 28 December on the owner's clock).
 
 ## File
 - `Video11_CORRECTED_upload_this_one.mp4`: 10:48, 1920×1080, 24 fps, 296 MB, sound −14.8 LUFS. Not the earlier file of 10:51.
