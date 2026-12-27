@@ -12,5 +12,6 @@ for t, name, g, kw in T.build()['fx']:
     L = kw.get('dur', 1.0) if name in ('sea', 'vent', 'projector') else {'wax': kw.get('dur', .5), 'scratch': .16, 'spray': .42, 'bell': 1.2, 'horn': 3.0, 'wave': 2.5}.get(name, .6); a = f[int(t * sr):int((t + L) * sr)]
     if len(a): d[name].append((db(a), pk(a)))
 for k, q in sorted(d.items(), key=lambda q: -np.mean([p for p, _ in q[1]])): print(f'{k:10s} n={len(q):3d}  rms {np.mean([p for p, _ in q]):6.1f}  loudest peak {max(p for _, p in q):6.1f}')
-for a, z, n in ((14.2, 27.5, 'A'), (601.9, 618.4, 'B'), (655.1, 665.7, 'C')):
+for n, k in T.CLIP.items():
+    a, z = k['pieces'][0][2], k['end']
     x = r[int(a * sr):int(z * sr)]; fr = x[:len(x) // 960 * 960].reshape(-1, 960); e = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-9); print(n, 'quiet 5%', round(np.percentile(e, 5), 1), 'median', round(np.median(e), 1), 'loud 95%', round(np.percentile(e, 95), 1))

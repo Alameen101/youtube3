@@ -3,7 +3,7 @@
 **Day: Thursday 31 December 2026**, about the same time of day as Video 10 (21:30 UTC, 22:30 on the owner's clock).
 
 ## File
-- `Video11_Why_Sailors_Feared_the_Chief_final.mp4`: LENGTH, 1920×1080, 24 fps, sound about −14.6 LUFS.
+- `Video11_Why_Sailors_Feared_the_Chief_final.mp4`: 10:51, 1920×1080, 24 fps, sound about −14.6 LUFS.
 - Subtitles: `subtitles.en.srt`. Chapters: `chapters.txt`.
 - Every moving picture is real U.S. Navy film from the National Archives. No AI images. No scene from Videos 1 to 10 was used again.
 - New in this video: stencil paint and wax pencil instead of typed words, drawings on the film, a signal flag between the parts, and the real voice of the Navy's top admiral.
@@ -13,7 +13,7 @@
 **Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)**
 
 ## Thumbnail
-**`thumbnail/thumbnail_video11_USE_THIS.jpg`** (1920×1080): "HE RAN THE SHIP". A real film picture: the captain of the submarine Triton, dark on the left, and the chief of the boat in a yellow wax ring, 10 May 1960 (reel 428-NPC-28475, in the video at THUMBTIME). Only light, colour and background were changed. One thumbnail, no Test & compare.
+**`thumbnail/thumbnail_video11_USE_THIS.jpg`** (1920×1080): "HE RAN THE SHIP". A real film picture: the captain of the submarine Triton, dark on the left, and the chief of the boat in a yellow wax ring, 10 May 1960 (reel 428-NPC-28475, in the video at 1:31). Only light, colour and background were changed. One thumbnail, no Test & compare.
 
 ## Description (paste as is)
 
@@ -23,7 +23,12 @@ On paper, a Navy chief couldn't punish anybody. So why was a whole ship afraid o
 Who was your first chief, and what ship? Or your dad's? And if you were the chief, tell us your side in the comments.
 
 Chapters
-CHAPTERS
+0:00 The man in the potato sack
+1:40 Find the chief
+3:27 The liberty card
+5:14 The door even the captain asks at
+6:38 One night in the fog
+8:35 The man they blamed
 
 Next: 7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft: https://youtu.be/hVGxXqpAFmo
 
@@ -69,7 +74,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Tags | US Navy, Navy chief, chief petty officer, 1960s Navy, Navy veterans, goat locker, liberty card, captain's mast, destroyer sailor, tin can sailor, submarine sailor, diesel submarine, USS Triton, Admiral Zumwalt, Z-grams, Navy life, Navy humor, sea stories, Cold War Navy, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
 | **Pinned comment** | "Who was your first chief, and what ship and year? If it was your dad who served, tell us about his. And if you were the chief, tell us your side." |
-| End screen | From **ENDCARD** to the end. Video element: Video 10 ("7 Worst Places the Navy Sent You", https://youtu.be/hVGxXqpAFmo) in the box; Subscribe element in the circle |
+| End screen | From **10:35** to the end. Video element: Video 10 ("7 Worst Places the Navy Sent You", https://youtu.be/hVGxXqpAFmo) in the box; Subscribe element in the circle |
 | Playlist | "The 1960s Navy (Real Footage)", with Videos 8 and 10 |
 
 ## After it is live
