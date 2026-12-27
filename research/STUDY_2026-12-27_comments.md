@@ -96,7 +96,7 @@ These three were read through search results, not in full.
 7. **Always add "or your dad?"**
 8. **Put two or three viewers' comments in the video**, their words, no names. Video 10 did it once. Whether it brings more comments is not known yet.
 
-**How we will know:** people who write per 1,000 views. Video 10 had 1.0 at 9,216 views. Video 11 is the first one that asks early, so it is the test. If people leave at the moment of the question (retention graph), the early question goes.
+**How we will know:** people who write per 1,000 views. Video 10 had 1.0 at 9,216 views. Video 11 will ask early too, so it is the test (Video 9 asked at 1:51, but too few people saw it). If people leave at the moment of the question (retention graph), the early question goes.
 
 ## 8. For Video 11 (the chief)
 
