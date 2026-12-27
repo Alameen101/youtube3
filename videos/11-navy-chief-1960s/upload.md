@@ -1,6 +1,8 @@
 # Video 11: title, thumbnail, description and upload settings
 
-**Day: Sunday 27 December 2026**, two days after Video 10. The owner has scheduled it for 23:00 UTC (12 a.m. on 28 December on the owner's clock).
+- **Live: https://youtu.be/ORODUVaWhAM** (published 27 December 2026, 23:00:11 UTC, two days and an hour and a half after Video 10).
+- **Checked at 23:11 UTC:** right title, right thumbnail ("HE RAN THE SHIP"), 10:48 long (so it is the corrected file), description the same as below, letter for letter. 2 views, channel at 76 subscribers. Video 10 at 33,000 on the same page (25,000 three hours earlier).
+- To compare: Video 10 had 10 views after 7 hours and 641 after 23 hours. No change to title or thumbnail before the check after 48 hours (29 December, 23:00 UTC).
 
 ## File
 - `Video11_CORRECTED_upload_this_one.mp4`: 10:48, 1920×1080, 24 fps, 296 MB, sound −14.8 LUFS. Not the earlier file of 10:51.
@@ -65,7 +67,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 
 | Setting | Value |
 |---|---|
-| Visibility | **Public**, tonight, 27 December |
+| Visibility | **Public** since 27 December, 23:00 UTC |
 | Audience | **No, it's not made for kids** |
 | Category | Education |
 | **AI use** (YouTube's new name for "Altered or synthetic content") | **No.** Checked on 27 December 2026 in [YouTube Help](https://support.google.com/youtube/answer/14328491): light, colour and effect filters, voice-over with a cloned own voice and repaired sound don't have to be marked. No picture was made with AI, and nobody real is shown doing or saying something that they didn't. The description says what was changed |
@@ -79,7 +81,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 
 ## After it is live
 - **Video 10, end screen:** put this video in it. Its viewers are the same men.
-- **Video 10, pinned comment:** answer it yourself with one line: "Here is the video about the chief: LINK".
+- **Video 10, pinned comment:** answer it yourself with one line: "Here is the video about the chief: https://youtu.be/ORODUVaWhAM".
 - Answer every comment in the first two days.
 
 ## Checks
