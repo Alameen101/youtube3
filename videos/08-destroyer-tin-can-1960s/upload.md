@@ -15,6 +15,7 @@
 - **Check, 25 December 2026, 20:43 UTC (5 days):** 640 views on the channel page (497 at 06:36 UTC): about 10 an hour, so it is still growing. Video 7 went from 162 to 197 in the same 14 hours. Channel at 11 subscribers. Navy life is what YouTube is showing for this channel, which fits Video 10. No change to title or thumbnail.
 - **Check, 26 December 2026, 03:23 UTC (5.3 days):** 761 views (640 seven hours earlier, about 18 an hour), 7 likes. Channel at 13 subscribers.
 - **Pinned comment from 26 December 2026** (Video 10 is live): "Which ship were you on, and what years? And what was the worst place the Navy ever sent you? Our new video counts down seven: https://youtu.be/hVGxXqpAFmo"
+- **Comment, 27 December 2026, about 21:00 UTC:** a sailor from USS John R. Craig (DD-885), San Diego, 1967 to 1968. Reply for the owner: "The John R. Craig! Your ship's reunion page says she left for Vietnam three days after Christmas in 1967, and that her crew earned the Combat Action Ribbon on the gun line, May 3 to 7, 1968. If you were on board that week, what happened?" Source: the ship's reunion association, https://www.ussjohnrcraig.com/deployments.htm (deployment 28 December 1967 to 5 July 1968, gunfire support 3 to 7 May 1968) and https://www.ussjohnrcraig.com/Medals.htm (the ribbon for the same days).
 
 ## Publish (plan)
 - **Thursday 24 December 2026** (fixed days: Thursday and Sunday).
