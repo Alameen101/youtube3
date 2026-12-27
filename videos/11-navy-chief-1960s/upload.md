@@ -13,7 +13,7 @@
 **Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)**
 
 ## Thumbnail
-**`thumbnail/thumbnail_video11_USE_THIS.jpg`** (1920×1080): "HE RAN THE SHIP". A real film picture: the captain, the chief of the boat and a sailor on the submarine Triton, 10 May 1960 (reel 428-NPC-28475, in the video at THUMBTIME). Only light, colour and background were changed. One thumbnail, no Test & compare.
+**`thumbnail/thumbnail_video11_USE_THIS.jpg`** (1920×1080): "HE RAN THE SHIP". A real film picture: the captain of the submarine Triton, dark on the left, and the chief of the boat in a yellow wax ring, 10 May 1960 (reel 428-NPC-28475, in the video at THUMBTIME). Only light, colour and background were changed. One thumbnail, no Test & compare.
 
 ## Description (paste as is)
 
@@ -31,9 +31,9 @@ Film (U.S. National Archives, catalog.archives.gov/id/ + number)
 • The admiral's voice: "CPO Special", a Navy film for master chiefs, 1972 (75243)
 • Submarines: USS Triton, 1960 (83179, 83185), a U.S. submarine, 1961 (83290), USS Bluegill, 1962 (83560)
 • Destroyers: USS Biddle, 1964 (83920, 83921), USS Turner Joy and USS Maddox, 1964 (84044, 84047, the Maddox scenes were staged for the camera), USS Braine, 1965 (84574), USS Lind, 1967 (86603), Newport, 1967 (85681), USS Halsey Powell, 1968 (86240)
-• Bigger ships: USS Bayfield, 1961 (83577), USS America, 1965 (84170), USS Enterprise, 1967 (85867), USS New Jersey, 1968 (86204)
+• Bigger ships: USS Bayfield, 1961 (83577), USS America, 1965 (84170), USS Enterprise and USS Randolph, 1967 (85867, 86610), USS New Jersey, 1968 (86204)
 • From ship to ship by rope: 1965 and 1966 (84431, 85280)
-• Norfolk, 1962, 1967 and 1970 (83682, 85696, 87858), Hong Kong, 1962 (83619), going on liberty, 1963 (84905)
+• Norfolk, 1962, 1967 and 1970 (83682, 85696, 87858), Hong Kong, 1962 (83619), going on liberty, 1963 (84905), Washington, 1970 (87955)
 • Vietnam: patrol, 1962 (83563), Seabees, 1966 (86050), river boats, 1967 and 1968 (86054, 86168), corpsmen, 1970 (87988)
 • Storm at sea, 1967 (85961), Army-Navy game, 1944 (84440)
 

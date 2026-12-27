@@ -63,17 +63,36 @@ def matrix(sat, tone): k = (1 - sat) / 3; return tuple(v * g for g, row in zip(t
 MATS = {r: matrix(b[3], (1.01, 1.0, 0.985)) for r, b in BAL.items()}
 def graded(img, q, lut): return img.point(lut).convert('RGB', MATS[q['reel']])
 
+def chain(q, picks):
+    """the ffmpeg filters that turn the reel into 24 film pictures a second at the speed of the shot"""
+    sp = q['speed']; vf = 'setpts=PTS-STARTPTS,fps=24' if q['reel'] in HD else "select='" + '+'.join(f'eq(n,{i})' for i in picks) + "',setpts=N/24/TB"
+    return vf + ('' if abs(sp - 1) < 1e-3 else f",setpts=PTS/{sp:.5f}," + (f'minterpolate=fps={FPS}:mi_mode=blend' if sp < 0.93 else f'fps={FPS}'))
+def flashes(q, n, picks):
+    """pictures of the shot that are spoiled for a moment: light that got in at a splice, a lab mark, one white picture between two scenes.
+    They jump away from the picture before and come back within a quarter of a second. The picture before is shown instead."""
+    p = os.path.join(B, 'levels', f"flash_{q['reel']}_{q['tin']:.3f}_{q['speed']:.4f}_{n}.json")
+    if os.path.exists(p): return set(json.load(open(p)))
+    raw = subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f"{n / FPS * q['speed'] + .6:.3f}", '-i', path(q['reel']), '-vf', f"{chain(q, picks)},{'crop=1440:1080:240:0' if q['reel'] in HD else 'crop=686:468:17:6'},scale=64:48:flags=area", '-r', str(FPS), '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], check=True, capture_output=True).stdout
+    v = np.frombuffer(raw, np.uint8).reshape(-1, 48, 64, 3).astype(np.float32); m = len(v); g = v.reshape(m, 4, 12, 8, 8, 3).mean((2, 4)); bad, i = [], 1      # 4 x 8 blocks: people who move hardly change them, light does
+    far = lambda a, b: float(np.sort(np.abs(g[a] - g[b]).max(-1).ravel())[-8:].mean()); d = [0] + [far(k, k - 1) for k in range(1, m)]                         # the quarter of the picture that changes most
+    while i < m - 1:
+        calm = max(.5, float(np.median(d[max(1, i - 8):i + 9]))); back = next((k for k in range(1, 9) if i + k < m and far(i + k, i - 1) < .45 * d[i]), 0) if d[i] > max(9, 3 * calm) else 0
+        if back:
+            while back < 9 and i + back + 1 < m and d[i + back + 1] > 3 * calm: back += 1
+            bad += range(i, i + back); i += back
+        i += 1
+    os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(bad, open(p + f'.{os.getpid()}', 'w')); os.replace(p + f'.{os.getpid()}', p)
+    if bad: print(f"  repaired {q['reel']} {q['tin']:.2f}: pictures {bad}", flush=True)
+    return set(bad)
+
 class Reel:
     """streams the frames of one film shot"""
-    def __init__(s, q, n, picks=None):
-        sp = q['speed']; hd = q['reel'] in HD; secs = n / FPS * sp + (0.4 if hd else 0.6)
-        if hd: vf = 'setpts=PTS-STARTPTS,fps=24'; dn = 'hqdn3d=0.8:0.8:2:2'
-        else: vf = "select='" + '+'.join(f'eq(n,{i})' for i in picks) + "',setpts=N/24/TB"; dn = 'hqdn3d=1.4:1.4:3:3'
-        slow = '' if abs(sp - 1) < 1e-3 else f",setpts=PTS/{sp:.5f}," + (f'minterpolate=fps={FPS}:mi_mode=blend' if sp < 0.93 else f'fps={FPS}')
-        s.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f'{secs:.3f}', '-i', path(q['reel']), '-vf', f'{vf}{slow},{dn},{crop(q)},unsharp=5:5:{0.45 if hd else 0.7}:5:5:0', '-r', str(FPS), '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE, bufsize=SW * SHH * 3); s.last = None
+    def __init__(s, q, n, picks=None, bad=()):
+        hd = q['reel'] in HD; secs = n / FPS * q['speed'] + (0.4 if hd else 0.6); dn = 'hqdn3d=0.8:0.8:2:2' if hd else 'hqdn3d=1.4:1.4:3:3'; s.last = None; s.k = 0; s.bad = bad
+        s.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f'{secs:.3f}', '-i', path(q['reel']), '-vf', f'{chain(q, picks)},{dn},{crop(q)},unsharp=5:5:{0.45 if hd else 0.7}:5:5:0', '-r', str(FPS), '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE, bufsize=1 << 22)
     def read(s):
-        raw = s.p.stdout.read(SW * SHH * 3)
-        if len(raw) == SW * SHH * 3: s.last = Image.frombytes('RGB', (SW, SHH), raw)
+        raw = s.p.stdout.read(SW * SHH * 3); k = s.k; s.k += 1
+        if len(raw) == SW * SHH * 3 and not (k in s.bad and s.last is not None): s.last = Image.frombytes('RGB', (SW, SHH), raw)
         if s.last is None: raise SystemExit('no film frames')
         return s.last
     def close(s): s.p.stdout.close(); s.p.wait()
@@ -121,7 +140,7 @@ def looks(sh): return [levels(q, sh['t1'] - sh['t0']) for q in (pieces(sh) or [d
 
 # a finished shot is kept until its own spec, its texts, or the code that draws exactly those things changes
 COMMON = (L.finish, L.grain, L.vignette, L.dim, L.noise, L.put, L.shade)
-DEPS = {'film': (film_look, graded, view, levels, crop, cadence, Reel, G.night, G.fog), 'screen': (graded, view, levels, crop, cadence, Reel, G.screen), 'still': (film_look, graded, view, levels, still_img)}
+DEPS = {'film': (film_look, graded, view, levels, crop, cadence, chain, flashes, Reel, G.night, G.fog), 'screen': (graded, view, levels, crop, cadence, chain, flashes, Reel, G.screen), 'still': (film_look, graded, view, levels, still_img)}
 WAXED = (L.stroke, L.draw, L.line_pts, L.ring_pts, G.sketch, G.at, G.smooth, G.arc, L.written, L.word, L.wipe); PAINTED = (L.painted, L.word, L.wipe)
 MORE = {'plate': (L.plate, L.plate_img), 'painted': PAINTED, 'written': WAXED[-3:], 'ring': WAXED, 'point': (*WAXED, G.arrow), 'flags': (G.flutter, G.flag_art), 'card': (*WAXED, G.lay_card, G.card_img), 'outline': WAXED, 'box': (*WAXED, G.lay_card, G.card_img), 'tally': WAXED, 'hammers': (*WAXED, *PAINTED, G.hammer),
         'heights': WAXED, 'total': (*WAXED, *PAINTED), 'form': (*WAXED, *PAINTED), 'water': WAXED, 'through': (G.door_mask,), 'subscribe': WAXED, 'end_card': (*WAXED, *PAINTED, G.arrow)}
@@ -140,7 +159,8 @@ def picture(i, t, evs=None):
 def render_shot(i):
     sh = dict(SH[i]); f0, f1 = frames_of(sh); n = f1 - f0; evs = events(sh); key = key_of(sh, evs, before(i)); out = os.path.join(B, 'shots', f'{i:03d}.mp4')
     if os.path.exists(out + '.ok') and open(out + '.ok').read() == key: return i, 0
-    dur = sh['t1'] - sh['t0']; sh['_lv'] = looks(sh); src = [Reel(q, n, cadence(q, dur)) for q in pieces(sh)]
+    dur = sh['t1'] - sh['t0']; sh['_lv'] = looks(sh); src = []
+    for q in pieces(sh): c = cadence(q, dur); src.append(Reel(q, n, c, flashes(q, n, c)))
     door = door_for(i, evs)
     enc = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-threads', '2', out], stdin=subprocess.PIPE)
     for k in range(n):

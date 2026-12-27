@@ -10,7 +10,7 @@ Research: `research/REPORT_2026-12-27_video11_navy_chief.md`. Slot: Thursday 31 
 - **Comment question:** your first chief and your ship. Asked at about 1:00 and again at the end, also for dads and for the chiefs themselves.
 - **One thing left open:** why it is called the goat locker.
 - **End screen:** Video 10 (7 Worst Places the Navy Sent You).
-- **Thumbnail:** `thumbnail/thumbnail_video11_USE_THIS.jpg`. The captain, the chief and the sailor on the Triton, 10 May 1960, the chief in the middle with a yellow ring, HE RAN THE SHIP. A real film picture.
+- **Thumbnail:** `thumbnail/thumbnail_video11_USE_THIS.jpg`. The captain of the Triton, dark on the left, and the chief of the boat in a yellow wax ring, 10 May 1960, HE RAN THE SHIP. A real film picture.
 
 ## Nothing repeated (owner's rule, 27 December 2026)
 
@@ -69,16 +69,16 @@ The cuts inside A and C leave out half a sentence each and change nothing in the
 
 ## Film for each part
 
-National Archives numbers. All real Navy film, 31 reels, 178 shots. The exact times are in `edit/shots11.py`, the cuts of every reel in `edit/data/scenes.json`.
+National Archives numbers. All real U.S. government film, 33 reels, about 180 shots. The exact times are in `edit/shots11.py`, the cuts of every reel in `edit/data/scenes.json`.
 
 | Part | Film |
 |---|---|
 | 1 | The man on the rope between two ships: 85280, 3:43 to 3:51 (July 1966) and the pulley, 84431, 7:32 (May 1965), darkened to a night, with a potato sack drawn over the real man. Admiral and room: 75243. Three men: 83185, 5:57 to 6:13 (Triton, 10 May 1960), CAPTAIN, CHIEF, SAILOR one by one |
-| 2 | Engine room: 85867 (Enterprise, 1967). Sonar: 86603 (USS Lind, 1967). Chart: 84047 (USS Maddox, August 1964, staged for the camera, and the label says so). Da Nang: 86050 (Seabees, 3 August 1966). Viewers: signal lamp and flag 84044, corpsman 87988, river boats 86054 and 86168. Hammer and paint: 83577, 86204, 86240. Norfolk harbor: 83682 (November 1962) |
-| 3 | Going on liberty: 84905 (March 1963, read from its slate). The chief comes down: 83920 (USS Biddle, 1964). Destroyers: 85681 (Newport, 25 April 1967). The new officer: 83179, 2:20. Faces: 85867, 84170, 87858. Captain: 86603, 6:22. Bread: 83179 (Triton's baker) |
+| 2 | Engine room: 83179 (inside the Triton, April 1960) and 85867 (Enterprise, 1967). Sonar: 86603 (USS Lind, 1967). Chart: 84047 (USS Maddox, August 1964, staged for the camera, and the label says so). Da Nang: 86050 (Seabees, 3 August 1966). Viewers: signal lamp and flag 84044, corpsman 87988, river boats 86054 and 86168. Hammer and paint: 83577, 86204, 86240. Norfolk harbor: 83682 (November 1962) |
+| 3 | Going on liberty: 84905 (March 1963, read from its slate). The chief comes down: 83920 (USS Biddle, 1964). Destroyers: 85681 (Newport, 25 April 1967). The new officer: 86610, 3:06 (a young officer on USS Randolph, 1967). The badge: 87955, 2:27 (Washington, November 1970). Faces: 85867, 84170, 87858. The sailor at captain's mast: 86610, 4:13. Captain: 86603, 6:22. Bread: 83179 (Triton's baker) |
 | 4 | The door: 84574 (USS Braine, July 1965). Chiefs' table and lounge: 83921 (USS Biddle, February 1964). A Navy goat: 84440 (Army-Navy game, 1944). A real chief with a family: 83682, 2:17. Triton comes home and the medal: 83185 |
 | 5 | Old submarine: 83560 (Bluegill, 1 April 1962). Sea, night and fog: 83290 (submarine, 3 March 1961), 85961 (storm, November 1967), 83563 (February 1962), 83185. Day film darkened, fog added, and the description says so |
-| 6 | Admiral and room: 75243, with one bearded man. Norfolk, 21 July 1970: 87858. Families: 85696 (1967). End card: the Triton's crew, 83185, 6:56 |
+| 6 | Admiral and room: 75243, with one bearded man. Norfolk, 21 July 1970: 87858. Families: 85696 (1967). The last picture: captain, chief and sailor with their caps off, 83185, 6:08, the wax ring around the chief once more. End card: the Triton's crew, 83185, 6:56 |
 
 **No pictures of the Phelps, the Hawkins or the Requin** were found that could be used, so nothing on the screen is called by those names.
 

@@ -256,7 +256,7 @@ def hammers(img, t, t0, t1, times, tl=None, head='HAMMERS THAT FLOATED:', count=
             for b in range(7):          # bubbles
                 ph = (e - fall) * (.9 + .13 * b) - .22 * b
                 if 0 < ph < 1.6: bx, by = x + 22 * math.sin(3 * ph + b) + 9 * (b - 3), y - 30 - 190 * ph; rr = 4 + (b * 5) % 7; d.ellipse([bx - rr, by - rr, bx + rr, by + rr], outline=PAINT + (int(230 * a * (1 - ph / 1.6)),), width=4)
-    if tl and t >= tl: img = painted(img, t, tl, t1, [(head, tl, None)], x=110, y=70, size=84, dark=.5); img = written(img, t, tc or tl + .5, t1, [(count, None, None)], 118 + font(STENCIL, 84).getlength(head) + 28, 30, 150, dark=0, cps=6)
+    if tl and t >= tl: img = painted(img, t, tl, t1, [(head, tl, None)], x=110, y=70, size=84, dark=.72); img = written(img, t, tc or tl + .5, t1, [(count, None, None)], 118 + font(STENCIL, 84).getlength(head) + 28, 30, 150, dark=0, cps=6)
     return img
 def heights(img, t, t0, t1, marks, x=168, y0=1010, foot=560, low=5.0):
     """a ruler on the wall, from five feet up; marks: (feet as a number, label, time)"""
