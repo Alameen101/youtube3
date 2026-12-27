@@ -1,5 +1,7 @@
 # Video 11: deep topic research and back-test (26 December 2026)
 
+> **Replaced on 27 December 2026.** Video 10 became a hit, so Video 11 stays with the Navy: `REPORT_2026-12-27_video11_navy_chief.md`. The Marine video below is kept for a later date.
+
 ## 1. The answer
 
 **Topic:** the 1960s Marine drill instructor, told through nine small mistakes that recruits made only once.

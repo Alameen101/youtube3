@@ -44,6 +44,8 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 
 **List first, reason second.** "Worst" with a place, base or ship: 43% passed 10,000 (21 videos, channels up to 6,000 subscribers). A question first and a statement after it: 23%.
 
+**After a hit, stay with the same men in the same years, from another angle** (new rule, 27 December 2026). 37 small channels, the first video over 8,000 views, the next three uploads: same men 44 videos, middle 3,750, 30% over 10,000; other men 48 videos, middle 380, 2% over 10,000. But no second list of the same kind right after it (0 of 14 passed 10,000).
+
 ## 3. Thumbnail
 - **Real faces and one short line of two to six words.** No single layout wins (26 December 2026): Video 7 has one face, Video 8 a ChatGPT picture, Video 10 two photos, and all three move. The older rule "two sides facing off" is one way to do it, not a must; Video 9 had it and stood still.
 - One short line that speaks to the man who was there ("WERE YOU A TIN CAN SAILOR?" on Video 8, our best so far; "WHICH ONE WERE YOU?" on Video 9 did not help). People do answer it: under Video 8 a carrier sailor wrote "Nope, 3 Bird Farms here!". With two sides, one label or number on each ("12 WEEKS", "8 WEEKS"). One word or number in yellow. It must read at phone size.

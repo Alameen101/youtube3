@@ -78,9 +78,13 @@ All together about 3,440 views. Videos 7, 8 and 10 have 2,839 of them (83%), the
 
 **Video 11 stays as decided** (`REPORT_2026-12-26_video11_topic.md`): 1960s Marine recruits, mistakes, real footage, no "vs". It fits all of this.
 
+> **Changed on 27 December 2026:** Video 10 became the channel's first real hit (9,216 views in about 31 hours). After a first hit, small channels do far better when they stay with the same men. Video 11 is now about the Navy chief: `REPORT_2026-12-27_video11_navy_chief.md`.
+
 ## 6. What we don't know yet
 
 Impressions, click-through rate, watch time and where the views come from are only in the owner's Studio. Needed: the Insights page of Video 10 and of Video 9. With them we see whether Video 10 wins with the click or with the watching, and what to copy into Video 11.
+
+> **Correction, 27 December 2026:** the forecast below was far too low. Video 10 had 9,216 views about 31 hours after upload. Its Insights page is now known: 95% of the views came from YouTube's home page, click-through 4.9%, about four and a half minutes watched on average. Numbers in `videos/10-navy-7-worst-places/upload.md`.
 
 What usually follows a first day like Video 10's: five videos on small channels with 900 to 2,600 views at about one day old had 1.2 to 3.4 times as many one to four days later. For Video 10 that would be about 1,700 to 4,800. Five videos are few.
 

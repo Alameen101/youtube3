@@ -95,13 +95,17 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 ## After upload: record these
 Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_log.csv`). The other numbers come from the owner's YouTube Studio screenshots.
 
-| Measure | 1 day | 48 hours | 7 days |
-|---|---|---|---|
-| Views | | | |
-| Impressions | | | |
-| Impressions click-through rate | | | |
-| Average view duration | | | |
-| Subscribers gained | | | |
+| Measure | 1 day | About 31 hours (Studio, 27 December 2026, 04:20 UTC) | 48 hours | 7 days |
+|---|---|---|---|---|
+| Views | 4,249 | 9,216 | | |
+| Impressions | | 43,000 | | |
+| Impressions click-through rate | | 4.9% | | |
+| Average view duration | | about 4 and a half minutes, a little over 40% (the line is cut off in the screenshot) | | |
+| Watch time | | 385.2 hours | | |
+| Subscribers gained | | 25 | | |
+| How viewers found it | | Home page 95%, suggested videos 3%, other 1% | | |
+
+Views by hour, read from the Studio curve: 18 h 241, 20 h 374, 21 h 508, 22 h 1,122, 23 h 2,672, 24 h 4,249, 26 h 5,265, 28 h 6,868, 30 h 8,685, 31 h 9,220. YouTube started to show it widely 21 hours after the upload. Impressions, click-through and watch time come later than the views, so they do not match yet (43,000 x 4.9% is only about 2,100 views).
 
 ## Comments
 - **26 December 2026, the first three viewers' comments** (within a day; suggested replies sent to the owner in the chat):
@@ -110,4 +114,9 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
   - Joined the Navy in 1972 to avoid the draft, chose submarines, retired in 1993: exactly the man in our title. The reply links Video 6 (Polaris patrol).
 - **26 December 2026, 21:00 UTC:** the owner has answered the first three. A fourth viewer loaded weapons for an F-18 squadron on the carrier USS Coral Sea ("IYAOYAS", the motto of the Navy's ordnance crews) and would love to make one more Mediterranean cruise. Fits: the F-18 went to sea for the first time on that ship, October 1985.
 - **26 December 2026, 21:45 UTC:** a fifth viewer writes that duty in Antarctica was better paid, and that after six months men were sent to New Zealand to recover. New Zealand fits: Navy men who had wintered on the ice came back through Christchurch (newspaper of 7 October 1961). The extra pay is not checked, so the reply thanks and asks, and does not confirm it.
-- For Video 12: corpsmen, river boats, Antarctica, submarines and flight decks all have people who write to us. Use this when the topic is chosen.
+- **27 December 2026, 04:20 UTC:** four more (replies in `comment_replies_27_dec.md`):
+  - A submarine man who enlisted in 1966. His father was a pharmacist's mate with the Marines on Saipan, his brother served on Essex-class carriers. He writes that at submarine school the rumor was: quit, and you go to the river boats. We found nothing that confirms the rumor, so the reply does not say it is true.
+  - A corpsman whose orders to the Marines were canceled because he was a witness at a court martial; he went to a destroyer on the gun line instead. His draft notice came three weeks into boot camp.
+  - A guard at Naval Support Activity Da Nang, June 1969 to June 1970: nights from six to six in a forward bunker behind the hospital. Camp Carter is a listed unit there. "Fetter" may be a man or a dog, so the reply asks.
+  - A corpsman trained at Camp Pendleton for the Marines (HM-8404).
+- For later videos: corpsmen, river boats, Antarctica, submarines, Da Nang and flight decks all have people who write to us. Three of the first nine comments are from corpsmen.
