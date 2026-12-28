@@ -12,6 +12,7 @@
   - Same age: Video 10 had 10 views after 7 hours, 241 after 18, 508 after 21, 1,122 after 22, 4,249 after 24. Hour 21 of Video 11 is 20:00 UTC, hour 24 is 23:00 UTC. The owner sends the same Studio page again at 20:00 UTC.
   - Weaker than Video 10: they watch 29% (Video 10 a little over 40% at 31 hours). A thumbnail does not change that.
   - The second thumbnail is ready: `thumbnail/thumbnail_video11_SECOND_remember_him.jpg` ("REMEMBER HIM?", only the chief's face, drawn by `edit/thumb11b.py`).
+- **Studio, video page, 28 December 2026, 17:51 UTC (18 h 51 min):** 3.3K views, first of ten by views, click-through 4.0%, average view duration 3:10. It is speeding up: about 290 views an hour since 15:48 UTC (between 220 and 365, the app rounds), about 190 an hour before that. All three numbers have gone up at every reading (3.4%, 3.7%, 4.0%; 3:06, 3:08, 3:10). **Title and thumbnail stay.** Video 10 had about 280 views at this age.
 - To compare: Video 10 had 10 views after 7 hours and 641 after 23 hours. No change to title or thumbnail before the check after 48 hours (29 December, 23:00 UTC).
 
 ## File

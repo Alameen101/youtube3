@@ -122,3 +122,23 @@ We're sorry you lost him. He went to Vietnam to fix aircraft, and he earned a ri
 ```
 
 Sources: the radio station is Naval Communication Station Harold E. Holt at Exmouth, North West Cape, commissioned on 16 September 1967; the Shire of Exmouth and the state heritage register say 1,270 km (789 miles) from Perth. The ribbon is the Combat Action Ribbon, made on 17 February 1969: the person had to take part in a fight under enemy fire, being shot at was not enough (Marine Corps messages on the rules, Navy awards manual). Leukemia: the Veterans Affairs page on chronic B-cell leukemias and Agent Orange; a surviving husband or wife, dependent children and dependent parents may get benefits.
+
+# Three more (28 December, 17:52 UTC)
+
+**17. The viewer whose brother became a Seabee, and whose dad was on the USS Dennis**
+
+```
+Your brother wanted number six on our list, a carrier. The Navy read his papers and gave him number three, the Seabees. We're sorry about what it did to him later. And your dad was at Samar, where small ships like the Dennis went up against battleships, and then she pulled more than 400 men out of the water. What was his job on board?
+```
+
+**18. The sailor of the Coral Sea, whose draft notice came the day he left**
+
+```
+The same day! The Army missed you by a few hours, and you got a carrier, our number six. In 1965 the Coral Sea was gone for almost eleven months. How long was your longest cruise?
+```
+
+**19. The sailor of a replenishment ship on Yankee Station** (the screenshot cuts the comment off; waiting for the rest before writing)
+
+Sources: USS Dennis (DE-405) in Taffy 3 at the Battle off Samar, 25 October 1944, 434 survivors of the St. Lo taken on board (Navy Memorial, the Navy's ship history). The Navy looked for men with building experience for the Seabees (Navy's Seabee history; Proceedings, August 1967). Coral Sea: 7 December 1964 to 1 November 1965 (the Navy's list of carrier deployments; other places count 329 or 331 days, so the reply says "almost eleven months").
+
+For the next topic: "they looked at his papers" is a good small story. He joined for a carrier, had been an electrician, and was sent to the Seabees.
