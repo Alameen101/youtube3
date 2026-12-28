@@ -5,7 +5,7 @@ Give each comment a heart too.
 **1. The viewer who thanks the wounded**
 
 ```
-You're right, the wounded get forgotten. The official count is about 304,000, and half of them needed a hospital. That's why they're in this video too: one in three men on the river boats, and more than 3,300 corpsmen. Did someone in your family serve there?
+You're right, the wounded get forgotten. The official count is more than 300,000, and half of them needed a hospital. That's why they're in this video too: one in three men on the river boats, and more than 3,300 corpsmen. Did someone in your family serve there?
 ```
 
 **2. The viewer with the grandpa at the Panama Canal and the dad on the fiberglass boat**
@@ -51,7 +51,7 @@ AR-6, so you were on the Ajax! Somebody had to keep those boats running, and at 
 ```
 
 ## Where the facts come from
-- Wounded: 303,644, of them 153,303 who needed a hospital (Department of Defense numbers, quoted by the Congressional Research Service and others). The viewer wrote 500,000, so the reply gives the official count without a lecture.
+- Wounded: 153,303 who needed a hospital and about 150,330 who did not (Congressional Research Service, RL32492; other places give 303,644 together), so "more than 300,000, half of them". The viewer wrote 500,000, so the reply gives the official count without a lecture.
 - River boats and corpsmen: our own script, sources in `plan.md`.
 - The New Jersey's crew: our Video 11, reel 86204, April 1968, at 2:17, 2:37, 7:04 to 7:12, 8:49 and 8:58 (looked at in the finished file). The sailor with the glasses is at 7:05.
 - 1st Marine Aircraft Wing back in Iwakuni, Japan, in April 1971 (the base's own history). 3rd Marines to Kaneohe Bay, Hawaii, in 1971 (the regiment's own history, a Naval War College paper).
