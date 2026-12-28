@@ -6,7 +6,8 @@
 One request to the channel page and, twelve seconds later, one to YouTube's own feed of the channel (likes).
 Nothing else: no watch pages, no repeats (a reading less than an hour old is shown again instead). If YouTube
 answers with a bot check, the script stops and saves nothing. The public pages lag far behind YouTube Studio while a video is moving (24 December 2026: 77
-against 256), so a Studio screenshot wins. They also lag behind each other a little, so changes are counted between
+against 256), so a Studio screenshot wins. The content list in
+Studio lags too (28 December 2026: 2.3K there, 2.7K on the video's own page), so compare video page with video page. The public pages also lag behind each other a little, so changes are counted between
 channel page readings only, and "views" is the highest reading of the last three hours. Comments, impressions and
 click-through rate are not public here: those come from YouTube Studio screenshots.
 """
