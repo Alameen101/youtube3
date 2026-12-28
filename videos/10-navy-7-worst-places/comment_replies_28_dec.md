@@ -128,7 +128,7 @@ Sources: the radio station is Naval Communication Station Harold E. Holt at Exmo
 **17. The viewer whose brother became a Seabee, and whose dad was on the USS Dennis**
 
 ```
-Your brother wanted number six on our list, a carrier. The Navy read his papers and gave him number three, the Seabees. We're sorry about what it did to him later. And your dad was at Samar, where small ships like the Dennis went up against battleships, and then she pulled more than 400 men out of the water. What was his job on board?
+Your brother wanted number six on our list, a carrier. The Navy read his papers and gave him number three, the Seabees. We're sorry the war still took him, years later. And your dad was at Samar, where small ships like the Dennis stood up to battleships and cruisers, and then she pulled more than 400 men out of the water. What was his job on board?
 ```
 
 **18. The sailor of the Coral Sea, whose draft notice came the day he left**
