@@ -1,0 +1,62 @@
+# Video 10: eight replies to paste (28 December 2026, 05:34 UTC)
+
+Give each comment a heart too.
+
+**1. The viewer who thanks the wounded**
+
+```
+You're right, the wounded get forgotten. The official count is about 304,000, and half of them needed a hospital. That's why they're in this video too: one in three men on the river boats, and more than 3,300 corpsmen. Did someone in your family serve there?
+```
+
+**2. The viewer with the grandpa at the Panama Canal and the dad on the fiberglass boat**
+
+```
+Same war, two brothers: one got the Panama Canal, the other got the Battle of the Bulge. And your dad had already done his time as a fiberglass sailor when the draft board came for him! Good thing he had that lawyer. What kind of boat was he on?
+```
+
+**3. The viewer who met the tour guide on the battleship**
+
+```
+He asked to leave a battleship, and he got number two on our list! He was even wounded there, and he still says it was worth it. In the video we couldn't really explain why one in five river boat men asked for six more months. Did he tell you what made it worth it?
+```
+
+**4. The sailor of the battleship New Jersey, 1968 and 1969**
+
+```
+You're right, she deserves a video of her own! For now, there's real film of her crew from April 1968 in our new video. At 7:05 you see a young sailor with glasses and headphones. Do you recognize him? https://youtu.be/ORODUVaWhAM?t=424
+```
+
+**5. The corpsman of 1971 to 1975 (air wing and 3rd Marines)**
+
+```
+Thank you, Doc! By the time you got there, the air wing had moved to Japan and the 3rd Marines to Hawaii. Is that where they sent you, or did you still see Vietnam?
+```
+
+**6. The corpsman whose boss was Chief M**
+
+```
+"One of the best people I've ever known." We hope Chief M gets to read that! We just made a whole video about the chief: https://youtu.be/ORODUVaWhAM. What did yours do that you still remember?
+```
+
+**7. The Marine who respects the corpsmen**
+
+```
+You can hear it in the name you gave them: Doc. Do you remember what yours was called?
+```
+
+**8. The sailor of the repair ship**
+
+```
+AR-6, so you were on the Ajax! Somebody had to keep those boats running, and at Vung Tau that was you. Thank you for telling the whole story. Not many men do. What kind of boats did they bring you?
+```
+
+## Where the facts come from
+- Wounded: 303,644, of them 153,303 who needed a hospital (Department of Defense numbers, quoted by the Congressional Research Service and others). The viewer wrote 500,000, so the reply gives the official count without a lecture.
+- River boats and corpsmen: our own script, sources in `plan.md`.
+- The New Jersey's crew: our Video 11, reel 86204, April 1968, at 2:17, 2:37, 7:04 to 7:12, 8:49 and 8:58 (looked at in the finished file). The sailor with the glasses is at 7:05.
+- 1st Marine Aircraft Wing back in Iwakuni, Japan, in April 1971 (the base's own history). 3rd Marines to Kaneohe Bay, Hawaii, in 1971 (the regiment's own history, a Naval War College paper).
+- USS Ajax (AR-6): at Vung Tau for repair work, August to November 1971 (the Veterans Affairs ship list; her cruise book says she left for Vung Tau on 21 August).
+
+## What viewers ask for (for the next topic, when the owner says go)
+- "Need some stories about her in Nam": the battleship New Jersey, 1968 and 1969. Two of these eight write about her.
+- The corpsman again: three of the eight (two corpsmen and a Marine). Six corpsmen have written under this video so far.
