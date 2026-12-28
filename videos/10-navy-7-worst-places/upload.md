@@ -7,6 +7,7 @@
 - **Check, 26 December 2026, 21:17 UTC (24 hours):** about 1,400 views, 21 likes; channel at 24 subscribers (19 an hour earlier). The channel page shows it rounded and moves in steps, so the jump from 646 did not all happen in that hour. Already more than any other video of ours in its whole life.
 - **Check, 27 December 2026, 23:11 UTC (50 hours):** 33,000 views on the channel page (25,000 at 20:05 UTC, so about 2,600 an hour); channel at 76 subscribers. Video 11 is live now: it goes into this end screen, and the pinned comment gets an answer with the link.
 - **Studio, 28 December 2026, 05:28 UTC (2 days 8 hours):** 41K views, 173 likes, 69 comments (26.4K at 18:50 UTC the day before, so about 1,400 an hour through the night).
+- **Channel page, 28 December 2026, 07:21 UTC (2 days 10 hours):** 48,000 views (33,000 at 23:11 UTC, 41K in Studio at 05:28 UTC). The older Navy and Marine videos move with it: Video 7 from 816 to 947, Video 8 from 1,100 to 1,200 since 23:11 UTC. Channel from 76 to 104 subscribers in the same eight hours, about two for every 1,000 views.
 
 ## File
 - `Video10_7_Worst_Places_Navy_final.mp4`: 11:00, 1920×1080, 24 fps, sound about −14.6 LUFS.
