@@ -60,3 +60,32 @@ AR-6, so you were on the Ajax! Somebody had to keep those boats running, and at 
 ## What viewers ask for (for the next topic, when the owner says go)
 - "Need some stories about her in Nam": the battleship New Jersey, 1968 and 1969. Two of these eight write about her.
 - The corpsman again: three of the eight (two corpsmen and a Marine). Six corpsmen have written under this video so far.
+
+# Four more (28 December, 12:32 UTC)
+The filter shows only these four, so the eight above are answered.
+
+**9. The viewer of the flight deck, the Delta, Da Nang and Chu Lai** (the comment is cut off in the screenshot: click "Read more" before answering)
+
+```
+Flight deck, the Delta, Da Nang, Chu Lai. That's four of our seven places in one man, and you weren't even running from the draft! And UDT training could have been number eight. Which of them was the worst?
+```
+
+**10. The viewer whose dad was on the Independence, and who was sent to Iraq**
+
+```
+Your dad got the boilers of an aircraft carrier. And you joined the same Navy, and it sent you to the desert, with a gun that was built for ships! That would be high up on a modern list. How did you find out that you were going to Iraq?
+```
+
+**11. The corpsman who says OORAH**
+
+```
+A sailor who says OORAH! The Marines never really gave you back, did they? Thank you, Doc. Which unit were you with, and what years?
+```
+
+**12. The viewer from the bow catapults of the Abraham Lincoln**
+
+```
+Number six on our list, and you call it the most fun! We read that when a catapult officer left the ship, the crew shot his boots off the bow. Did you ever get to do that?
+```
+
+Sources: the gun in number 10 is C-RAM, the land version of the Navy's Phalanx; sailors served with it in Baghdad (Navy news of 2 August 2007, U.S. Army articles of 2009 and 2010). The boots: Navy news, "An unlikely boot shoot", and Military.com. The seventh corpsman has written now.
