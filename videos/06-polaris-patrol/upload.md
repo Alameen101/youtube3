@@ -23,7 +23,7 @@ Why: the video stands at 28 views while the other films about 1960s Navy and Mar
 
 **The picture:** a young sailor at the wheel of USS George Washington, November 1960, an officer behind him (reel 83408 at 8:19.3; the same scene is in the video at 1:00 and 3:54). Only light and tone were changed, so the tag may say "REAL FILM, 1960". Drawn by `edit/thumb6b.py` from `media/stills/helmsman_1960.png`.
 
-**Live since:** (note the time when the owner has changed it).
+**Live since: 28 December 2026, between 15:27 and 15:40 UTC, at 28 views.** Checked on the channel page: title right letter for letter, thumbnail is ours.
 
 ## File
 - `Polaris - video 6 (final).mp4`: 8:07, 1920×1080, 30 fps, sound about −14.7 LUFS (peak −1.8 dB).
