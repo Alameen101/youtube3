@@ -161,6 +161,10 @@ Well said! Four tours speak for themselves. Were you in the Navy too?
 Thank you! Which of the seven would have been the worst for you?
 ```
 
-**22. The Navy viewer who knew that the corpsman would be number one** (the screenshot cuts the comment off; waiting for the rest before writing)
+**22. The Navy viewer who knew that the corpsman would be number one** (written after reading the whole comment)
 
-Ready for number 22: in the Korean War, five enlisted sailors got the Medal of Honor, and all five were corpsmen with the Marines (Military Health System article on Francis Hammond, 22 September 2022; the Navy's own list for Korea, which also has two officers). "Most of the Navy's Medal of Honor recipients" is not right for all wars, so the reply uses Korea and does not correct the viewer.
+```
+You called it! In the Korean War, five enlisted sailors got the Medal of Honor, and all five were corpsmen. And you're right, SEALs and submariners had to ask for it. So where did "the needs of the Navy" put you?
+```
+
+Sources for number 22: in the Korean War, five enlisted sailors got the Medal of Honor, and all five were corpsmen with the Marines (Military Health System article on Francis Hammond, 22 September 2022; the Navy's own list for Korea, which also has two officers). "Most of the Navy's Medal of Honor recipients" is not right for all wars, so the reply uses Korea and does not correct the viewer. The viewer also thinks that the SEALs did not exist in their present form in Vietnam; the first two teams date from January 1962, but the reply leaves that out.
