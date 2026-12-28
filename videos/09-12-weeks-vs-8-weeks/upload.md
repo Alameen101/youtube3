@@ -16,7 +16,7 @@ Why: `research/STUDY_2026-12-26_our_ten_videos.md`, section 4. The video stood a
 
 The picture is one real moment of the 1969 San Diego film in the video (reel 330-DIMOC-23489DN, 8:54). Only light, colour and crop were changed, so the red tag may say "REAL FOOTAGE". Drawn by `edit/thumb9b.py`.
 
-**Live since:** (note the time when the owner has changed it). **Judge on 29 December, 20:00 UTC.** At the moment of the change it had 77 views and grew by about 2 a day.
+**Live since:** (note the time when the owner has changed it). On 28 December, 12:44 UTC, the old title and the old thumbnail were still live (94 views); both sent to the owner again. **Judge on 29 December, 20:00 UTC.** At the moment of the change it had 77 views and grew by about 2 a day.
 
 ## File
 - `Video9_12_Weeks_vs_8_Weeks_final.mp4`: 11:13, 1920×1080, 24 fps, sound about −14.6 LUFS (peak −1.8 dB).

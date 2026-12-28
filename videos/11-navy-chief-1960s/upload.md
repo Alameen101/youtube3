@@ -5,6 +5,7 @@
 - **Studio, 28 December 2026, 05:28 UTC (6 hours 28 minutes):** 732 views, 7 likes, 0 comments (so the pinned comment was not posted yet), first of ten by views, click-through 3.4%, average view duration 3:06 (29%). Channel at 98 subscribers (76 at 23:11 UTC). Video 10 at its first Insights reading (31 hours): 4.9% and about 4:30. Both numbers of Video 11 are lower, but early and still incomplete. Asked for: the Insights page of Video 11 in the evening. If many people see it and the clicks stay under about 3.5%, make a stronger thumbnail.
 - **Channel page, 28 December 2026, 07:21 UTC (8 hours 21 minutes):** 1,100 views (732 at 05:28 UTC), so about 200 an hour now and about 113 an hour before. Channel at 104 subscribers. Still climbing: no change.
 - **Channel page, 28 December 2026, 12:33 UTC (13 and a half hours):** 2,100 views, 11 likes: about 190 an hour since the last reading, steady. Video 10 at 55,000 and 203 likes, channel at 107 subscribers.
+- **Owner's content list, 28 December 2026, 12:44 UTC (13 h 44 min):** 2,201 views, 1 comment; Video 10 at 55,472 and 89 comments; all eleven videos together 60,673.
 - To compare: Video 10 had 10 views after 7 hours and 641 after 23 hours. No change to title or thumbnail before the check after 48 hours (29 December, 23:00 UTC).
 
 ## File

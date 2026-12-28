@@ -4,6 +4,27 @@
 - **Live: https://youtu.be/B9Iq4CH2Ua4** (published 15 December 2026, evening).
 - 16 Dec, about 13 hours after publishing (public channel page): 2 views.
 
+## NEW title and thumbnail (28 December 2026)
+Why: the video stands at 28 views while the other films about 1960s Navy and Marine life climb (since 25 December: Video 7 +837, Video 8 +678, Video 6 +17). It is about 1960s sailors too, but its title says "Cold War Polaris Patrol".
+
+1. YouTube Studio → Content → Video 6 → Details.
+2. Title, paste: **Why Sailors Couldn't Call Home From a 1960s Navy Submarine (Real Footage)** (73 characters)
+3. Thumbnail, upload: **`thumbnail/thumbnail_video6_NEW_USE_THIS.jpg`** ("DON'T BE FOUND"). No Test & compare.
+4. Save. Everything else stays as it is.
+
+**Is the title true to the video?** Yes. The opening asks how it was to live there "with no way to call home", and part 4 (from 3:52) gives the reason: any signal could give away the position. "Don't be found" is the rule in the same part, word for word.
+
+**How it was tested**
+- Small channels (up to 6,000 subscribers, 4 to 62 days old) in our saved data: titles with "Cold War" have a middle of 77 views and none over 1,000 (4 videos on 4 channels, very few); titles with the 1960s 1,206 and 52% (264 videos on 78 channels).
+- "66 days" was left out on purpose: submarine titles with a number of days have a middle of 114 views (7 videos), the others 918 (26 videos).
+- Compared with the 20 most similar real titles (two data sets): the old title is better than 1% of all titles, the new one better than 66% and 82%. This test is weak (rank correlation 0.10 to 0.14), so it is a hint, not a forecast.
+- YouTube search for the new title: nobody uses it; the neighbours are our own Video 11 and lists about 1960s Navy sailors with 21,000 to 126,000 views.
+- Submarine films are not an easy subject for small channels. Nothing is lost at 28 views, but nobody should expect a second Video 10 from it.
+
+**The picture:** a young sailor at the wheel of USS George Washington, November 1960, an officer behind him (reel 83408 at 8:19.3; the same scene is in the video at 1:00 and 3:54). Only light and tone were changed, so the tag may say "REAL FILM, 1960". Drawn by `edit/thumb6b.py` from `media/stills/helmsman_1960.png`.
+
+**Live since:** (note the time when the owner has changed it).
+
 ## File
 - `Polaris - video 6 (final).mp4`: 8:07, 1920×1080, 30 fps, sound about −14.7 LUFS (peak −1.8 dB).
 - Subtitles: `subtitles.en.srt` (120 captions, timed to the final edit). Chapters: `chapters.txt`.
