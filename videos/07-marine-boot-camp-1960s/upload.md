@@ -96,6 +96,7 @@ Between day 3 and day 5 it went from 12 to 142 views, then stopped. 1 comment.
 
 ## Comments
 - **26 December 2026.** A viewer who went through boot camp in the autumn of 1965 ("3 months") writes that it was stressful and was supposed to be: the best preparation there was for real combat. The Marine Corps cut boot camp from 12 weeks to 8 on 1 September 1965 (official chronology, see the plan of Video 9), so this viewer may have been one of the last to get the full three months. A reply was written for the owner: it asks Parris Island or San Diego, and links to Video 9.
+- **28 December 2026.** A Marine who went to Parris Island in July 1964, would never have quit, and was on the way to Vietnam a year later. Reply for the owner: "Parris Island in July: the heat, the sand fleas, and you weren't even allowed to swat them! And you never thought of quitting. You got the full twelve weeks, and a year later it was Vietnam. Do you still remember your drill instructor's name?" Twelve weeks: boot camp was cut to eight on 1 September 1965 (plan of Video 9). Sand fleas that recruits were not allowed to kill: memories of Marines from 1956 and 1960.
 
 ## Checks
 - **26 December 2026, 03:23 UTC (8.8 days):** 362 views, 6 likes. It stood at 147 to 151 until the evening of 24 December, when the new title went live; then 162, 197 and 362 (about 25 an hour in the last seven hours). The title may have helped; one video proves nothing.
