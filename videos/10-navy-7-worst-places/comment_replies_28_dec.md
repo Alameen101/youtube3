@@ -58,16 +58,17 @@ AR-6, so you were on the Ajax! Somebody had to keep those boats running, and at 
 - USS Ajax (AR-6): at Vung Tau for repair work, August to November 1971 (the Veterans Affairs ship list; her cruise book says she left for Vung Tau on 21 August).
 
 ## What viewers ask for (for the next topic, when the owner says go)
+- **The best story so far (viewer 9, no name):** joined in January 1962, flight deck of the Hancock, then underwater demolition training, four tours: the river boats in the Delta, Da Nang, a month at the fuel line at Chu Lai. Got the Combat Action Ribbon. Years later, at the Wall in Washington, an Army veteran asked if he had served in Vietnam. Four times, with the Navy. The answer: that can't be, you were 50 miles offshore. He bit his tongue and said: "Yep, I guess so!" It could open a video about the sailors who fought on land (as a viewer's story, without the name; the pinned comment under Video 10 says that some answers will be in a coming video).
 - "Need some stories about her in Nam": the battleship New Jersey, 1968 and 1969. Two of these eight write about her.
 - The corpsman again: three of the eight (two corpsmen and a Marine). Six corpsmen have written under this video so far.
 
 # Four more (28 December, 12:32 UTC)
 The filter shows only these four, so the eight above are answered.
 
-**9. The viewer of the flight deck, the Delta, Da Nang and Chu Lai** (the comment is cut off in the screenshot: click "Read more" before answering)
+**9. The viewer of the flight deck, the Delta, Da Nang and Chu Lai** (new reply, after reading the whole comment)
 
 ```
-Flight deck, the Delta, Da Nang, Chu Lai. That's four of our seven places in one man, and you weren't even running from the draft! And UDT training could have been number eight. Which of them was the worst?
+Fifty miles offshore? You were on the rivers in the Delta, in Da Nang, and outside the wire at Chu Lai! "Yep, I guess so" may be the best line anyone has written under this video. Stories like yours are why we made it. What did you really want to say to him?
 ```
 
 **10. The viewer whose dad was on the Independence, and who was sent to Iraq**
