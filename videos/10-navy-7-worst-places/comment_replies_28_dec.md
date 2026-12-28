@@ -137,8 +137,12 @@ Your brother wanted number six on our list, a carrier. The Navy read his papers 
 The same day! The Army missed you by a few hours, and you got a carrier, our number six. In 1965 the Coral Sea was gone for almost eleven months. How long was your longest cruise?
 ```
 
-**19. The sailor of a replenishment ship on Yankee Station** (the screenshot cuts the comment off; waiting for the rest before writing)
+**19. The sailor of a replenishment ship on Yankee Station, 1970 to 1972** (written after reading the whole comment; the heart is already there)
 
-Sources: USS Dennis (DE-405) in Taffy 3 at the Battle off Samar, 25 October 1944, 434 survivors of the St. Lo taken on board (Navy Memorial, the Navy's ship history). The Navy looked for men with building experience for the Seabees (Navy's Seabee history; Proceedings, August 1967). Coral Sea: 7 December 1964 to 1 November 1965 (the Navy's list of carrier deployments; other places count 329 or 331 days, so the reply says "almost eleven months").
+```
+No fuel, no flights! The flight deck is number six on our list, and it couldn't run for long without ships like yours. And you did it side by side, less than 200 feet from the Kitty Hawk, with both ships moving. What was your ship called?
+```
+
+Sources: USS Dennis (DE-405) in Taffy 3 at the Battle off Samar, 25 October 1944, 434 survivors of the St. Lo taken on board (Navy Memorial, the Navy's ship history). The Navy looked for men with building experience for the Seabees (Navy's Seabee history; Proceedings, August 1967). Coral Sea: 7 December 1964 to 1 November 1965 (the Navy's list of carrier deployments; other places count 329 or 331 days, so the reply says "almost eleven months"). Refuelling side by side: about 170 feet between the Kitty Hawk and her oiler (Stars and Stripes), 160 to 180 feet for large ships (Navy training sheets, U.S. Naval Institute blog). Kitty Hawk off Vietnam: November 1970 to July 1971 and February to November 1972.
 
 For the next topic: "they looked at his papers" is a good small story. He joined for a carrier, had been an electrician, and was sent to the Seabees.
