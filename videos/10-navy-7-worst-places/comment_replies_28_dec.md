@@ -168,3 +168,13 @@ You called it! In the Korean War, five enlisted sailors got the Medal of Honor, 
 ```
 
 Sources for number 22: in the Korean War, five enlisted sailors got the Medal of Honor, and all five were corpsmen with the Marines (Military Health System article on Francis Hammond, 22 September 2022; the Navy's own list for Korea, which also has two officers). "Most of the Navy's Medal of Honor recipients" is not right for all wars, so the reply uses Korea and does not correct the viewer. The viewer also thinks that the SEALs did not exist in their present form in Vietnam; the first two teams date from January 1962, but the reply leaves that out.
+
+# One more (28 December, evening)
+
+**23. The viewer whose dad became a Seabee and almost never talked about Vietnam**
+
+```
+We're sorry for your loss. The Seabees are number three on our list, and your dad wasn't the only one who never talked about it. Here's something that may help: the Seabee Museum has the battalions' own books from Vietnam online. They're like yearbooks, so his picture may be in one. Do you know which battalion he was in?
+```
+
+Sources: U.S. Navy Seabee Museum, "Post-WWII cruisebooks" (only the books made before 1978 are online, sorted by battalion number), and its page "Looking for historic information on a Seabee". Cruise books are made like yearbooks, with portraits of the crew (Navy news, "A crew's book"). If the viewer answers with a battalion number, the museum's list of Vietnam deployments shows where it was.
