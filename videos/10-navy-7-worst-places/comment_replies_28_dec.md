@@ -106,3 +106,19 @@ Maybe, but the Coast Guard could send you to the ice as well! In the 1960s the N
 ```
 
 Sources: Coast Guard, "Polar icebreaking: the short history of a big mission" (mycg.uscg.mil), and U.S. Naval Institute, Naval History, June 2024, "The Coast Guard's Ice Mission": Coast Guard icebreakers went to Antarctica from 1955; the Navy gave up its icebreakers from 1965 on, the Glacier on 30 June 1966. The Navy had helicopter squadrons with "Special" in the name (HCS-4 and HCS-5, from 1988 and 1989); the viewer may mean one of these, so the reply does not name one.
+
+# Two more (28 December, 16:37 UTC)
+
+**15. The viewer whose father got Rota and Perth**
+
+```
+Spain, and then Australia! We made a list of the seven worst places, and your father found the two best. No wonder he signed up again. Was he right in Perth, or at the Navy's big radio station up north, almost 800 miles away by road?
+```
+
+**16. The viewer whose cousin fixed aircraft in Vietnam and died of leukemia**
+
+```
+We're sorry you lost him. He went to Vietnam to fix aircraft, and he earned a ribbon that was only for people who had been in a fight. The VA does link one kind of leukemia, chronic B-cell, to Agent Orange, so his family may be able to get help. Do you know which base he was on?
+```
+
+Sources: the radio station is Naval Communication Station Harold E. Holt at Exmouth, North West Cape, commissioned on 16 September 1967; the Shire of Exmouth and the state heritage register say 1,270 km (789 miles) from Perth. The ribbon is the Combat Action Ribbon, made on 17 February 1969: the person had to take part in a fight under enemy fire, being shot at was not enough (Marine Corps messages on the rules, Navy awards manual). Leukemia: the Veterans Affairs page on chronic B-cell leukemias and Agent Orange; a surviving husband or wife, dependent children and dependent parents may get benefits.
