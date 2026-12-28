@@ -2,6 +2,7 @@
 
 - **Live: https://youtu.be/ORODUVaWhAM** (published 27 December 2026, 23:00:11 UTC, two days and an hour and a half after Video 10).
 - **Checked at 23:11 UTC:** right title, right thumbnail ("HE RAN THE SHIP"), 10:48 long (so it is the corrected file), description the same as below, letter for letter. 2 views, channel at 76 subscribers. Video 10 at 33,000 on the same page (25,000 three hours earlier).
+- **Studio, 28 December 2026, 05:28 UTC (6 hours 28 minutes):** 732 views, 7 likes, 0 comments (so the pinned comment was not posted yet), first of ten by views, click-through 3.4%, average view duration 3:06 (29%). Channel at 98 subscribers (76 at 23:11 UTC). Video 10 at its first Insights reading (31 hours): 4.9% and about 4:30. Both numbers of Video 11 are lower, but early and still incomplete. Asked for: the Insights page of Video 11 in the evening. If many people see it and the clicks stay under about 3.5%, make a stronger thumbnail.
 - To compare: Video 10 had 10 views after 7 hours and 641 after 23 hours. No change to title or thumbnail before the check after 48 hours (29 December, 23:00 UTC).
 
 ## File
