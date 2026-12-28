@@ -50,9 +50,11 @@ military history, Cold War, Cold War history, World War II, WW2 history, Second 
 
 - "S&S" in bold white letters on dark navy, with a thin red line across the bottom.
 
-## Video watermark (Customization → Branding, optional)
+## Video watermark (Customization → Profile)
 
-- A small "S&S" mark, shown for the whole video.
+- **File: `channel/watermark_subscribe.png`** ("S&S" with a red SUBSCRIBE bar, 600×600, drawn by `channel/watermark.py`). Sent to the owner on 28 December 2026.
+- Studio on a computer → Customization → Profile → Video watermark → Change → choose the file → display time **Entire video** → Publish. It is one setting for the channel, so it shows on all videos.
+- On a computer viewers can subscribe with it; on a phone it only shows (landscape view, not clickable). Source: YouTube Help, "Manage your channel branding". The result is in Analytics under "Subscription source".
 
 ## Playlists (create empty now)
 

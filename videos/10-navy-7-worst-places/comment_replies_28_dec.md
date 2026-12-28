@@ -90,3 +90,19 @@ Number six on our list, and you call it the most fun! We read that when a catapu
 ```
 
 Sources: the gun in number 10 is C-RAM, the land version of the Navy's Phalanx; sailors served with it in Baghdad (Navy news of 2 August 2007, U.S. Army articles of 2009 and 2010). The boots: Navy news, "An unlikely boot shoot", and Military.com. The seventh corpsman has written now.
+
+# Two more (28 December, 15:26 UTC)
+
+**13. The viewer from the carriers, a special helicopter squadron and Antarctica**
+
+```
+Carriers and Antarctica: that's number six and number seven on our list, both in one career! And a special helicopter squadron on top, which we left out. The coldest place in the video went down to 123 below zero. How cold did it get for you down there?
+```
+
+**14. The viewer who would have chosen the Coast Guard** (not the same answer as number 7 of 27 December, which was about Da Nang)
+
+```
+Maybe, but the Coast Guard could send you to the ice as well! In the 1960s the Navy handed over all its icebreakers to the Coast Guard, and they went to Antarctica, our number seven. Where would you have wanted them to send you?
+```
+
+Sources: Coast Guard, "Polar icebreaking: the short history of a big mission" (mycg.uscg.mil), and U.S. Naval Institute, Naval History, June 2024, "The Coast Guard's Ice Mission": Coast Guard icebreakers went to Antarctica from 1955; the Navy gave up its icebreakers from 1965 on, the Glacier on 30 June 1966. The Navy had helicopter squadrons with "Special" in the name (HCS-4 and HCS-5, from 1988 and 1989); the viewer may mean one of these, so the reply does not name one.
