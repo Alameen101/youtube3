@@ -146,3 +146,9 @@ No fuel, no flights! The flight deck is number six on our list, and it couldn't 
 Sources: USS Dennis (DE-405) in Taffy 3 at the Battle off Samar, 25 October 1944, 434 survivors of the St. Lo taken on board (Navy Memorial, the Navy's ship history). The Navy looked for men with building experience for the Seabees (Navy's Seabee history; Proceedings, August 1967). Coral Sea: 7 December 1964 to 1 November 1965 (the Navy's list of carrier deployments; other places count 329 or 331 days, so the reply says "almost eleven months"). Refuelling side by side: about 170 feet between the Kitty Hawk and her oiler (Stars and Stripes), 160 to 180 feet for large ships (Navy training sheets, U.S. Naval Institute blog). Kitty Hawk off Vietnam: November 1970 to July 1971 and February to November 1972.
 
 For the next topic: "they looked at his papers" is a good small story. He joined for a carrier, had been an electrician, and was sent to the Seabees.
+
+**20. The viewer who stood up for the sailor with four tours** (28 December, 17:57 UTC; a viewer answering viewer 9, so it stays very short; heart first)
+
+```
+Well said! Four tours speak for themselves. Were you in the Navy too?
+```
