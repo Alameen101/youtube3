@@ -12,6 +12,11 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - **The end screen leads to the video that is closest in subject.** Videos 7 and 8 lead to Video 6, another subject: about 1,200 views brought it 5.
 - **Open with one man and one decision that goes wrong** (Max in Video 10), not with a document. To be checked with the retention graph.
 
+**Changed 29 December 2026 after the study of our viewers and of what brings subscribers** (`research/STUDY_2026-12-29_viewers_and_subscribers.md`):
+- **Subscribers are the goal now** (1,000 before 1 February 2027, when YouTube doubles the watch hours for new channels to 8,000). We get 1.7 per 1,000 views; channels where the viewer sees **himself** (his words, his habits, what only he knows) get 4 to 5. A ship, a base or one man's story brings views, but few subscribers. Take turns: one video for views, one about the viewer himself.
+- **Every video gives the viewer something to wait for** (a countdown, a score, a question answered at the end) and says so in the first 30 seconds. Video 10 had it and held over 40%, Video 11 did not and held 29%.
+- **The subscribe line is about them:** "If you know these answers, this channel is about you."
+
 ## What the evidence says (YouTube public search and channel pages, 15–16 December)
 - The biggest recent hits in this niche are about **how ordinary servicemen lived and survived** inside the machines, not about the machines:
   - "How Submarine Sailors Sleep, Eat, and Survive for Months Underwater": 4.0M in 10 months
@@ -34,6 +39,8 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - **Weak:** first night, first 24 hours, comparing all branches, "how difficult was…".
 - Give the lane three videos before judging it.
 - **Update 25 December 2026** (`research/REPORT_2026-12-25_video10_topic.md`): Video 8 (1960s Navy) went from 349 to 497 views overnight, Video 9 (boot camp) stayed at 67. So the 1960s Navy man is back on the list as a viewer. But a plain "life on a Navy ship" video is weak now on small channels (3% passed 10,000 views in the last 15 days). What works is **ranking ships, bases and places** (50% in 35 days, half of the hits from one channel), and the subject climbing fastest is **the 1960s draft**. Video 10 joins the three. The owner agreed on 25 December.
+
+- **Update 29 December 2026** (`research/REPORT_2026-12-29_video12_topic.md`): "real or fake veteran" is the strongest theme on small channels now. After a channel's first hit, 57% of these videos passed 10,000 views (7 videos, channels up to 2,000 subscribers), against 21% of all videos, 26% of the "best and worst places" lists and 30% of training videos. Video 12 is the test.
 
 ## 2. Title
 **Every title ends with "(Real Footage)"** and names a decade or the war. The title says what was at stake for the men. Search the exact wording before use.
@@ -74,15 +81,17 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 
 ## 6. What makes viewers write (new, 27 December 2026)
 
-From `research/STUDY_2026-12-27_comments.md` (13 people who wrote; a clue, not a proof). They do not write about the video. They write "I was there too".
+From `research/STUDY_2026-12-27_comments.md` and, with 55 people, `research/STUDY_2026-12-29_viewers_and_subscribers.md`. They do not write about the video. They write "I was there too": 48 of 55 told us their own or their family's story.
 
 1. **Doors:** six or seven parts, each about one job, ship or place, called by its real name. Everybody looks for their own.
 2. **One man, one choice** that the viewer also had to make, at the start.
 3. **One question with a fact as the answer** (which ship, what year, who was your chief), the same in the voice and in the pinned comment. No opinions: "What would you put at number one?" got no answer.
 4. **Their words:** tin can, gun line, dream sheet. Checked first.
 5. **One thing left open** for them to fill in.
-6. **"Or your dad?"** every time.
-7. **Two or three viewers' comments in the next video**, without names.
+6. **"Or your dad?"** every time, better still "ask him tonight". Eight of 55 wrote about their family.
+7. **Two or three viewers' comments in the next video**, without names. That is a reason to come back.
+8. **The biggest group writes about the last number.** Under Video 10 that was the corpsman (12 people). Put the door with the most men, or one for everybody, at the end.
+9. **Answer every comment**, each answer different, with one question that has a fact as the answer.
 
 This is for the inside of the video. Title and thumbnail are still chosen for clicks: "you", a job or a place in a title did not win on channels that tried both. Measure: people who write per 1,000 views (Video 10: 1.0 at 9,216 views).
 
