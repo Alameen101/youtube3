@@ -8,14 +8,14 @@ The owner asked: what have the comments and the numbers shown us, what makes peo
 
 | | |
 |---|---|
-| Subscribers | 146 (29 December, 05:28 UTC); 98 a day earlier, so **48 in 24 hours** |
-| Views on the channel page | about 87,400, of which Video 10 has about 78,000 |
+| Subscribers | 151 (29 December, 05:55 UTC); 98 a day earlier, so **53 in one day** |
+| Views on the channel page | about 87,600, of which Video 10 has about 78,000 |
 | Subscribers per 1,000 views | **1.7** |
 | Watch hours | about 2,900 (my estimate from the Studio screenshots; the Earn tab shows them two to three days late) |
 
 **The date that matters: 1 February 2027.** YouTube says: "Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days" ([YouTube's own post](https://support.google.com/youtube/thread/451804019/updates-to-the-youtube-partner-program-new-earning-opportunities-changes-to-eligibility?hl=en)). Until then it is 4,000 hours and 1,000 subscribers ([YouTube Help](https://support.google.com/youtube/answer/13429240)). The first level (500 subscribers, 3 uploads in 90 days, 3,000 hours) stays as it is.
 
-The 4,000 hours should come by themselves while Video 10 runs. **The subscribers are what is missing:** 854 in 34 days, about 25 a day. The last day brought 48, mostly from Video 10, and Video 10 will slow down one day. At 1.7 per 1,000 views, 854 subscribers take about 500,000 views. At 4 per 1,000 they take about 215,000.
+The 4,000 hours should come by themselves while Video 10 runs. **The subscribers are what is missing:** 849 in 34 days, about 25 a day. The last day brought 53, mostly from Video 10, and Video 10 will slow down one day. At 1.7 per 1,000 views, 849 subscribers take about 500,000 views. At 4 per 1,000 they take about 210,000.
 
 ## 2. What makes them write
 
