@@ -20,6 +20,7 @@
   - **Decision: no change to title or thumbnail.** The rule for the second thumbnail (clicks under about 3.5%, or under about 100 views an hour) is far from met.
   - The channel page showed 5.9K five minutes later: it lags, as before.
   - Weaker than Video 10: new subscribers (7 against 25). Its line is only "And if you're new here, subscribe", without a reason (see `channel/VIDEO_FORMULA.md`, section 4).
+- **Channel page, 29 December 2026, 09:42 UTC (34 h 42 min):** 7,600 views, 39 likes; the owner's content list of about 06:20 UTC shows 6,500 and 5 comments (that list lags). Video 10 had 10,947 at 35 hours. No change to title or thumbnail.
 
 ## File
 - `Video11_CORRECTED_upload_this_one.mp4`: 10:48, 1920×1080, 24 fps, 296 MB, sound −14.8 LUFS. Not the earlier file of 10:51.

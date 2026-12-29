@@ -34,7 +34,18 @@ An E7, so your father was a chief! Our newest video is about men like him. And A
 
 Sources: Kagnew Station in Asmara, with a Navy communications station since June 1961, about 7,600 feet above the sea, families on the base and in the city (https://www.kagnewstation.com/history/chapter4/index.html, https://en.wikipedia.org/wiki/Kagnew_Station).
 
+**5. The viewer who lists six units that we left out** (EOD, UDT, SEALs, Beach Jumpers, Seawolves, Black Ponies; seen about 09:40 UTC)
+
+```
+You got us: six names, and not one of them is in the video! Two of them belong right next to our number two. When the river boats got into a fight, the help often came from above: the Seawolves, in old Hueys passed down from the Army, and later the Black Ponies. Was one of the six yours?
+```
+
+Sources: the Seawolves gave close fire support to the river boats (Navy history office, https://history.navy.mil/our-collections/art/exhibits/conflicts-and-operations/the-vietnam-experience/ready-willing-and-able.html; https://en.wikipedia.org/wiki/HA(L)-3). The Army gave them its older UH-1B Hueys (Proceedings, October 2018, https://www.usni.org/magazines/proceedings/2018/october/fly-fight-fight-win; Smithsonian Air & Space, https://www.smithsonianmag.com/air-space-magazine/seawolves-180958446/). The Black Ponies came in 1969 with OV-10 Broncos, for the river boats and the SEALs (Proceedings, April 1988, https://www.usni.org/magazines/proceedings/1988/april/black-ponies; https://en.wikipedia.org/wiki/VAL-4).
+
+Not in the reply: the viewer wrote HAL-4. The Vietnam squadron was number 3; number 4 (Red Wolves) began in 1976 and kept its traditions. So the reply uses only the name. Also not in the reply: "you had to volunteer for those", because the video itself says that most of the men in Antarctica had volunteered too.
+
 ## What viewers ask for
 - The corpsman, once more: the eighth under this video. This one was never sent overseas and still writes to thank the ones who were.
 - **The good places.** Another viewer writes about the best place the family was ever stationed (Asmara). It is not the first one: a base with coconut crabs, Rota and Perth came before. A video for later, not right after this list.
 - **The man at the other end of the ship's guns**, with a radio on the shore. We told only the ship's side.
+- **The units we left out.** The Seawolves, volunteers in old Army Hueys who came when the river boats were in trouble, could carry a video of their own. An idea to test like every other topic, nothing decided.
