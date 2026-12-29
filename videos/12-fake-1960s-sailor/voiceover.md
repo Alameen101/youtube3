@@ -1,6 +1,6 @@
 # Video 12 voiceover: 9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)
 
-Total: 1,560 words. About 11 minutes finished, with a short pause after every question. Under 12.
+Total: 1,603 words. About 11.5 minutes finished, with a short pause after every question. Under 12.
 
 Record each part as its own audio file: `01.mp3` to `06.mp3`. Copy only the text inside each grey box.
 
@@ -21,7 +21,7 @@ Words to listen for. If one comes out wrong, type the spelling in brackets inste
 - **Da Nang** (Dah Nang)
 
 ## 01: Two cups
-Save as **01.mp3** · 228 words · about 1.6 minutes
+Save as **01.mp3** · 272 words · about 1.9 minutes
 
 ```
 Picture two old sailors at a diner counter.
@@ -30,9 +30,11 @@ Same Navy cap. Same years, 1964 to 1968. Both of them take their coffee black.
 
 But one of them was never in the Navy.
 
-You get nine questions to find him. No phone. And both of them left their papers at home. The man who's lying pays for the coffee.
+You get nine questions to find him. No phone, and no papers. By question eight, you'll be sure that you've got him. But wait for question nine. That one isn't in any book.
 
-Keep your own score, too. By question eight, you'll be sure that you've got him. But wait for question nine. That one isn't in any book.
+So keep your own score. The man who's lying pays for the coffee.
+
+Your cup is on us. But most people drink up, and walk out without a word. We're looking for a thousand who stay. By the end of January. So if you served, or you love someone who did, have a seat. Hit subscribe. It's quicker than a sip of coffee.
 
 Question one. What ship were you on?
 
@@ -50,7 +52,7 @@ One more thing. There was already a mistake in one of those two answers. If you 
 ```
 
 ## 02: The trap
-Save as **02.mp3** · 237 words · about 1.6 minutes
+Save as **02.mp3** · 236 words · about 1.6 minutes
 
 ```
 Question two. What was your rank?
@@ -65,7 +67,7 @@ In the Navy, an officer has a rank. A sailor has a rate. And if a man tells you 
 
 So what's a B T three? This is one. The National Archives still has his name. Richard Anderson, on the carrier Intrepid, in 1965. He's cutting in burners on one of her boilers. B T was a boilerman. Three meant petty officer, third class.
 
-We weren't there. You were. So if you know these answers, this channel is about you. Subscribe. And if we get one wrong, tell us.
+We weren't there. You were. So if you know these answers, this channel is about you. And if we get one wrong, tell us.
 
 Question three. Eight bells. What time is it?
 

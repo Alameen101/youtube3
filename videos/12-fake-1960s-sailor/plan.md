@@ -6,11 +6,11 @@ Research: `research/REPORT_2026-12-29_video12_topic.md` (topic, title test) and 
 - **The idea:** two old sailors at a diner counter. One was never in the Navy. Nine questions, and the man who's lying pays for the coffee. The viewer plays along and keeps his own score.
 - **The turn:** the fake is the man on the **left**, the one with the perfect answers. Three of them come from the future: CVN (1975), operations specialist (early 1970s), nine digits (1972). The real one, on the **right**, forgot his own number and still believes the story about the thirteen colonies, but he knows at once who slept above him.
 - **Fair play:** the clues are there from the first answer. The voice says early that there was already a mistake, so nobody has to correct us in the comments.
-- **Something to wait for (0:30):** "By question eight, you'll be sure that you've got him. But wait for question nine."
+- **Something to wait for (about 0:20):** "By question eight, you'll be sure that you've got him. But wait for question nine."
 - **Doors:** carriers, tin cans, Seabees and corpsmen without a ship, boilermen, watch standers, sweepers and cooks, new men, radarmen, river boats. The last question is for everybody.
-- **Hardest part, in the middle (about 6:40):** the man who climbs into the hatch and pulls the lid shut over his own head.
-- **Comment question:** early (about 1:00) "Your ship, her number, and your years"; at the end "Who had the rack above yours? And how many did you get, out of nine?" The pinned comment asks the same.
-- **Subscribe line:** about 2:25 and again as one of the last lines: "If you know these answers, this channel is about you."
+- **Hardest part, in the middle (about 7:00):** the man who climbs into the hatch and pulls the lid shut over his own head.
+- **Comment question:** early (about 1:15) "Your ship, her number, and your years"; at the end "Who had the rack above yours? And how many did you get, out of nine?" The pinned comment asks the same.
+- **Subscribe ask (the owner's method, 29 December 2026):** right after the hook, 0:32 to 0:52, inside the story: the viewer gets his own cup, most people walk out without a word, we're looking for a thousand who stay by the end of January. One short ask again at the very end. The one at 2:25 is gone. If part 02 was recorded with the word "Subscribe" in it, cut that word out. The ask stands alone, so it can be moved behind question one, or cut out after January.
 - **End screen:** Video 10 (7 Worst Places the Navy Sent You).
 - **Two viewers in the video, without names:** the man with three bird farms and one tender (Video 8), and the man at the Wall (Video 10).
 - **Thumbnail:** two old men side by side at a diner counter, same Navy cap, one of them looks at us. ONE IS A FAKE, the word FAKE in yellow. A ChatGPT picture is allowed here (thumbnail only), so no "REAL FOOTAGE" label on it.
@@ -26,7 +26,7 @@ Research: `research/REPORT_2026-12-29_video12_topic.md` (topic, title test) and 
 
 - **Film:** all reels below have never been shown, or only other seconds of them. Run `python3 channel/used_film.py REEL FROM-TO` before the edit.
 - **Shape:** a quiz with two men and a verdict. Not a countdown (Video 10), not "what the chief owned" (Video 11).
-- **New tricks:** the counter from above with two cups; the cup of the man who speaks lights up; the coffee goes down with every question; the diner check with nine lines, filled in by hand in blue pen; the check slides to the man who pays; thirteen buttons that appear one by one; empty film leader where the fake has no memory; the empty deck in silence; Tommy's five dollars at the end.
+- **New tricks:** the counter from above with two cups; the cup of the man who speaks lights up; the coffee goes down with every question; the diner check with nine lines, filled in by hand in blue pen; a third cup that slides up to the viewer (his own seat at the counter); the goal, written by hand on the check: "1,000 subscribers by January 31"; the check slides to the man who pays; thirteen buttons that appear one by one; empty film leader where the fake has no memory; the empty deck in silence; Tommy's five dollars at the end.
 - **New lettering:** handwriting in blue pen and the printed type of a diner check. No typewriter, no stencil, no wax pencil, no yellow plates, no black boxes.
 - **New sounds:** coffee poured, a spoon in a cup, a pen on paper, the bell on a diner door, a cash register once, at the verdict. All made or real, no YouTube music.
 
@@ -39,6 +39,7 @@ Research: `research/REPORT_2026-12-29_video12_topic.md` (topic, title test) and 
 | The Enterprise was CVA(N)-65 and became CVN-65 on 30 June 1975 | [Wikipedia](https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)); [Navy history, list of carriers](https://history.navy.mil/research/histories/naval-aviation-history/attack-carriers.html) (search); the archive's own film title of April 1962: "USS ENTERPRISE (CVAN-65)" (83452) |
 | More than four thousand men on board | 4,600: [Navy ship history](https://history.navy.mil/research/histories/ship-histories/danfs/e/enterprise-cvan-65-viii-1961-1965.html) (search); [Wikipedia](https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)). The report's "almost five thousand" was wrong for the 1960s |
 | Tin can = destroyer, bird farm = aircraft carrier | [Navy slang list of hazegray.org](https://www.hazegray.org/faq/slang1.htm); [list of the Navy's nuclear sailors](https://www.nukeworker.com/forum/index.php?topic=26145.0); tin can also in the [San Diego Reader, 7 October 1976](https://www.sdreader.com/news/1976/oct/07/feature-1976-san-diego-guide-navy-slang/) (search) |
+| "Most people drink up, and walk out without a word" | Our own numbers: 165 subscribers for about 95,000 views (29 December 2026), so fewer than two in a thousand |
 | "Nope. Three bird farms here, and one tender." | A viewer under Video 8, word for word ("Nope, 3 Bird Farms here ! And one Tender !") |
 | Officers have a rank, sailors have a rate; no sergeants in the Navy | [Naval History, April 2017](https://www.usni.org/magazines/naval-history/2017/april/bluejackets-manual-ranks-rates-and-ratings); [Navy historian on DVIDS](https://www.dvidshub.net/news/357929/history-navy-rank-rate-enlisted-personnel) (search) |
 | Operations specialist: early seventies; before that radarman | [Wikipedia: October 1972](https://en.wikipedia.org/wiki/Radarman); [NavyWeek: 1972](https://www.navyweek.org/navy-ratings/operations-specialist/). Other pages say 1971, so the voice says "early seventies" |
@@ -68,7 +69,7 @@ National Archives numbers. Seen = checked on the film today. The others are from
 
 | Part | Film |
 |---|---|
-| 1 | Enterprise, crew along the flight deck: 83455 (14 April 1962), 83458, 83505 (planes take off). Tin can: 83612 (USS Miller, DD-535, April 1962, water over the bow). Bird farms: 83451 (the big fleet review of April 1962). Coffee on a ship: 83018 and 83019 (USS Skate, 1959), 86191 (USS Ranger, 1968) |
+| 1 | Enterprise, crew along the flight deck: 83455 (14 April 1962), 83458, 83505 (planes take off). Tin can: 83612 (USS Miller, DD-535, April 1962, water over the bow). Bird farms: 83451 (the big fleet review of April 1962). For the ask, real sailors over their coffee: 83018 and 83019 (USS Skate, 1959), 86191 (USS Ranger, 1968) |
 | 2 | **Seen:** 84390 (USS Intrepid, March 1965, color): Anderson at the boiler 0:10 to 0:32, the big throttle wheel 0:33 to 1:15, the turning shaft 1:17 to 1:41, two firemen 1:41 to 1:52. The men at the wheel: 84393. The bell: 75443 (Great Lakes, 1951) or 75356 (1953) |
 | 3 | **Seen:** 84393 (USS Intrepid, March 1965, color): the cooks and the speaker, the mess deck 5:00 to 6:10, the office, every head turns 6:15 to 6:52, the speaker with its 1MC plate 6:55 to 7:15, three faces 7:20 to 8:15. Corn broom: 84853 (hospital ship Repose, February 1966). Mail bags: 86624 (September 1968). Lookouts: 84061 (1963), 87637 (1969) |
 | 4 | Korea: 22992 (destroyer Parks, September 1951, only with her name on the picture), 22813 (surgeons, July 1951, hands and lamps only), 22887. **Seen:** 84574 (USS Braine, 23 July 1965, color): gear and helmets 0:24 to 0:58, the hatch 3:22 to 4:00. Video 11 has shown 4:00.7 to 4:02.9, so stop at 4:00 |

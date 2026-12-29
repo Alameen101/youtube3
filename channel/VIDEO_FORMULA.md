@@ -71,7 +71,16 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 - End with a question viewers can answer from their own life (year, ship, base, depot, platoon). From Video 11 on, ask the same question once in the first minute and a half too, in under five seconds (a test, see section 6).
 - **When the voice names a ship, a class or a weapon, the picture shows exactly that one, or something neutral (the sea, the crew).** Men who served see it at once. In Video 8 the voice talks about the old Fletcher class while newer ships are on screen, at 1:35 (USS Bainbridge) and at 6:30; a sailor from the Bainbridge wrote about it on 29 December 2026.
 - **No chapter title cards** that stop the story (the "FILE 01" cards in videos 4–6). Chapters stay in the description only.
-- **The subscribe line gives a reason, around 2:00, after the first good moment, and comes back as the last line before the end screen** (new, 29 December 2026). Video 10 said why ("If you like true stories, told with real film, subscribe"): 25 new subscribers at 9,216 views. Video 11 only said "if you're new here, subscribe": 7 at 6,614 views. Two videos, so a test, not proof. Videos 10 and 11 had no second ask at the end; Videos 7 to 9 had one.
+- **The subscribe ask comes right after the hook** (from Video 12 on; the owner shared this method on 29 December 2026, from another creator who gets many subscribers per view). The old place, around 2:00, was too late: in Video 10 the average viewer stayed 2:02 and the ask came at 2:43; in Video 11 it came at 2:12.
+  - **Place and length:** after the hook, before the first point. 20 seconds at most. One short ask again at the very end. None in between.
+  - **What is in it:** a goal with a number and a date (now: 1,000 subscribers by the end of January); who it is for ("if you served, or you love someone who did"); a light push; how easy it is.
+  - **It comes out of this video's own story** and is new every time. Video 12: "Your cup is on us. But most people drink up, and walk out without a word." Never copy it, and never use the other creator's words.
+  - **The push is light and true.** No begging, no invented number, no false deadline. These viewers come because we respect them.
+  - **The voice says the word "subscribe".** YouTube tested a Subscribe button that glows when a video says it ([9to5Google, 2023](https://9to5google.com/2023/09/08/youtube-subscribe-button-glow/)).
+  - **Record it so that it can stand alone.** Then it can be moved, or cut out when the date is over.
+  - **What others measured (their own word, one channel each):** TubeBuddy got about one subscriber for every 30 views with an ask of about ten seconds, and one for every 60 without ([TubeBuddy](https://www.tubebuddy.com/blog/how-to-get-1000-subscribers-on-youtube/)). vidIQ warns that an ask that comes too early can cost viewers. So look at the retention graph between 0:30 and 0:55 every time.
+  - **Measure:** subscribers per 1,000 views at the same age. Whole channel so far: 1.7.
+- Before Video 12: Video 10 gave a reason ("If you like true stories, told with real film, subscribe") and had 25 new subscribers at 9,216 views. Video 11 only said "if you're new here, subscribe" and had 7 at 6,614 views. Neither had an ask at the end.
   - Why it matters: the channel has 1.6 subscribers for every 1,000 views (142 for about 86,800). The middle of 70 small channels like ours is 3.1 (up to 6,000 subscribers, oldest video on the page under 120 days, at least 20,000 views; a quarter of them are under 2). Watch hours come by themselves with the views; subscribers are what the first level still needs (500, with 3,000 hours).
   - Don't say how many videos a week there are: the number gets old (it had to be cut out of Video 11).
 - Real people speaking: only from real archive film, with their real words.
@@ -104,6 +113,6 @@ YouTube doesn't pay channels whose videos look as if they come from one template
 3. **New tricks.** They come out of this story (the chief: a wax ring, a liberty card, a signal flag), not out of a kit. List them in the video's `plan.md` and look at the lists of the last three videos first.
 4. **New sounds**, made from what is in the story.
 5. **Another shape.** Countdown, comparison, one man's day, a question that gets answered: not the same shape twice in a row.
-6. **What may stay the same:** the narrator, the real film, the yellow in the thumbnail, a label on every picture, the question to the viewers, the subscribe line around 2:00.
+6. **What may stay the same:** the narrator, the real film, the yellow in the thumbnail, a label on every picture, the question to the viewers, the place of the subscribe ask (right after the hook), but never its words.
 
 Used so far: typewriter words, red bars, black label boxes, number lists with strike-through, split screens, thermometer, day bars, map, paper and desk, countdown clock (Videos 6 to 10); stencil paint, wax pencil, yellow bulkhead plates, signal flags, drawings on the film, projector screen, card and box, ruler, tally marks, blindfold, rising water (Video 11).
