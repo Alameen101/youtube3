@@ -62,6 +62,7 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 5. **The ending.** What it made of these men, then one line pointing to the next video, then the end screen (15–20 s). No long goodbye.
 - A comparison video uses rounds with a score on screen, and gives the verdict near the end.
 - End with a question viewers can answer from their own life (year, ship, base, depot, platoon). From Video 11 on, ask the same question once in the first minute and a half too, in under five seconds (a test, see section 6).
+- **When the voice names a ship, a class or a weapon, the picture shows exactly that one, or something neutral (the sea, the crew).** Men who served see it at once. In Video 8 the voice talks about the old Fletcher class while newer ships are on screen, at 1:35 (USS Bainbridge) and at 6:30; a sailor from the Bainbridge wrote about it on 29 December 2026.
 - **No chapter title cards** that stop the story (the "FILE 01" cards in videos 4–6). Chapters stay in the description only.
 - A short subscribe ask once, around 2:00, after the first good moment. Don't say how many videos a week there are: the number gets old (it had to be cut out of Video 11).
 - Real people speaking: only from real archive film, with their real words.
