@@ -64,7 +64,9 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 - End with a question viewers can answer from their own life (year, ship, base, depot, platoon). From Video 11 on, ask the same question once in the first minute and a half too, in under five seconds (a test, see section 6).
 - **When the voice names a ship, a class or a weapon, the picture shows exactly that one, or something neutral (the sea, the crew).** Men who served see it at once. In Video 8 the voice talks about the old Fletcher class while newer ships are on screen, at 1:35 (USS Bainbridge) and at 6:30; a sailor from the Bainbridge wrote about it on 29 December 2026.
 - **No chapter title cards** that stop the story (the "FILE 01" cards in videos 4–6). Chapters stay in the description only.
-- A short subscribe ask once, around 2:00, after the first good moment. Don't say how many videos a week there are: the number gets old (it had to be cut out of Video 11).
+- **The subscribe line gives a reason, around 2:00, after the first good moment, and comes back as the last line before the end screen** (new, 29 December 2026). Video 10 said why ("If you like true stories, told with real film, subscribe"): 25 new subscribers at 9,216 views. Video 11 only said "if you're new here, subscribe": 7 at 6,614 views. Two videos, so a test, not proof. Videos 10 and 11 had no second ask at the end; Videos 7 to 9 had one.
+  - Why it matters: the channel has 1.6 subscribers for every 1,000 views (142 for about 86,800). The middle of 70 small channels like ours is 3.1 (up to 6,000 subscribers, oldest video on the page under 120 days, at least 20,000 views; a quarter of them are under 2). Watch hours come by themselves with the views; subscribers are what the first level still needs (500, with 3,000 hours).
+  - Don't say how many videos a week there are: the number gets old (it had to be cut out of Video 11).
 - Real people speaking: only from real archive film, with their real words.
 
 ## 5. Schedule

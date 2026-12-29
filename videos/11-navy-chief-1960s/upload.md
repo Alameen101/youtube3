@@ -15,6 +15,11 @@
 - **Studio, video page, 28 December 2026, 17:51 UTC (18 h 51 min):** 3.3K views, first of ten by views, click-through 4.0%, average view duration 3:10. It is speeding up: about 290 views an hour since 15:48 UTC (between 220 and 365, the app rounds), about 190 an hour before that. All three numbers have gone up at every reading (3.4%, 3.7%, 4.0%; 3:06, 3:08, 3:10). **Title and thumbnail stay.** Video 10 had about 280 views at this age.
 - **Channel page, 28 December 2026, 20:06 UTC (21 h 6 min):** 3.3K views, 18 likes. The public page runs behind (at 15:42 UTC it was about 400 views too low), and there is no newer Studio page than the one of 17:51 UTC, so this says nothing about the pace. "HE RAN THE SHIP" is still the live thumbnail. Channel at 122 subscribers (109 at 15:42 UTC). Video 10: 67K on the public page, 250 likes.
 - To compare: Video 10 had 10 views after 7 hours and 641 after 23 hours. No change to title or thumbnail before the check after 48 hours (29 December, 23:00 UTC).
+- **Studio, Insights page, 29 December 2026, 04:49 UTC (29 h 49 min): it picked up speed.** 6,614 views, 21.8K impressions, click-through 4.8% (3.4%, 3.7%, 4.0% before), 219.5 hours of watch time, 7 new subscribers, 94% from the home page, 3% suggested. Views by hour, read from the curve: 18 h 3,073, 20 h 3,467, 22 h 3,860, 24 h 4,327, 26 h 4,844, 28 h 5,926. In the last five hours about 430 an hour, the evening before about 180.
+  - Same age, Video 10: 24 h 4,249, 26 h 5,265, 28 h 6,868, 30 h 8,685 (so about 8,500 at this age), click-through 4.9%, 385 hours, 25 new subscribers. Video 11 is now a fifth behind in views and level in clicks. Video 10 made its jump between hour 31 and hour 45 (9,220 to 26,400); for Video 11 that is 06:00 to 20:00 UTC on 29 December.
+  - **Decision: no change to title or thumbnail.** The rule for the second thumbnail (clicks under about 3.5%, or under about 100 views an hour) is far from met.
+  - The channel page showed 5.9K five minutes later: it lags, as before.
+  - Weaker than Video 10: new subscribers (7 against 25). Its line is only "And if you're new here, subscribe", without a reason (see `channel/VIDEO_FORMULA.md`, section 4).
 
 ## File
 - `Video11_CORRECTED_upload_this_one.mp4`: 10:48, 1920×1080, 24 fps, 296 MB, sound −14.8 LUFS. Not the earlier file of 10:51.
@@ -104,12 +109,13 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 
 ## After upload: record these
 
-| Measure | 1 day | 48 hours | 7 days |
-|---|---|---|---|
-| Views | | | |
-| Impressions | | | |
-| Impressions click-through rate | | | |
-| Average view duration | | | |
-| Watch time | | | |
-| Subscribers gained | | | |
-| People who write per 1,000 views (Video 10: 1.0) | | | |
+| Measure | 1 day | About 30 hours (Studio, 29 December 2026, 04:49 UTC) | 48 hours | 7 days |
+|---|---|---|---|---|
+| Views | about 4,330 | 6,614 | | |
+| Impressions | | 21,800 | | |
+| Impressions click-through rate | | 4.8% | | |
+| Average view duration | 3:10 (at 19 hours) | not in the screenshot | | |
+| Watch time | | 219.5 hours | | |
+| Subscribers gained | | 7 | | |
+| How viewers found it | | Home page 94%, suggested videos 3%, other 1% | | |
+| People who write per 1,000 views (Video 10: 1.0) | | | | |

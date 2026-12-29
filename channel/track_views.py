@@ -110,5 +110,5 @@ if __name__ == '__main__':
             w.writerows(new)
         rows += new; print('Subscribers:', subs); time.sleep(12); likes = read_likes()
         if likes: print('Likes:', ', '.join(f'Video {n}: {likes[v[0]]}' for n, v in sorted(VIDEOS.items(), reverse=True) if v[0] in likes))
-        for n, v in sorted(VIDEOS.items(), reverse=True)[:3]: print(f'Title of Video {n}:', TITLES.get(v[0], 'not in the feed'))
+        for n, v in sorted(VIDEOS.items(), reverse=True)[:3]: print(f'Title of Video {n}:', TITLES.get(v[0], 'not in the feed' if TITLES else 'not read, the feed did not answer'))
     show(rows)
