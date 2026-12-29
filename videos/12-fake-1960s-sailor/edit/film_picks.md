@@ -21,6 +21,8 @@ Times are minutes:seconds in the archive file. Nothing here has been shown in an
 | 84574 | USS Braine, 23 July 1965 | gear and helmets 0:24 to 0:58, the hatch 3:22 to 4:00 (stop at 4:00) |
 | 40019773 | The Wall, 11 November 1984 | 0:04 to 0:24 |
 | 83452 | Enterprise, 5 April 1962 | slate "USS ENTERPRISE" 5:55 to 6:01; no slate says CVAN-65, so that comes as a catalog card: the archive's list says "USS ENTERPRISE (CVAN-65)" |
-| 83781 | Charleston Naval Base, 1963 | the tender: USS Howard W. Gilmore (AS-16) or USS Cascade (AD-16) |
+| 83781 | Charleston Naval Base, 1963: a young sailor in whites, his little boy and a red sports car | **2:16 to 2:43 the boy stands up in the car and looks at the destroyers**; **3:00 to 4:07 both walk along the beach, hand in hand (faded to pink, needs its colour back)**; 0:38 to 0:52 and 2:01 to 2:16 ships behind the car: the list names the tenders USS Howard W. Gilmore (AS-16) and USS Cascade (AD-16) |
+| 87091 | Binh Thuy, 25 March 1969 | 2:34 to 2:38 a hand with a few notes (five dollars); 3:28 to 3:39 hands at the cashier; 3:58 to 4:18 sea bags; 4:30 to 4:42 a man on his bunk |
+| 22992 | Destroyer Parks off Wonsan, Korea, 19 and 20 September 1951, black and white | 0:18 to 1:30 the coast, the ship's side; 3:39 to 4:45 a boat comes alongside; 7:00 to 7:31 the boat is hoisted |
 | 84759, 86050 | Seabees, Chu Lai 1965, Da Nang 1966 | other seconds than in Videos 10 and 11 (`used_film.py`) |
 | 86669 | Navy corpsman in a village, 1967 | never shown |
