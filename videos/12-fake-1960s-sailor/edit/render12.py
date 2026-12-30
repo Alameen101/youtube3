@@ -146,7 +146,7 @@ def base(i, t, src, u):
 COMMON = (L.finish, L.grain, L.vignette, L.dim, L.noise); FILMS = (film_look, graded, view, levels, crop, cadence, chain, flashes, Reel); PENS = (L.ink_mask, L.reveal, L.stroke, L.scrap)
 COUNTER = open(os.path.join(HERE, 'counter12.py')).read().split('# ---------- the counter from the front ----------'); PAPERS = open(os.path.join(HERE, 'props12.py')).read() + open(os.path.join(HERE, 'set', 'check_art.py')).read()
 MORE = {'label': (L.scrap, L.lay), 'slip': (*PENS, L.lay), 'end_card': (*PENS, L.lay, L.slip)}
-def plate_sizes(): return sorted((f, os.path.getsize(os.path.join(C.SETD, f))) for f in os.listdir(C.SETD))
+def plate_sizes(sh): low, st = ('open', 'lowleft', 'lowright', 'end'), ('nobuttons', 'buttons'); use = (lambda n: n in (sh['name'], 'white')) if sh['kind'] == 'low' else (lambda n: n in (*st, 'white')) if sh['stage'] else (lambda n: n not in low + st); return sorted((f, os.path.getsize(os.path.join(C.SETD, f))) for f in os.listdir(C.SETD) if use(f.split('_')[0]))
 def state_of(sh):
     """everything on the counter that this shot can show"""
     a, b = sh['t0'] - .1, sh['t1'] + .1; lamps = {n: [round(C.track(tr, a, 0.0), 3)] + [q for q in tr if a - 4 < q[0] < b] for n, tr in C.STATE['lamps'].items()}
@@ -158,7 +158,7 @@ def key_of(i):
     for o in evs: fs += [FN[o['name']], *MORE[o['name']]]
     if sh['kind'] == 'film': fs += FILMS; parts.append(BAL[sh['reel']])
     else:
-        parts += [state_of(sh), plate_sizes(), COUNTER[0] if sh['kind'] == 'table' else COUNTER[1], LOWK if sh['kind'] == 'low' else 0]; fs += [base]
+        parts += [state_of(sh), plate_sizes(sh), COUNTER[0] if sh['kind'] == 'table' else COUNTER[1], LOWK if sh['kind'] == 'low' else 0]; fs += [base]
         fs += PENS; parts.append(PAPERS)
         if sh.get('pool'): fs += FILMS; q = pool_of(i); parts += [{k: v for k, v in x.items() if k != '_lv'} if isinstance(x, dict) else x for x in q]; parts.append(BAL[q[0]['reel']])
     return hashlib.md5((json.dumps(parts, sort_keys=True, default=str) + ''.join(inspect.getsource(f) for f in dict.fromkeys(fs))).encode()).hexdigest()[:12]
