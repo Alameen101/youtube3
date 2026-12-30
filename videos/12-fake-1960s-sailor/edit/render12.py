@@ -137,7 +137,7 @@ def base(i, t, src, u):
     if k == 'film': return film_look(sh, graded(src[0].read(), sh, sh['_lv']), u)
     if k == 'table':
         v = C.drift(C.path(sh['cam'], t), t); f, a, age = None, 0.0, 9.0
-        if src and t >= src[1] - 1e-6: q = src[2]; f = L.dim(view(graded(src[0].read(), q, src[3]), q['z'][0], q['x'][0], q['y'][0]), q['dim']); age = t - src[1]; a = L.ease(age / max(.04, sh['pool']['d']))
+        if src and t >= src[1] - 1e-6: q = src[2]; f = L.dim(view(graded(src[0].read(), q, src[3]), q['z'][0], q['x'][0], q['y'][0]), q['dim']); age = t - src[1]; p = sh['pool']; a = L.ease(age / max(.04, p['d'])) * p.get('top', 1) * (1 - L.ease((t - p['out']) / p['od']) if 'out' in p else 1)
         return C.top(v, t, sh['stage'], f, a, age)
     if k == 'low': z, x, y = low_view(sh['cam'], t); s = .0016; return C.low(sh['name'], t, z * (1.004 + .0015 * math.sin(t * .8)), x + s * math.sin(t * .9) * 4, y + s * math.sin(t * .67 + 1) * 4, low_weights(t))
     raise SystemExit(k)
@@ -150,8 +150,8 @@ def plate_sizes(): return sorted((f, os.path.getsize(os.path.join(C.SETD, f))) f
 def state_of(sh):
     """everything on the counter that this shot can show"""
     a, b = sh['t0'] - .1, sh['t1'] + .1; lamps = {n: [round(C.track(tr, a, 0.0), 3)] + [q for q in tr if a - 4 < q[0] < b] for n, tr in C.STATE['lamps'].items()}
-    if sh['kind'] == 'low': return lamps
-    ps = {n: dict(p, marks=[m for m in p['marks'] if m['t'] < b]) for n, p in C.STATE['props'].items() if p['stage'] == sh['stage'] and p['track'][0][0] < b and not (p.get('out') and p['out'] <= a)}
+    ps = {n: dict(p, marks=[m for m in p['marks'] if m['t'] < b]) for n, p in C.STATE['props'].items() if p['stage'] == sh.get('stage', False) and (sh['kind'] == 'table' or n in C.FRONT.get(sh['name'], ())) and p['track'][0][0] < b and not (p.get('out') and p['out'] <= a)}
+    if sh['kind'] == 'low': return lamps, ps
     return lamps, {s: [C.level(s, a)] + [q for q in tr if a < q[0] < b] for s, tr in C.STATE['level'].items()}, ps, C.STATE['third'] if C.STATE['third'] and C.STATE['third'][0] < b else None, C.STATE['buttons'] if sh['stage'] else None
 def key_of(i):
     sh = SH[i]; evs = events(sh); fs = list(COMMON); parts = [{k: v for k, v in sh.items() if k != '_lv'}, evs]
@@ -159,7 +159,7 @@ def key_of(i):
     if sh['kind'] == 'film': fs += FILMS; parts.append(BAL[sh['reel']])
     else:
         parts += [state_of(sh), plate_sizes(), COUNTER[0] if sh['kind'] == 'table' else COUNTER[1], LOWK if sh['kind'] == 'low' else 0]; fs += [base]
-        if sh['kind'] == 'table': fs += PENS; parts.append(PAPERS)
+        fs += PENS; parts.append(PAPERS)
         if sh.get('pool'): fs += FILMS; q = pool_of(i); parts += [{k: v for k, v in x.items() if k != '_lv'} if isinstance(x, dict) else x for x in q]; parts.append(BAL[q[0]['reel']])
     return hashlib.md5((json.dumps(parts, sort_keys=True, default=str) + ''.join(inspect.getsource(f) for f in dict.fromkeys(fs))).encode()).hexdigest()[:12]
 def frames_of(sh): return int(round(sh['t0'] * FPS)), int(round(sh['t1'] * FPS))

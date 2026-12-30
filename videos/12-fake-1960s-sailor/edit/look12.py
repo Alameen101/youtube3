@@ -87,12 +87,12 @@ def label(img, t, t0, t1, lines, right=False, y=None):
     """place and date of the film, printed on a strip of check paper"""
     k = ('label', *lines)
     if k not in _paper:
-        f1, f2 = font(PRINT, 46), font(PRINT, 32); sp = lambda s, f, n: sum(f.getlength(c) + n for c in s) - n; w = int(max(sp(lines[0], f1, 2), sp(lines[1], f2, 3)) + 92); p = scrap(w, 138, len(lines[0]) * 7 + len(lines[1])).copy(); d = ImageDraw.Draw(p)
-        for s, f, n, yy, c in ((lines[0], f1, 2, 16, (30, 62, 46)), (lines[1], f2, 3, 78, (58, 100, 76))):
+        f1, f2 = font(PRINT, 46), font(PRINT, 32); sp = lambda s, f, n: sum(f.getlength(c) + n for c in s) - n; w = int(max(sp(lines[0], f1, 2), sp(lines[1], f2, 3)) + 92); p = scrap(w, 150, len(lines[0]) * 7 + len(lines[1])).copy(); d = ImageDraw.Draw(p)
+        for s, f, n, yy, c in ((lines[0], f1, 2, 15, (30, 62, 46)), (lines[1], f2, 3, 74, (58, 100, 76))):
             x = 34
             for ch in s: d.text((x, yy), ch, font=f, fill=c + (255,)); x += f.getlength(ch) + n
         _paper[k] = p
-    p = _paper[k]; u = ease_out((t - t0) / .28) if t0 > .01 else 1; v = 1 - ease((t - t1 + .16) / .16) * 0; x = 64 + p.width / 2; x = W - x if right else x; return lay(img, p, x + (1 - u) * (120 if right else -120), y or H - 128, -1.1 if not right else 1.0, 1, min(u * 1.6, 1) * v, .5)
+    p = _paper[k]; u = ease_out((t - t0) / (.28 if t1 - t0 > 1.2 else .06)) if t0 > .01 else 1; v = 1; x = 64 + p.width / 2; x = W - x if right else x; return lay(img, p, x + (1 - u) * (120 if right else -120), y or H - 128, -1.1 if not right else 1.0, 1, min(u * 1.6, 1) * v, .5)
 def slip(img, t, t0, t1, lines, x, y, size=88, rot=-2.0, cps=24, seed=3, bold=2, w=None, tail=True):
     """a torn slip with handwriting. lines: (words, time[, colour]); x, y: its middle"""
     ms = [ink_mask(l[0], size, bold) for l in lines]; gap = int(size * 1.22); pw = int((w or max(m.width for m in ms) + size * 1.1)); ph = int(gap * len(lines) + size * .95); p = scrap(pw, ph, seed + len(lines[0][0]), lines=len(lines), torn=(1, 1, 1, 1)).copy()
@@ -104,6 +104,6 @@ def slip(img, t, t0, t1, lines, x, y, size=88, rot=-2.0, cps=24, seed=3, bold=2,
 def end_card(img, t, t0, t1):
     """the last seconds: a photo with a white edge where YouTube puts the next video, a word at your cup, one question. Nothing that moves lies under YouTube's boxes"""
     x0, y0, x1, y1 = 905, 118, 1799, 621; k = ('endphoto',)
-    if k not in _paper: p = Image.new('RGBA', (x1 - x0 + 72, y1 - y0 + 150), (232, 230, 222, 255)); d = ImageDraw.Draw(p); d.rectangle([36, 36, 36 + x1 - x0, 36 + y1 - y0], fill=(18, 22, 24, 255)); m = ink_mask('7 worst places the Navy could send you', 74, 2); p.paste(BLUE, (int(p.width / 2 - m.width / 2), y1 - y0 + 36), m); _paper[k] = p
+    if k not in _paper: p = Image.new('RGBA', (x1 - x0 + 72, y1 - y0 + 150), (232, 230, 222, 255)); d = ImageDraw.Draw(p); d.rectangle([36, 36, 36 + x1 - x0, 36 + y1 - y0], fill=(18, 22, 24, 255)); m = ink_mask('7 worst places the Navy could send you', 48, 2); p.paste(BLUE, (int(p.width / 2 - m.width / 2), y1 - y0 + 36), m); _paper[k] = p
     p = _paper[k]; u = ease_out((t - t0) / .5); img = lay(img, p, x0 - 36 + p.width / 2, y0 - 36 + p.height / 2 + (1 - u) * 60, (1 - u) * 6, 1, min(1, u * 1.6), 1.4)
-    img = slip(img, t, t0 + .5, t1, [('Subscribe', t0 + .65, RED)], 480, 930, 104, -2, 20, tail=False); return slip(img, t, t0 + 1.5, t1, [('Was yours one of them?', t0 + 1.65)], 1352, 862, 104, 1.5, 20, tail=False)
+    img = slip(img, t, t0 + .5, t1, [('Subscribe', t0 + .65, RED)], 480, 930, 104, -2, 20, tail=False); return slip(img, t, t0 + 1.5, t1, [('Was yours one of them?', t0 + 1.65)], 1352, 850, 80, 1.5, 20, tail=False)

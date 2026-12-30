@@ -111,12 +111,13 @@ def score(t, i, who, ok, col=None):
     if ok: return draw('check', t, [(a * 1.0, b * 1.0) for a, b in L.TICK], .26, col or L.BLUE, 20, x - 8, y)
     draw('check', t, [(a * 1.15, b * 1.15) for a, b in L.CROSS[0]], .16, col or L.RED, 20, x, y); return draw('check', t + .20, [(a * 1.15, b * 1.15) for a, b in L.CROSS[1]], .16, col or L.RED, 20, x, y)
 def ask(t, i, txt, size=168): return write('check', t, txt, 236, 640 + 245 * (i - .5) + 6, size, bold=3, cps=17)
+def nap_y(row): return 196 + 152 * row
 def nap(side, t, txt, row, size=150, x=150, **kw):
-    """one line of a man's answers on his napkin; eight rows"""
-    return write('nap' + side, t, txt, x, 190 + 178 * row, size, **kw)
+    """one line of a man's answers on his napkin; nine rows"""
+    return write('nap' + side, t, txt, x, nap_y(row), min(size, 166), **kw)
 def nap_at(side, row, dx=0.0):
     """the place of that line on the counter"""
-    x, y = {'L': NL, 'R': NR}[side]; a = {'L': .087, 'R': -.087}[side]; import math; u, v = dx, NAP / 2 - (190 + 178 * row) / NPX; return x + u * math.cos(a) - v * math.sin(a), y + u * math.sin(a) + v * math.cos(a)
+    x, y = {'L': NL, 'R': NR}[side]; a = {'L': .087, 'R': -.087}[side]; import math; u, v = dx, NAP / 2 - nap_y(row) / NPX; return x + u * math.cos(a) - v * math.sin(a), y + u * math.sin(a) + v * math.cos(a)
 def slip(t0, lines, x=960, y=860, t1=None, size=96, gain=.060, cps=24, **kw):
     """a torn slip with handwriting on the film: lines are words or (words, time[, colour])"""
     ls, t = [], t0 + .12

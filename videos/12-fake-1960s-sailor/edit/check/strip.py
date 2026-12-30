@@ -18,6 +18,6 @@ for k in range(0, len(todo), 24):
     for j, i in enumerate(grp):
         x0 = (j % 2) * (4 * W + 12); y0 = (j // 2) * (H + 4)
         for q, im in enumerate(res[i]): s.paste(im, (x0 + q * W, y0))
-        t = f"{i}  {f(SH[i]['t0'])}  {SH[i]['reel']}"; d.rectangle((x0, y0, x0 + 9 * len(t), y0 + 16), fill=(0, 0, 0)); d.text((x0 + 3, y0), t, font=font, fill=(255, 225, 60))
+        t = f"{i}  {f(SH[i]['t0'])}  {SH[i].get('reel', SH[i]['kind'])}"; d.rectangle((x0, y0, x0 + 9 * len(t), y0 + 16), fill=(0, 0, 0)); d.text((x0 + 3, y0), t, font=font, fill=(255, 225, 60))
     sheets += 1; s.save(os.path.join(b, f'{out}_{sheets}.jpg'), quality=88)
 print(len(todo), 'shots on', sheets, 'sheets')

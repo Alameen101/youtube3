@@ -187,13 +187,37 @@ def third_in(im, n, v, dy):
 
 # ---------- the counter from the front ----------
 MOUTH = {'open': ((.143, .528, .115), (.857, .528, .115)), 'end': ((.403, .523, .125),), 'lowleft': (), 'lowright': ()}
+_CAM = {q['name']: q['cam'] for q in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'set', 'jobs.json'))) if q.get('cam')}
+def spot(name, x, y, z=0.0):
+    """where a point of the counter stands in the picture of that camera (0..1 of its width and height)"""
+    c = _CAM[name]; at = np.array(c['at'], float); f = np.array(c['to'], float) - at; f /= np.linalg.norm(f); r = np.cross(f, (0, 0, 1)); r /= np.linalg.norm(r); u = np.cross(r, f); d = np.array((x, y, z)) - at; q = c['lens'] / 36 / d.dot(f); return .5 + d.dot(r) * q, .5 - d.dot(u) * q * 16 / 9
+def lay_front(lin, name, p, t, box, wts):
+    """a sheet with its handwriting in the picture of the front camera, in the right perspective and in the light of its place"""
+    at = place(p, t)
+    if at is None or at[3] > .02: return
+    x, y, r, _ = at; w, h = p['size']; a = math.radians(r); c, s = math.cos(a), math.sin(a); p0 = plate(name, 'amb'); x0, y0, k = box; ps = [spot(name, x + u * w / 2 * c - v * h / 2 * s, y + u * w / 2 * s + v * h / 2 * c) for u, v in ((-1, 1), (1, 1), (1, -1), (-1, -1))]; ps = [((q[0] * p0.width - x0) * k, (q[1] * p0.height - y0) * k) for q in ps]
+    X0, Y0, X1, Y1 = int(max(0, min(q[0] for q in ps) - 14)), int(max(0, min(q[1] for q in ps) - 14)), int(min(W, max(q[0] for q in ps) + 14)), int(min(H, max(q[1] for q in ps) + 14))
+    if X1 - X0 < 8 or Y1 - Y0 < 8: return
+    im = paper_img(p, t); f = max(1, int(im.width / max(1, ps[2][0] - ps[3][0]) * .8)); im = im.reduce(f) if f > 1 else im; A, B = [], []
+    for (px, py), (u, v) in zip(ps, ((0, 0), (im.width, 0), (im.width, im.height), (0, im.height))): px -= X0; py -= Y0; A += [[px, py, 1, 0, 0, 0, -u * px, -u * py], [0, 0, 0, px, py, 1, -v * px, -v * py]]; B += [u, v]
+    q = np.asarray(im.transform((X1 - X0, Y1 - Y0), Image.PERSPECTIVE, tuple(np.linalg.solve(np.array(A), np.array(B))), Image.BICUBIC).filter(ImageFilter.GaussianBlur(.7 * k * p0.width / 2560)), np.float32); al = (q[..., 3] / 255)[..., None]; col = SRGB[np.clip(q[..., :3] / np.maximum(q[..., 3:] / 255, .05), 0, 255).astype(np.uint8)]
+    hd = Image.new('L', (X1 - X0, Y1 - Y0), 255); dr = ImageDraw.Draw(hd)          # the saucers stand on top of a sheet
+    for cx in (LX, RX): dr.polygon([((u * p0.width - x0) * k - X0, (v * p0.height - y0) * k - Y0) for u, v in (spot(name, cx + .0776 * math.cos(g_ / 48 * math.pi), CY + .0776 * math.sin(g_ / 48 * math.pi), .0195) for g_ in range(96))], fill=0)
+    al = al * (np.asarray(hd, np.float32) / 255)[..., None]
+    for n in wts:
+        if n not in _E: im_ = plate('white', n); _E[n] = None if im_ is None else DEC[np.asarray(im_.resize((320, 180), Image.BOX))] / .8
+    g = [0, 0]; X, Y, X2, Y2 = REGION['white']
+    for i, (a_, b_) in enumerate(((x, y), (0, CKY))): ix, iy = int(np.clip((a_ - X) / (X2 - X) * 320, 2, 317)), int(np.clip((Y2 - b_) / (Y2 - Y) * 180, 2, 177)); g[i] = sum(_E[n][iy - 2:iy + 3, ix - 2:ix + 3].mean((0, 1)) * wts[n] for n in wts if _E.get(n) is not None)
+    e = g[0] * CHECK_LIGHT; z = lin[Y0:Y1, X0:X1]; sh = np.asarray(Image.fromarray((al[..., 0] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(4)), np.float32) / 255; sh = np.pad(sh, ((4, 0), (0, 0)))[:sh.shape[0]]; z *= 1 - .45 * sh[..., None]; z *= 1 - al; z += col * np.float32(e) * al
+CHECK_LIGHT = np.array((.76, .77, .78))          # the front camera sees the sheets from a low angle: a little darker than from above
+FRONT = {'open': ('check', 'napL', 'napR'), 'lowleft': ('napL',), 'lowright': ('napR',)}
 def low(name, t, z, x, y, wts):
     """a camera at the counter: z zoom, x and y (0..1) where the piece sits"""
     lin = np.zeros((H, W, 3), np.float32); p0 = plate(name, 'amb'); cw, ch = p0.width / z, p0.height / z; x0, y0 = (p0.width - cw) * L.clamp(x), (p0.height - ch) * L.clamp(y)
     for n, g in wts.items():
         im = plate(name, n)
         if im is not None and g > .004: lin += DEC[np.asarray(im.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch)))] * np.float32(g)
-    k = W / cw
+    k = W / cw; [lay_front(lin, name, STATE['props'][n], t, (x0, y0, k), wts) for n in FRONT.get(name, ()) if n in STATE['props']]
     for i, (mx, my, mw) in enumerate(MOUTH[name]): g = max(wts.get(n, 0) for n in (('left',), ('right',))[i]) if name == 'open' else wts.get('mid', 0); X, Y, B = (mx * p0.width - x0) * k, (my * p0.height - y0) * k, mw * p0.width * k; add_steam(lin, steam(t, i + 3), (X - B * .8, Y - B * 2.5, X + B * .8, Y + B * .10), np.array((.24, .20, .155)) * min(1.0, .25 + .30 * g))
     return Image.fromarray(tone(lin))
 def buttons_at():

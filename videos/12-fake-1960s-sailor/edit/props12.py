@@ -61,7 +61,16 @@ def iou():
 def stain():
     """a coffee ring that a cup has left"""
     n = 900; y, x = np.mgrid[0:n, 0:n].astype(np.float32); r = np.hypot(x - n / 2, y - n / 2); a = np.arctan2(y - n / 2, x - n / 2); q = 330 + 5 * np.sin(a * 3 + 1) + 3 * np.sin(a * 7); al = np.exp(-((r - q) / 9) ** 2) * (.62 + .30 * np.sin(a * 2 + .7) + .15 * np.sin(a * 5)) + .10 * np.exp(-np.clip(q - r, 0, 999) / 46) * (r < q); im = Image.new('RGB', (n, n), (74, 40, 18)); im.putalpha(Image.fromarray((al.clip(0, 1) * 200).astype(np.uint8))); return im
-ART = dict(check=check, napkin=napkin, sheet=sheet, news=news, ticket=ticket, card=card, stain=stain, record=record, you=you, slip=goal, slip2=nine, five=iou)
+def mailphoto():
+    """the Navy's photo NH 94639, 1943, as a print with a white edge (nothing in it is changed; only the line under it on the web page is cut off)"""
+    im = Image.open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'media', 'mail_buoy_watch_1943.jpg')).convert('L').crop((3, 0, 587, 734)); k = 2.4; w, h = int(im.width * k), int(im.height * k); im = im.filter(ImageFilter.GaussianBlur(.35)).resize((w, h), Image.LANCZOS).filter(ImageFilter.UnsharpMask(3, 60, 2)); a = np.asarray(im, np.float32)[..., None] / 255; a = np.array((22, 20, 18), np.float32) * (1 - a) + np.array((238, 233, 222), np.float32) * a
+    b = 66; p = tex(w + 2 * b, h + 2 * b, (236, 232, 222), 81, 6, 5); p.paste(Image.fromarray(a.clip(0, 255).astype(np.uint8)), (b, b)); return p
+def mailcard():
+    """the words of the Navy's own caption, letter by letter"""
+    w, h = 2100, 1580; im = tex(w, h, (228, 220, 198), 63, 10, 8); d = ImageDraw.Draw(im); d.line([0, 250, w, 250], fill=(196, 92, 84), width=6); [d.line([0, y, w, y], fill=(148, 172, 186), width=3) for y in range(370, h, 120)]; put(d, 110, 56, '“MAIL BUOY WATCH”, U.S. NAVY PHOTO NH 94639', L.font(L.PRINT, 74), (58, 62, 66), 4); put(d, 110, 152, 'BERING SEA, 10 MARCH 1943', L.font(L.PRINT, 74), (58, 62, 66), 4); f = L.font(os.path.join(L.FT, 'Cap.ttf'), 132)
+    for i, t in enumerate(('“This photo represents', 'a learning experience', 'sometimes visited upon', '“green” recruits by older', 'and wiser crew members.”')): put(d, 110, 330 + i * 240, t, f, (40, 42, 48), 2)
+    return im
+ART = dict(mailphoto=mailphoto, mailcard=mailcard, check=check, napkin=napkin, sheet=sheet, news=news, ticket=ticket, card=card, stain=stain, record=record, you=you, slip=goal, slip2=nine, five=iou)
 if __name__ == '__main__':
     o = Image.new('RGB', (1800, 1240), (70, 110, 96))
     for (n, w), (x, y) in zip((('check', 420), ('napkin', 420), ('sheet', 800), ('news', 700), ('ticket', 480), ('record', 460), ('stain', 200), ('you', 220), ('slip', 300), ('slip2', 240), ('five', 380)), ((20, 20), (460, 20), (920, 20), (460, 500), (1200, 500), (1200, 780), (1560, 1030), (30, 900), (270, 960), (30, 1050), (660, 980))): p = ART[n]().convert('RGBA'); p = p.resize((w, int(p.height * w / p.width)), Image.LANCZOS); o.paste(p, (x, y), p)
