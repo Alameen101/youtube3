@@ -129,6 +129,20 @@ Left out, because no source was found: "nobody pretends to be the cook". Every f
 
 **Chance of passing 10,000 views: a bit more than half**, against about one in five for a normal video on a channel like ours. No promise.
 
+## Checked again on 30 December, 23:25 UTC
+
+Four public searches, right before the upload:
+
+| Video | On 29 December | Now |
+|---|---|---|
+| 9 Things That Expose a Fake Marine (channel with about 170 subscribers) | 16,000 | **21,000** (7 days old) |
+| 10 Things That Instantly Expose a Fake 1970s British Army Veteran | 23,000 | 25,000 |
+| 10 Things That Instantly Expose a Fake Canadian Soldier | 34,000 | 35,000 |
+| 15 Questions Navy Veterans Ask To Test If You Really Served | 24,000 | 24,000 |
+| The Vietnam Veterans Who Were NEVER Actually in Vietnam | not noted | 55,000 (13 days old) |
+
+Still nobody with a 1960s Navy version. New since then: "Can You Spot the Fake Vietnam Veteran? 3 Men, 1 Liar" (Hollis Military Quizzes, 921 views after a day), the same idea of a man who lies, but not about the Navy. "9 Questions That Instantly Expose a Fake Marine" has 468 views after 12 days on a channel with 14 subscribers that never had a hit: the title alone doesn't do it, the viewers must be there already. Ours are, since Video 10. The title stays.
+
 ## 8. Next in line
 
 "What Vietnam sailors still do today, and their families never knew why." Two big hits elsewhere (141,000 and 114,000 views) and the best subscriber number of the week (Tertisk, 6.6 per 1,000). Not now: no two sources for the Navy facts yet, and our old film does not show men at home today. Viewers' own answers to Video 12 can become the source for it.
