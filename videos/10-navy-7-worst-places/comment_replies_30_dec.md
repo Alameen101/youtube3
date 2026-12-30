@@ -101,7 +101,7 @@ Sources: Our Video 6.
 **13. The airframes mechanic whose friends went to the turbine boats**
 
 ```
-You're right about the jet mechanics. The Navy's Asheville class gunboats had a gas turbine made from the J79, and that was the Phantom's jet engine. So who else could they send? And your roommate in that tower saw more than anybody should at that age. Where was your seven man shop?
+You're right about the jet mechanics. The Navy's Asheville class gunboats had a gas turbine made from the J79, and that was the Phantom's jet engine. So they needed exactly those men. And your roommate in that tower saw more than anybody should at that age. Where was your seven man shop?
 ```
 
 Sources: Asheville class with the LM1500 (https://en.wikipedia.org/wiki/Asheville-class_gunboat), LM1500 developed from the J79 (https://en.wikipedia.org/wiki/General_Electric_LM1500).
