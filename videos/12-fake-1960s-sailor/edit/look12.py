@@ -100,3 +100,10 @@ def slip(img, t, t0, t1, lines, x, y, size=88, rot=-2.0, cps=24, seed=3, bold=2,
         u = (t - l[1]) * cps / max(3, len(l[0]))
         if u > 0: r = reveal(m, u); p.paste(l[2] if len(l) > 2 and l[2] else BLUE, (int((pw - m.width) / 2), int(size * .30 + gap * i)), r)
     u = ease_out((t - t0) / .26); v = ease((t - t1 + .20) / .20) if tail else 0; return lay(img, p, x, y + (1 - u) * 46 - v * 30, rot + (1 - u) * 5, 1, min(1, u * 1.7) * (1 - v), 1.2)
+
+def end_card(img, t, t0, t1):
+    """the last seconds: a photo with a white edge where YouTube puts the next video, a word at your cup, one question. Nothing that moves lies under YouTube's boxes"""
+    x0, y0, x1, y1 = 905, 118, 1799, 621; k = ('endphoto',)
+    if k not in _paper: p = Image.new('RGBA', (x1 - x0 + 72, y1 - y0 + 150), (232, 230, 222, 255)); d = ImageDraw.Draw(p); d.rectangle([36, 36, 36 + x1 - x0, 36 + y1 - y0], fill=(18, 22, 24, 255)); m = ink_mask('7 worst places the Navy could send you', 74, 2); p.paste(BLUE, (int(p.width / 2 - m.width / 2), y1 - y0 + 36), m); _paper[k] = p
+    p = _paper[k]; u = ease_out((t - t0) / .5); img = lay(img, p, x0 - 36 + p.width / 2, y0 - 36 + p.height / 2 + (1 - u) * 60, (1 - u) * 6, 1, min(1, u * 1.6), 1.4)
+    img = slip(img, t, t0 + .5, t1, [('Subscribe', t0 + .65, RED)], 480, 930, 104, -2, 20, tail=False); return slip(img, t, t0 + 1.5, t1, [('Was yours one of them?', t0 + 1.65)], 1352, 862, 104, 1.5, 20, tail=False)

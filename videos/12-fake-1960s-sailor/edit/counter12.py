@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 import look12 as L
 W, H = L.W, L.H; SETD = os.environ.get('SET_DIR', '/tmp/claude-0/-home-user-youtube3/e25dbb8c-31ee-5f8b-91f1-07105f4c65bc/scratchpad/v12/set/plates'); D, WIDE, SC = 1.55, 1.02, 1.5
-LX, RX, CY, TY = -.272, .272, -.030, -.142; DEC = ((np.arange(256) / 255) ** 2 * SC).astype(np.float32); s_ = np.arange(256) / 255; SRGB = np.where(s_ <= .04045, s_ / 12.92, ((s_ + .055) / 1.055) ** 2.4).astype(np.float32)
+LX, RX, CY, TY, CKY = -.272, .272, -.030, -.142, .058; DEC = ((np.arange(256) / 255) ** 2 * SC).astype(np.float32); s_ = np.arange(256) / 255; SRGB = np.where(s_ <= .04045, s_ / 12.92, ((s_ + .055) / 1.055) ** 2.4).astype(np.float32)
 x_ = np.arange(16384) / 1024 * 1.12; y_ = np.clip(x_ * (2.51 * x_ + .03) / (x_ * (2.43 * x_ + .59) + .14), 0, 1); TONE = (np.where(y_ <= .0031308, 12.92 * y_, 1.055 * y_ ** (1 / 2.4) - .055) * 255 + .5).clip(0, 255).astype(np.uint8)
 def tone(x): return TONE[np.minimum(x * 1024, 16383).astype(np.int32)]
 def encode(a, seed=0): r = np.random.default_rng(seed); return Image.fromarray((np.sqrt(np.clip(a / SC, 0, 1)) * 255 + r.uniform(0, 1, a.shape[:2])[..., None]).clip(0, 255).astype(np.uint8))
@@ -37,9 +37,10 @@ def path(keys, t):
     if not n: return k[-1][1:]
     a, b = k[-1], n[0]; u = L.ease((t - a[0]) / (b[0] - a[0])); w = math.exp(L.lerp(math.log(a[3]), math.log(b[3]), u)); q = u if abs(a[3] - b[3]) < 1e-4 else (w - a[3]) / (b[3] - a[3]); return L.lerp(a[1], b[1], q), L.lerp(a[2], b[2], q), w
 def drift(v, t): x, y, w = v; return x + w * .0022 * math.sin(t * .9 + 1) + w * .0012 * math.sin(t * 2.3), y + w * .0020 * math.sin(t * .7) + w * .0010 * math.cos(t * 1.9), w
+EDGE = -.2365          # here the metal edge of the counter begins; its ribs would look like a fault in the picture
 def hold(v):
     """keeps the picture inside the set"""
-    x, y, w = v; x0, y0, x1, y1 = REGION['master']; w = min(w, WIDE); h = w * 9 / 16; return min(max(x, x0 + w / 2), x1 - w / 2), min(max(y, y0 + h / 2), y1 - h / 2), w
+    x, y, w = v; x0, y0, x1, y1 = REGION['master']; y0 = EDGE; w = min(w, .925); h = w * 9 / 16; return min(max(x, x0 + w / 2), x1 - w / 2), min(max(y, y0 + h / 2), y1 - h / 2), w
 def cut(im, reg, v):
     """the piece of a set picture that is in view: (picture, left, top) in screen pixels"""
     x0, y0, x1, y1 = reg; cx, cy, w = v; k = W / w; h = w * 9 / 16; X = lambda x: (x - cx + w / 2) * k; Y = lambda y: (cy + h / 2 - y) * k; a, b, c, d = X(x0), Y(y1), X(x1), Y(y0); A, B, C, E = max(0, math.ceil(a)), max(0, math.ceil(b)), min(W, math.floor(c)), min(H, math.floor(d))
@@ -103,7 +104,7 @@ def lay(lin, v, p, t, light, hide=None):
     # screen -> sheet: turn back around the middle, then scale
     A, B_, C_, D_ = c * sx, -s * sx, s * sy, c * sy; ox, oy = x0 - px, y0 - py; co = (A, B_, A * ox + B_ * oy + im.width / 2, C_, D_, C_ * ox + D_ * oy + im.height / 2); q = np.asarray(im.transform((x1 - x0, y1 - y0), Image.AFFINE, co, Image.BICUBIC), np.float32); al = q[..., 3] / 255 * (1 if hi < .02 else min(1, (1 - hi) * 2.5)); col = SRGB[np.clip(q[..., :3] / np.maximum(q[..., 3:] / 255, .02), 0, 255).astype(np.uint8)]
     if hide is not None: al = al * (1 - hide[y0:y1, x0:x1])
-    b = max(1.2, (.0011 + .012 * hi) * k); sh = Image.fromarray((al * 255).astype(np.uint8)); sh = sh.reduce(4).filter(ImageFilter.GaussianBlur(b / 4)).resize(sh.size, Image.BILINEAR) if min(sh.size) > 24 else sh; o = int(round((.0007 + .010 * hi) * k)); sh = np.roll(np.asarray(sh, np.float32) / 255, (o, o), (0, 1)); z = lin[y0:y1, x0:x1]; z *= (1 - (.55 - .2 * hi) * sh * (1 if hide is None else 1 - hide[y0:y1, x0:x1]))[..., None]; al = al[..., None]; z *= 1 - al
+    b = max(1.2, (.0011 + .012 * hi) * k); sh = Image.fromarray((al * 255).astype(np.uint8)); sh = sh.reduce(4).filter(ImageFilter.GaussianBlur(b / 4)).resize(sh.size, Image.BILINEAR) if min(sh.size) > 24 else sh; o = int(round((.0007 + .010 * hi) * k)); sh = np.pad(np.asarray(sh, np.float32) / 255, ((o, 0), (o, 0)))[:sh.height, :sh.width]; z = lin[y0:y1, x0:x1]; z *= (1 - (.55 - .2 * hi) * sh * (1 if hide is None else 1 - hide[y0:y1, x0:x1]))[..., None]; al = al[..., None]; z *= 1 - al
     z += (SRGB[(q[..., :3]).clip(0, 255).astype(np.uint8)] if False else col) * light[y0:y1, x0:x1] * (al * (p.get('tint', 1.0)))
 
 # ---------- steam ----------
@@ -117,7 +118,7 @@ def fog_tex():
     return _fog
 def steam(t, seed=0, rise=1.0):
     """a wisp, 192 x 256 values 0..1; starts narrow at the bottom, gets wide and thin"""
-    a, b = fog_tex(); T = t + seed * 7.3; v = 46 * rise; f = lambda q, s, dx: (lambda k, m: (np.roll(q, (-k, dx), (0, 1)) * (1 - m) + np.roll(q, (-k - 1, dx), (0, 1)) * m))(int(math.floor(T * s)), (T * s) % 1); n = f(a, v, seed * 31) + .55 * f(b, v * 1.7, seed * 57 + int(T * 3)); n = n[:256]; y, x = np.mgrid[0:256, 0:192].astype(np.float32); u = 1 - y / 255; mid = 96 + 16 * np.sin(T * .55 + u * 3.1) * u + 9 * np.sin(T * 1.1 + u * 6) * u; wd = 15 + 46 * u; g = np.exp(-((x - mid) / wd) ** 2) * np.clip(u / .06, 0, 1) * (1 - u) ** 1.25; return (g * np.clip(n * .34 + .38, 0, 1) ** 1.6).astype(np.float32)
+    a, b = fog_tex(); T = t + seed * 7.3; v = 46 * rise; f = lambda q, s, dx: (lambda k, m: (np.roll(q, (-k, dx), (0, 1)) * (1 - m) + np.roll(q, (-k - 1, dx), (0, 1)) * m))(int(math.floor(T * s)), (T * s) % 1); n = f(a, v, seed * 31) + .55 * f(b, v * 1.7, seed * 57 + int(T * 3)); n = n[:256]; y, x = np.mgrid[0:256, 0:192].astype(np.float32); u = 1 - y / 255; mid = 96 + 16 * np.sin(T * .55 + u * 3.1) * u + 9 * np.sin(T * 1.1 + u * 6) * u; wd = 15 + 46 * u; g = np.exp(-((x - mid) / wd) ** 2) * np.clip(u / .06, 0, 1) * (1 - u) ** 1.25; return (g * np.clip(n * .24 + .42, 0, 1) ** 1.4).astype(np.float32)
 def add_steam(lin, dens, box, col):
     """adds the wisp to the picture; box in screen pixels (may hang over the edge)"""
     x0, y0, x1, y1 = (int(q) for q in box); a, b, c, d = max(0, x0), max(0, y0), min(W, x1), min(H, y1)
@@ -126,10 +127,28 @@ def add_steam(lin, dens, box, col):
     if m is None: return
     q = np.asarray(m)[b - y0:d - y0, a - x0:c - x0].clip(0, 1)[..., None]; z = lin[b:d, a:c]; z *= 1 - .35 * q; z += q * np.float32(col)
 
+# ---------- film in the coffee ----------
+def ripple(im, cx, cy, r, age):
+    """rings run over the coffee when the film comes up: the picture is pushed a little along the radius"""
+    amp = r * .050 * math.exp(-age / .75)
+    if amp < .6: return im
+    n, m = max(8, im.width // 34), max(6, im.height // 34); xs = np.linspace(0, im.width, n + 1); ys = np.linspace(0, im.height, m + 1); X, Y = np.meshgrid(xs, ys); d = np.hypot(X - cx, Y - cy) + 1e-3; q = amp * np.sin(d / r * 17 - age * 13) * np.clip(d / r * 3, 0, 1); U, V = X - (X - cx) / d * q, Y - (Y - cy) / d * q; U = U.clip(0, im.width - 1); V = V.clip(0, im.height - 1)
+    mesh = [((int(xs[i]), int(ys[j]), int(xs[i + 1]), int(ys[j + 1])), (U[j, i], V[j, i], U[j + 1, i], V[j + 1, i], U[j + 1, i + 1], V[j + 1, i + 1], U[j, i + 1], V[j, i + 1])) for j in range(m) for i in range(n)]; return im.transform(im.size, Image.MESH, mesh, Image.BILINEAR)
+def in_coffee(img, v, film, fa, c, age=9.0):
+    """the film as big as the piece of coffee that is in view: it lies in the cup from far away, stands still as soon as it has its full height, and is the whole picture at the end"""
+    cx, cy, w = v; k = W / w; x, y, r = coffee(*c); px, py, pr = (x - cx + w / 2) * k, (cy + w * 9 / 32 - y) * k, r * k * .97; x0, y0, x1, y1 = max(0, int(px - pr) - 1), max(0, int(py - pr) - 1), min(W, int(px + pr) + 2), min(H, int(py + pr) + 2); far = max(math.hypot(a - px, b - py) for a in (0, W) for b in (0, H))
+    if x1 - x0 < 4 or y1 - y0 < 4: return img
+    s = max((x1 - x0) / W, (y1 - y0) / H); mx, my = (x0 + x1) / 2 - W * s / 2, (y0 + y1) / 2 - H * s / 2; full = L.clamp((pr / H - .42) / .5)
+    q = film if s == 1 and (x0, y0, x1, y1) == (0, 0, W, H) else film.resize((x1 - x0, y1 - y0), Image.BICUBIC, box=(max(0, (x0 - mx) / s), max(0, (y0 - my) / s), min(W, (x1 - mx) / s), min(H, (y1 - my) / s))); q = ripple(q, px - x0, py - y0, pr, age)
+    if far <= pr and fa >= 1: return q
+    yy, xx = np.ogrid[y0:y1, x0:x1]; d = np.sqrt((xx - px) ** 2 + (yy - py) ** 2); m = np.clip((pr - d) / max(1.5, .0024 * k) + .5, 0, 1) * fa
+    if full < 1: g = 1 - (1 - full) * (.10 + .55 * np.clip(d / pr, 0, 1) ** 4); a = np.asarray(q, np.float32) * (g[..., None] * (1 - (1 - full) * np.float32((0, .03, .10)))); q = Image.fromarray(a.clip(0, 255).astype(np.uint8))
+    img.paste(q, (x0, y0), Image.fromarray((m * 255).astype(np.uint8))); return img
+
 # ---------- the table from above ----------
-def top(v, t, stage=False, film=None, fa=0.0):
-    """one picture of the counter. stage: the plain piece of counter for a single paper. film: the film picture that shows in the coffee, fa: how strong"""
-    v = v if stage else hold(v); wts = {n: lamp(n, t) for n in (('amb', 'mid') if stage else ('amb', 'left', 'right', 'mid', 'alarm'))}; wts = {n: w for n, w in wts.items() if w > .004} or {'amb': .01}; lin = np.zeros((H, W, 3), np.float32); th = STATE['third']; dy = None if th is None or stage or t < th[0] else -.27 * (1 - L.ease_out((t - th[0]) / th[1])); cx, cy, w = v; k = W / w
+def top(v, t, stage=False, film=None, fa=0.0, age=9.0):
+    """one picture of the counter. stage: the plain piece of counter for a single paper. film: the film picture that shows in the coffee, fa: how strong, age: seconds since it came"""
+    v = v if stage else hold(v); wts = {n: lamp(n, t) for n in (('amb', 'mid') if stage else ('amb', 'left', 'right', 'mid', 'alarm'))}; wts = {n: w for n, w in wts.items() if w > .004 and plate('nobuttons' if stage else 'master', n)} or {'amb': .01}; lin = np.zeros((H, W, 3), np.float32); th = STATE['third']; dy = None if th is None or stage or t < th[0] else -.27 * (1 - L.ease_out((t - th[0]) / th[1])); cx, cy, w = v; k = W / w
     for n, g in wts.items():
         if stage:
             im = plate('nobuttons', n).resize((W, H), Image.BICUBIC, box=stage_box(v)); bt = STATE['buttons']
@@ -149,10 +168,9 @@ def top(v, t, stage=False, film=None, fa=0.0):
         for p in sorted(ps, key=lambda p: p.get('z', 0)): lay(lin, v, p, t, e, hide)
     if not stage:
         for i, (sx, sy, g, on) in enumerate(((LX, CY, wts.get('left', 0), level('L', t) > .4), (RX, CY, wts.get('right', 0), level('R', t) > .4), (0, TY + (dy or 0), wts.get('mid', 0), dy is not None))):
-            if on and g > .05: ax, ay = (sx * 1.06 - cx + w / 2) * k, (cy + w * 9 / 32 - sy * 1.06) * k; add_steam(lin, steam(t, i, .5), (ax - .042 * k, ay - .085 * k, ax + .052 * k, ay + .020 * k), np.array((.30, .27, .22)) * min(1.2, g) * (1 - fa))
+            if on and g > .05: ax, ay = (sx * 1.06 - cx + w / 2) * k, (cy + w * 9 / 32 - sy * 1.06) * k; add_steam(lin, steam(t, i, .5), (ax - .042 * k, ay - .085 * k, ax + .052 * k, ay + .020 * k), np.array((.125, .113, .094)) * min(1.2, g) * (1 - fa))
     img = Image.fromarray(tone(lin))
-    if film is not None and fa > 0:
-        c = min(((LX, CY, level('L', t)), (RX, CY, level('R', t)), (0, TY, 1.0)), key=lambda q: (q[0] - cx) ** 2 + (q[1] - cy) ** 2); m = disc(v, *coffee(*c), .0) if w > .0672 else np.ones((H, W), np.float32); edge = disc(v, *(lambda q: (q[0], q[1], q[2] * .97))(coffee(*c)), 2.2) if w > .0672 else m; img = Image.composite(film, img, Image.fromarray((np.minimum(m, edge) * fa * 255).astype(np.uint8)))
+    if film is not None and fa > 0: img = in_coffee(img, v, film, fa, min(((LX, CY, level('L', t)), (RX, CY, level('R', t)), (0, TY, 1.0)), key=lambda q: (q[0] - cx) ** 2 + (q[1] - cy) ** 2), age)
     return img
 def stage_box(v): im = plate('nobuttons', 'amb'); x0, y0, x1, y1 = REGION['nobuttons']; x, y, w = v; w = min(w, .2899); h = w * 9 / 16; x = min(max(x, x0 + w / 2), x1 - w / 2); y = min(max(y, y0 + h / 2), y1 - h / 2); k = im.width / (x1 - x0); return ((x - w / 2 - x0) * k, (y1 - y - h / 2) * k, (x + w / 2 - x0) * k, (y1 - y + h / 2) * k)
 _third = {}

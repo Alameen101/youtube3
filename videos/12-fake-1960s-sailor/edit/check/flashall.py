@@ -1,6 +1,6 @@
-# flashall.py EDIT_DIR BUILD_DIR : runs the flash detection of render11.py on every shot, four at a time
+# flashall.py EDIT_DIR BUILD_DIR : runs the flash detection of render12.py on every shot, four at a time
 import sys, os; from multiprocessing import Pool
-edit, b = sys.argv[1:3]; os.chdir(edit); sys.path.insert(0, edit); sys.argv = ['render11.py', b]; import render11 as R
+edit, b = sys.argv[1:3]; os.chdir(edit); sys.path.insert(0, edit); sys.argv = ['render12.py', b]; import render12 as R
 def one(i):
     sh = R.SH[i]; f0, f1 = R.frames_of(sh); n = f1 - f0; out = []
     for q in R.pieces(sh): c = R.cadence(q, sh['t1'] - sh['t0']); out += sorted(R.flashes(q, n, c))

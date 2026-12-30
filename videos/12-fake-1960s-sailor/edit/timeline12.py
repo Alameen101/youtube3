@@ -18,7 +18,7 @@ AL = {s: [list(q) for q in json.load(open(os.path.join(SRC, f'align_0{s}.json'))
 SCENES = json.load(open(os.path.join(DATA, 'scenes.json'))); USED = json.load(open(os.path.join(ROOT, 'channel', 'used_film.json')))
 
 # ---------- time to think: so much silence should there be after these words (seconds) ----------
-THINK = {1: [('what ship were you on', 2.1)], 2: [('what was your rank', 1.25), ('what time is it', 2.6)], 3: [('sweepers sweepers', 2.3), ('the mail buoy watch', 1.7)], 4: [('would it be left or right', 1.4), ('which way do you run', 2.3), ('the deck is empty', 2.9)],
+THINK = {1: [('what ship were you on', 2.1)], 2: [('what was your rank', 1.25), ('what time is it', 2.6)], 3: [('sweepers sweepers', 2.3), ('the mail buoy watch', 1.7)], 4: [('would it be left or right', 1.4), ('which way do you run', 2.3), ('the deck is empty', 2.1)],
          5: [('how many buttons and why', 2.5), ('what was your service number', 2.3), ('then he stops', 1.1), ('he looks into his cup', 1.3), ("isn't it", 1.2)], 6: [('who had the rack above yours', 3.4), ("you can't remember everybody", 2.0), ('so who pays for the coffee', 2.2), ('the man on the left', 1.5, 2), ('i guess so', 1.5)]}
 AUD, DUR = {}, {}          # AUD: pieces of each recording (from, to, place in the part)
 for s in range(1, 7):
@@ -75,7 +75,8 @@ def over(name, t0, t1=None, **kw):
 # ---------- the counter ----------
 ST = C.STATE
 LEFTV, RIGHTV, NL, NR = (-.196, -.020, .305), (.196, -.020, .305), (-.124, -.012), (.124, -.012); NAP = .130; NPX = 1568 / NAP
-def row_y(i): return .141 - (640 + 245 * (i - .5)) / 20000
+PHOTO = os.path.exists(os.path.join(VID, 'media', 'mail_buoy_watch_1943.jpg'))
+def row_y(i): return C.CKY + .089 - (640 + 245 * (i - .5)) / 20000
 def line_view(i, w=.120): return (.0, row_y(i) - .006, w)
 def on(t, d=.35, **kw):
     """lamps: on(t, left=1, right=.1, mid=0, amb=.8, alarm=0)"""
@@ -155,13 +156,16 @@ def finish_up(end, te):
         if o['t1'] - o['t0'] < .4: WARN.append(f"{mmss(o['t0'])} {o['name']}: only {o['t1'] - o['t0']:.2f}s on screen")
     for i, a in enumerate(SHOTS):
         if a.get('pool'):
-            p = a['pool']; n = SHOTS[i + p['k']]
+            p = a['pool']
+            if not p['k']: continue
+            n = SHOTS[i + p['k']]
             if n['kind'] != 'film': raise SystemExit(f"{mmss(a['t0'])}: no film for the coffee")
             if p['k'] > 0: n['pre'] = round(a['t1'] - p['t'], 3)
             else: n['post'] = round(p['t'] + p['d'] - a['t0'], 3)
     seen = {}; run = None
     for i, a in enumerate(SHOTS):
         if a['kind'] == 'film': fit(a, a, i, seen)
+        elif a.get('pool') and not a['pool']['k']: fit(a['pool']['q'], dict(t0=a['pool']['t'], t1=a['t1']), i, seen)
     for i, a in enumerate(SHOTS):
         l = (a['tag'] if isinstance(a['tag'], tuple) else REELS[a['reel']][1:]) if a.get('tag') else None; r = a.get('tagright', False); py = a.get('tagy')
         if l and run and tuple(run['kw']['lines']) == tuple(l) and run['kw']['right'] == r and run['kw'].get('y') == py and abs(run['t1'] - a['t0']) < .01: run['t1'] = a['t1']

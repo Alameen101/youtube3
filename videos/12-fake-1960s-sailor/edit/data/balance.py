@@ -1,11 +1,12 @@
-# Measures the colour cast of every reel used in Video 11 and writes balance.json: per reel the colour of the darkest and of the brightest
+# Measures the colour cast of every reel used in Video 12 and writes balance.json: per reel the colour of the darkest and of the brightest
 # parts, how the middle grays lean (exponents), and how much colour to keep. Samples come from the shots in the timeline.
 # Usage: python3 -I balance.py FILM_DIR data/cast.json SHOTS.json      SHOTS.json: {reel: [file, hd, [[start, length], ...]]}
 #        python3 -I balance.py cast.json balance.json                   the measured casts -> settings for the render (table K below)
 import sys, json, math, subprocess, numpy as np
 from concurrent.futures import ThreadPoolExecutor
 # share of the cast that is taken out of the white, of the middle grays and of the black, and the colour strength
-K = {'SU': (1.0, .8, .75, 1.0), 'LI': (.72, .6, .95, .8), 'DN': (.9, .8, .85, .8), 'HK': (.9, .6, 1.05, .8), 'BD': (.22, .5, .98, .8), 'AD': (.8, .5, 1.05, .8), 'EN': (.8, .5, .95, .8), 'TI': (.8, .5, 1.0, .8), 'DS': (.7, .5, 1.05, .8), 'RV': (.8, .5, .95, .8), 'GO': (1, 0, 1, 1)}
+K = {'CH': (.9, .85, .95, .85), 'S2': (.85, .75, .95, .8), 'WL': (.5, .3, 1.0, .6), 'SK': (.9, .7, .95, .8), 'RD': (.7, .5, 1.05, .8), 'BR': (.8, .5, 1.05, .8), 'VN': (.85, .65, 1.0, .8), 'CM': (.85, .6, 1.0, .8), 'BL': (1, 0, 1.0, 1), 'PK': (1, 0, 1.0, 1), 'SG': (1, 0, 1.0, 1),
+     'FR': (.8, .5, 1.05, .8), 'DD': (.8, .5, 1.05, .8), 'IN': (.8, .5, 1.0, .8), 'BT': (.8, .5, 1.05, .8)}
 if len(sys.argv) == 3:
     o = {}
     for r, v in json.load(open(sys.argv[1])).items():
