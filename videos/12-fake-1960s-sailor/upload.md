@@ -11,7 +11,7 @@
 **9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)**
 
 ## Thumbnail
-The picture comes from ChatGPT (`thumbnail/ChatGPT thumbnail prompt - video 12.txt`), then the words are added here: ONE IS A FAKE, the word FAKE in yellow. No "REAL FOOTAGE" on it, because the picture isn't real. One thumbnail, no Test & compare.
+**Finished: `thumbnail/thumbnail_video12_USE_THIS.jpg`.** The picture comes from ChatGPT (`thumbnail/ChatGPT thumbnail prompt - video 12.txt`), the words were added here: ONE IS A FAKE, the word FAKE in yellow. No "REAL FOOTAGE" on it, because the picture isn't real. One thumbnail, no Test & compare.
 
 ## Description (paste as is)
 
