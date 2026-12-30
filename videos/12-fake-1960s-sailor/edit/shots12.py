@@ -20,7 +20,7 @@ RV = (.198, -.020, .310)
 
 def buoy(t, a, b):
     """the photo the voice speaks about: it lands, we look at the man and his hook, at the mail sack, then at the Navy's own caption"""
-    out = round(b - LEAD, 3); on(t - .1, .2, left=0, right=0, mid=1.15, amb=.95); w43 = c('nineteen forty three') if False else a - 2.0
+    out = round(b - LEAD, 3); on(t - .1, .2, left=0, right=0, mid=1.15, amb=.95)
     sheet('mailphoto', t - .30, 'mailphoto', (.1225, .1494), -.064, 0, 2.2, stage=True, d=.4, z=1, out=out); sheet('mailcard', a - .45, 'mailcard', (.1300, .0978), .072, -.004, -2.6, stage=True, d=.45, z=2, out=out)
     table(t, [(t - .1, -.030, .004, .270), (t + 1.3, -.058, .022, .172), (t + 2.3, -.058, .020, .166), (a - .7, -.060, -.026, .160), (a - .25, -.060, -.026, .159), (a + .75, .0, .0, .2890), (b + 2, .004, .0, .272)], stage=True)
     draw('mailcard', c('a learning experience') + .05, [(112, 736), (560, 722), (1020, 738), (1415, 726)], .5, L.RED, 17)
@@ -50,7 +50,7 @@ def build():
     table(t, [(t - .1, 0, -.03, .50), (t + 1.1, 0, -.112, .33), (t + 6, 0, -.120, .30)]); fx(t + .95, 'pour', .13)
     film(c('but most people'), 'SK', '6:23.0', win=('6:21.4', '6:38.6'), z=(1.04, 1.10), y=(.45, .45)); film(c('walk out without'), 'MC', '1:44.8', win=('1:43.0', '1:49.6'), y=(.25, .25), lift=66)
     t = c("we're looking for"); sheet('goal', t - .02, 'slip', (.156, .104), .160, -.166, -4.0, z=1); on(t - .1, .3, left=.2, right=.2, mid=1.2, amb=.8); G = (.096, -.150, .300)
-    table(t, [(t - .1, .06, -.160, .42), (t + 1.0, *G), (t + 8, G[0] + .006, G[1], .285)]); write('goal', c('a thousand', w=1), '1,000', 0, 0, 0, gain=0) if False else None
+    table(t, [(t - .1, .06, -.160, .42), (t + 1.0, *G), (t + 8, G[0] + .006, G[1], .285)])
     write('goal', c('a thousand') - .05, '1,000 who stay', 120, 200, 192, bold=4, cps=17); write('goal', c('by the end of'), 'by January 31', 120, 490, 192, bold=4, cps=15)
     film(c('so if you served'), 'DD', '2:04.0', win=('2:03.9', '2:08.6'), y=(.30, .30), lift=66, tag=('USS JOHN PAUL JONES', '11 APRIL 1962')); film(c('or you love'), 'CH', '2:17.2', win=('2:16.4', '2:43.5'), z=(1.02, 1.09), y=(.30, .30))
     t = c('hit subscribe'); table(t, [(t - .1, *G), (t + .8, G[0] + .022, G[1] - .006, .262), (t + 8, G[0] + .022, G[1] - .006, .25)]); on(t - .1, .3, left=.12, right=.12, mid=1.25); b = write('goal', c('hit subscribe', w=1), 'SUBSCRIBE', 120, 790, 232, col=L.RED, bold=7, cps=14, gain=.08); draw('goal', b + .05, [(130, 938), (720, 918), (1430, 942)], .30, L.RED, 18)
@@ -186,7 +186,7 @@ def build():
 
     # ===================================================== PART 6: the rack above =====================================================
     PART = 6
-    t = c('question nine') - .45; Q.append(t); CHAP.append((t, '9. The rack above yours')); e = c('the rack above yours', end=True); says(t - .05, 'B', .4); ask(c('who had the rack'), 9, '', 150) if False else None; ask(c('who had the rack'), 9, 'The rack above', 102)
+    t = c('question nine') - .45; Q.append(t); CHAP.append((t, '9. The rack above yours')); e = c('the rack above yours', end=True); says(t - .05, 'B', .4); ask(c('who had the rack'), 9, 'The rack above', 102)
     y = line_view(9); back = c('you slept under'); fx(e + .2, 'clock', .14, dur=round(back - e - .3, 2)); table(t, [(t - .1, 0, y[1] + .012, .19), (t + .9, *y), (t + 9, 0, y[1], .110)]); film(e + .25, 'BR', '2:33.5', win=('2:32.9', '2:39.0'), z=(1.0, 1.12), y=(.35, .30), lift=66)
     film(back, 'VN', '4:23.4', win=('4:22.4', '4:30.2'), z=(1.0, 1.05), y=(.40, .40)); film(c('you knew when he'), 'VN', '4:32.0', win=('4:30.6', '4:41.5'), z=(1.0, 1.05), y=(.45, .45), lift=66)
     t = c('the man on the left takes'); says(t - .1, 'L'); front(t, 'lowleft', [(t, 1.12, .5, .45), (t + 5, 1.0, .5, .5)])
@@ -200,11 +200,11 @@ def build():
     t = c('in the sixties she was'); film(t, 'JT', '5:10.4', win=('5:09.5', '5:14.8'), z=(1.0, 1.06), y=(.30, .30)); slip(c('c v a n') - .05, ['CVAN-65'], x=1430, y=840, size=140, rot=-3); fx(t, 'jet', .12)
     t = c('operations specialist that name'); on(t - .1, .2, **ON); x, y = SV(1); table(t, [(t - .1, x, y - .006, .175), (t + 9, x, y - .008, .150)], stage=True); circle('napL', t + .15, 732, nap_y(1), 634, 74, .6, L.RED, 14, 3); write('napL', c('early seventies') - .1, 'early 1970s', 944, nap_y(2) + 8, 106, L.RED, bold=4)
     t = c('in the sixties he was'); film(t, 'RD', '7:36.0', win=('7:24.0', '8:23.0'), z=(1.0, 1.06), y=(.40, .40), lift=62); slip(c('a radarman', w=1) - .05, ['radarman'], x=1410, y=840, size=138, rot=2.5)
-    t = c('and nine digits'); on(t - .1, .2, **ON); x, y = SV(7); a = c('until nineteen seventy two', w=1); table(t, [(t - .1, x, y + .004, .175), (t + 2, x, y + .006, .160), (t + 12, x, y + .006, .145)], stage=True); circle('napL', t + .15, 690, y7, 598, 74, .6, L.RED, 14, 4); write('napL', c('social security number'), 'Social Security', 330, 1270, 0, gain=0) if False else None; write('napL', a, '1972', 1310, y7 + 4, 106, L.RED, bold=4)
+    t = c('and nine digits'); on(t - .1, .2, **ON); x, y = SV(7); a = c('until nineteen seventy two', w=1); table(t, [(t - .1, x, y + .004, .175), (t + 2, x, y + .006, .160), (t + 12, x, y + .006, .145)], stage=True); circle('napL', t + .15, 690, y7, 598, 74, .6, L.RED, 14, 4); write('napL', a, '1972', 1310, y7 + 4, 106, L.RED, bold=4)
     t = c('one slip is nothing'); film(t, 'F2', '1:49.0', win=('1:47.0', '1:53.4'), z=(1.0, 1.06), y=(.50, .50)); film(c('plenty of real'), 'BR', '9:03.0', win=('9:01.0', '9:14.0'), y=(.30, .30), lift=68)
     t = c("but this man didn't"); on(t - .1, .2, **ON); a = c('and he knew three'); table(t, [(t - .1, 0, .0, .205), (a - .1, 0, 0, .195), (t + 12, 0, 0, .180)], stage=True); on(c("hadn't happened yet", end=True) + .1, .6, mid=.25, amb=.55)
     t = c('and the real one'); says(t - .1, 'R'); front(t, 'lowright', [(t, 1.0, .5, .5), (t + 4, 1.10, .5, .45)]); film(c("he didn't name his"), 'DD', '1:29.0', win=('1:18.0', '1:41.0'), z=(1.15, 1.05), x=(.5, .5), y=(.40, .40), tag=A_DD)
-    t = c('he got the buttons'); says(t - .1, 'R'); b, d = c('but he never lost'), c('never lost tommy', w=2); table(t, [(t - .1, .140, -.040, .215), (b - .1, .138, -.048, .200), (b + .9, .196, -.040, .300), (t + 14, .198, -.040, .275)], pool=dict(k=0, q=memo('BR', '3:06.3', y=(.35, .35), lift=86), t=round(b - .1, 3), d=.9))
+    t = c('he got the buttons'); says(t - .1, 'R'); b, d = c('but he never lost'), c('never lost tommy', w=2); table(t, [(t - .1, .140, -.040, .215), (b - .1, .138, -.048, .200), (b + .9, .196, -.040, .300), (t + 14, .198, -.040, .275)], pool=dict(k=0, q=memo('BR', '3:06.75', y=(.35, .35), lift=86), t=round(b - .1, 3), d=.9))
     draw('napR', d + .1, [(130, nap_y(8) + 80), (400, nap_y(8) + 72), (640, nap_y(8) + 78)], .35, L.BLUE, 20)
 
     # ---------- the Wall ----------
