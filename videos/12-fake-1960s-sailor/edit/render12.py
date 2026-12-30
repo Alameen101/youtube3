@@ -192,6 +192,10 @@ def render_shot(i):
     if src: src[0].close()
     if enc.returncode: raise SystemExit(f'encoder failed on shot {i}')
     open(out + '.ok', 'w').write(key); return i, n
+def safe(i):
+    """one bad shot must not stop the others"""
+    try: return render_shot(i)
+    except Exception as e: import traceback; return i, 'ERROR ' + repr(e) + ' ' + traceback.format_exc().splitlines()[-3].strip()
 def still(t):
     i = next(k for k, a in enumerate(SH) if a['t0'] <= t < a['t1']); img = L.finish(picture(i, t), int(t * FPS), 2.4)
     p = os.path.join(B, A.out, f'{t:07.2f}.jpg'); img.save(p, quality=90); return p, i
@@ -204,9 +208,11 @@ if __name__ == '__main__':
         sys.exit()
     todo = sorted([int(x) for x in A.only.split(',')] if A.only else range(len(SH)), key=lambda i: -(SH[i]['t1'] - SH[i]['t0']) * (1 if SH[i]['kind'] == 'film' else 3)); done = 0
     with Pool(A.jobs) as pool:
-        for i, n in pool.imap_unordered(render_shot, todo, chunksize=1):
+        bad = 0
+        for i, n in pool.imap_unordered(safe, todo, chunksize=1):
             done += 1
-            if n and done % 10 == 0: print(f'{done}/{len(SH)}', flush=True)
-    if A.only: sys.exit()
+            if isinstance(n, str): bad += 1; print('shot', i, T.mmss(SH[i]['t0']), n, flush=True)
+            elif n and done % 10 == 0: print(f'{done}/{len(SH)}', flush=True)
+    if bad or A.only: sys.exit(bool(bad))
     with open(os.path.join(B, 'list.txt'), 'w') as f: f.writelines(f"file '{os.path.abspath(os.path.join(B, 'shots', f'{i:03d}.mp4'))}'\n" for i in range(len(SH)))
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', os.path.join(B, 'list.txt'), '-c', 'copy', os.path.join(B, 'video12_silent.mp4')], check=True); print('joined', os.path.join(B, 'video12_silent.mp4'))

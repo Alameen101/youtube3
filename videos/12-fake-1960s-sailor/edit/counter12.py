@@ -131,7 +131,7 @@ def add_steam(lin, dens, box, col):
 def ripple(im, cx, cy, r, age):
     """rings run over the coffee when the film comes up: the picture is pushed a little along the radius"""
     amp = r * .050 * math.exp(-age / .75)
-    if amp < .6: return im
+    if amp < .6 or min(im.size) < 24: return im          # nothing to see in a sliver at the edge of the picture
     n, m = max(8, im.width // 34), max(6, im.height // 34); xs = np.linspace(0, im.width, n + 1); ys = np.linspace(0, im.height, m + 1); X, Y = np.meshgrid(xs, ys); d = np.hypot(X - cx, Y - cy) + 1e-3; q = amp * np.sin(d / r * 17 - age * 13) * np.clip(d / r * 3, 0, 1); U, V = X - (X - cx) / d * q, Y - (Y - cy) / d * q; U = U.clip(0, im.width - 1); V = V.clip(0, im.height - 1)
     mesh = [((int(xs[i]), int(ys[j]), int(xs[i + 1]), int(ys[j + 1])), (U[j, i], V[j, i], U[j + 1, i], V[j + 1, i], U[j + 1, i + 1], V[j + 1, i + 1], U[j, i + 1], V[j, i + 1])) for j in range(m) for i in range(n)]; return im.transform(im.size, Image.MESH, mesh, Image.BILINEAR)
 def in_coffee(img, v, film, fa, c, age=9.0):
