@@ -38,7 +38,7 @@ Two worlds that take turns. **The counter:** a diner counter from above, drawn b
 | Everybody knows the Enterprise | 83505 a jet leaves the catapult / 83455 0:18 crew along the edge |
 | But a man who won't even name his ship? | 83612 1:20 the destroyer runs away from us |
 | Now you. Your ship, her number, and your years | **83612 1:43 life ring JOHN PAUL JONES DD-932** |
-| Nope. Three bird farms here, and one tender | 83451 Enterprise 0:42, Forrestal 7:01, Lake Champlain 4:58, one word each; tender 83781 2:01 to 2:16 (look for Cascade or Gilmore) |
+| Nope. Three bird farms here, and one tender | 83451 Enterprise 0:42, Forrestal 7:01, Lake Champlain 4:58, one word each; tender **83781 2:07 to 2:13: USS Howard W. Gilmore with submarines beside her, the boy stands up in the car. PROMISED to a viewer who served on her: name on the label, "USS Howard W. Gilmore, Charleston, 1963"** |
 | A tin can is a destroyer. A bird farm is an aircraft carrier | 83451 4:19 Gyatt; 83451 7:12 Forrestal |
 | Seabees ... corpsmen with the Marines | 84759 or 86050 (unused seconds); 86669 |
 | There was already a mistake | counter, both napkins, nothing is marked |
