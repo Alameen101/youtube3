@@ -21,6 +21,7 @@
   - The channel page showed 5.9K five minutes later: it lags, as before.
   - Weaker than Video 10: new subscribers (7 against 25). Its line is only "And if you're new here, subscribe", without a reason (see `channel/VIDEO_FORMULA.md`, section 4).
 - **Channel page, 29 December 2026, 09:42 UTC (34 h 42 min):** 7,600 views, 39 likes; the owner's content list of about 06:20 UTC shows 6,500 and 5 comments (that list lags). Video 10 had 10,947 at 35 hours. No change to title or thumbnail.
+- **Channel page, 30 December 2026, 21:03 UTC (70 hours; the 48-hour check, late because the session stood still for a day):** 16,000 views, 87 likes. Since the last reading (7,600 at 34 h 42 min) that is 8,400 views in 35 hours, about 240 an hour, so it neither jumped like Video 10 (67,000 at 71 hours) nor stopped. **Decision: title and thumbnail stay.** The rule for the second thumbnail (under about 100 views an hour, or clicks under about 3.5%) is not met. There is no Studio page from this day, so clicks and watch time are not known.
 
 ## File
 - `Video11_CORRECTED_upload_this_one.mp4`: 10:48, 1920×1080, 24 fps, 296 MB, sound −14.8 LUFS. Not the earlier file of 10:51.
@@ -112,7 +113,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 
 | Measure | 1 day | About 30 hours (Studio, 29 December 2026, 04:49 UTC) | 48 hours | 7 days |
 |---|---|---|---|---|
-| Views | about 4,330 | 6,614 | | |
+| Views | about 4,330 | 6,614 | no reading at 48 h; 16,000 at 70 h | |
 | Impressions | | 21,800 | | |
 | Impressions click-through rate | | 4.8% | | |
 | Average view duration | 3:10 (at 19 hours) | not in the screenshot | | |

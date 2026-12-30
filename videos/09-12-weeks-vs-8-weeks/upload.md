@@ -106,7 +106,7 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 
 | Measure | 1 day | 48 hours | 7 days |
 |---|---|---|---|
-| Views | 15 to 18 | 65 (at 45 hours) | |
+| Views | 15 to 18 | 65 (at 45 hours) | 114 at 6.6 days, 168 at 8.0 days |
 | Impressions | | | |
 | Impressions click-through rate | | | |
 | Average view duration | | | |
@@ -121,6 +121,8 @@ Views: `python3 -I channel/track_views.py` (all readings are in `channel/views_l
 **Check, 26 December 2026, 20:10 UTC (4 days):** 77 views in Studio, 1 comment. Videos 7, 8 and 10 moved the same day, this one did not. The thumbnail decision stays on 27 December, 20:00 UTC. **Overtaken the same evening:** see "NEW title and thumbnail" at the top.
 
 **Check, 27 December 2026, 20:05 UTC (5 days):** 84 views, 0 likes. The old title is still live, so the change has not started yet. It cannot be judged on 29 December: count two and a half days from the moment it goes live.
+
+**Check, 30 December 2026, 21:03 UTC (8 days; the last planned check, one day late):** 168 views, 1 like. At the change of title and thumbnail (28 December, about 15:35 UTC) it had 94, so 74 views in 53 hours, about 33 a day; before the change about 7 a day. Faster, but small: Videos 7 and 8 also sped up in the same days (Video 8 from 1,500 to 2,700), so part of this comes from the whole channel being shown more. No further change.
 
 **Decision, 24 December 2026:** no change to the title or thumbnail before day 5 (Sunday 27 December, 20:00 UTC). If it has fewer than 100 views then, change the thumbnail (Videos 1, 2 and 4 all had about 100 or more by then). Make one with a different idea: the second choice has the same layout and words, so it would test little. If the owner's Studio numbers come first, use the rule below.
 
