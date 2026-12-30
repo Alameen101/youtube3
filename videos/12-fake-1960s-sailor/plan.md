@@ -83,3 +83,9 @@ National Archives numbers. Seen = checked on the film today. The others are from
 - The diner counter is a 3D set made in Blender (`edit/set/diner.py`); its 54 finished pictures are in `edit/set/plates`, so nothing has to be rendered again for a correction.
 - **The clue that the voice never says:** film comes up only in the coffee of the man on the right. The coffee of the man on the left stays black.
 - The scenes that were used are in `channel/used_film.json`. None of them was in an earlier video.
+
+## The finished file (30 December 2026, 23:50 UTC)
+- `Video12_9_Questions_Fake_Sailor_final.mp4`: 11:29.04, 16,537 pictures, 1920×1080, 24 fps, colours bt709, 295.9 MB; sound −14.8 LUFS, peak −1.8 dB. Checked with `edit/check/finalcheck.sh`: every picture opens, nothing black, nothing frozen.
+- Corrected at the end: the thirteen buttons land a little faster, so all of them are seen for half a second; the fourth button had the lamp in it and no anchor, now it has one (viewers look for clues in this video).
+- Thumbnail: the owner's ChatGPT picture with ONE IS A FAKE (`thumbnail/thumbnail_video12_USE_THIS.jpg`).
+- Before the upload the channel had 208 subscribers, Video 10 111,000 and Video 11 17,000 views.
