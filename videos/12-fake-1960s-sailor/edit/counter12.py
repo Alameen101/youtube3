@@ -152,7 +152,7 @@ def top(v, t, stage=False, film=None, fa=0.0, age=9.0):
     for n, g in wts.items():
         if stage:
             im = plate('nobuttons', n).resize((W, H), Image.BICUBIC, box=stage_box(v)); bt = STATE['buttons']
-            if bt and t >= bt[0]:
+            if bt and bt[0] <= t < bt[2]:
                 m = np.zeros((H, W), np.float32); [np.maximum(m, disc(v, bx, by, .0150, 3.0) * L.clamp((t - bt[0] - i * bt[1]) / .05), out=m) for i, (bx, by) in enumerate(BUTTONS) if t >= bt[0] + i * bt[1]]; im = Image.composite(plate('buttons', n).resize((W, H), Image.BICUBIC, box=stage_box(v)), im, Image.fromarray((m * 255).astype(np.uint8)))
         else:
             im = cut(plate('master', n), REGION['master'], v)[0]

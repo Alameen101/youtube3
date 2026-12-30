@@ -103,7 +103,7 @@ def mark(name, t, kind, dur, **kw): ST['props'][name]['marks'].append(dict(kind=
 def write(name, t, txt, x, y, size, col=L.BLUE, cps=15, bold=2, mid=False, rot=0.0, gain=.060):
     d = len(txt) / cps; mark(name, t, 'text', d, txt=txt, x=x, y=y, size=size, col=col, bold=bold, mid=mid, rot=rot); gain and fx(t, 'pen', gain, dur=round(max(.16, d), 2)); return t + d
 def draw(name, t, pts, dur, col=L.BLUE, w=14, x=0, y=0, gain=.060): mark(name, t, 'line', dur, pts=[(round(a, 1), round(b, 1)) for a, b in pts], x=x, y=y, w=w, col=col); gain and fx(t, 'pen', gain, dur=round(max(.12, dur), 2)); return t + dur
-def circle(name, t, cx, cy, rx, ry, dur=.55, col=L.RED, w=15, seed=1, gain=.065): return draw(name, t, L.ring_pts(cx, cy, rx, ry, seed), dur, col, w, gain=gain)
+def circle(name, t, cx, cy, rx, ry, dur=.55, col=L.RED, w=15, seed=1, gain=.065, tilt=-.06): return draw(name, t, L.ring_pts(cx, cy, rx, ry, seed, tilt=tilt), dur, col, w, gain=gain)
 def score(t, i, who, ok, col=None):
     """a tick, a cross or a question mark for a man, in line i of the check"""
     x, y = {'L': 1337, 'R': 1597}[who], 640 + 245 * (i - .5) + 4
