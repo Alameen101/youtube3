@@ -1,0 +1,29 @@
+VIDEO 13 THUMBNAIL: PROMPT FOR CHATGPT
+Video: "7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)"
+
+ChatGPT makes the PICTURE only. Claude adds the words. No upload needed.
+The sailor must be an invented man. No real person, no famous face.
+
+======================================================================
+PROMPT (copy everything between the lines)
+======================================================================
+Photorealistic 16:9 landscape photo, like a color slide from 1965. Bright daylight, strong natural colors, very sharp.
+
+A young American Navy sailor, an invented man about 20 years old, has just arrived at his new ship. He stands on the pier with a full canvas seabag on his shoulder. He is on the RIGHT side of the picture, chest up, close to the camera. His face is big, about half the height of the picture, and brightly lit. He wears a white round "Dixie cup" sailor hat and the dark blue Navy dress uniform with white stripes on the square collar and a black neckerchief. His eyes are wide open and look sideways to the left, down at the bombs. His mouth is slightly open. He looks like a man who has just understood what this ship carries.
+
+On the LEFT side, right next to him and just as close to the camera: a big stack of 1960s bombs lying on wooden pallets, held by steel straps. The bombs are dull olive green with a yellow ring near the nose and have no tail fins. The noses point to the right, toward him. There are many of them, and the rows go back to the ship.
+
+Behind them, a little out of focus: the plain gray side of a 1960s Navy cargo ship with a gangway going up.
+
+Leave the top 25% of the picture empty: only clear blue sky, with no hat, no mast and no bomb in it. Keep the bottom right corner free of anything important.
+
+Real skin, real eyes, natural hands or no hands. Nobody else in the picture. No smoke, no fire, no guns, no camouflage uniform, no flag.
+No text, no letters and no numbers anywhere, also not on the ship, the bombs or the uniform. No logos, no watermark, no border.
+
+======================================================================
+WORDS CLAUDE WILL PUT ON (don't put them in ChatGPT)
+======================================================================
+"WELCOME ABOARD" (ABOARD in yellow) on a red bar at the top.
+
+CHECK BEFORE WE USE IT: the hat and the uniform are right for the 1960s, five fingers on every hand, no strange letters
+on the ship or the bombs, the face is sharp. No "REAL FOOTAGE" and no "USS PYRO, 1965" on this picture, because it is not footage.
