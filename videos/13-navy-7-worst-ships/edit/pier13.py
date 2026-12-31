@@ -118,7 +118,8 @@ def clicked(t, on):
 def drift(t, seed=3):
     """fog clouds as seen by the camera, 0..1 (quarter size)"""
     k = ('fogn', seed)
-    if k not in _art: _art[k] = np.concatenate([L.noise(960, 270, 210, 60, seed) * .6 + L.noise(960, 270, 80, 30, seed + 1) * .4] * 2, 1)[:, :1920]
+    if k not in _art:          # the end of the cloud runs into its beginning, so no seam shows when it comes around again
+        n = L.noise(1240, 270, 210, 60, seed) * .6 + L.noise(1240, 270, 80, 30, seed + 1) * .4; w = np.linspace(0, 1, 280, dtype=np.float32); w = w * w * (3 - 2 * w); n[:, :280] = n[:, :280] * w + n[:, 960:1240] * (1 - w); _art[k] = np.concatenate([n[:, :960]] * 2, 1)
     n = _art[k]; o1, o2 = (t * 9) % 960, (t * 15 + 300) % 960; g = lambda o, dy: np.asarray(Image.fromarray(n).transform((480, 270), Image.AFFINE, (1, 0, o, 0, 1, dy), Image.BILINEAR)); return .5 * g(o1, 0) + .5 * g(o2, 0)[::-1]
 def fogged(img, name, t, thick, glow=0.0, col=FOGC):
     """thick: how much of a cloud lies between us and a thing 25 m away (0..1.5)"""
@@ -178,10 +179,14 @@ def wide(t, s):
 def knock(t, s):
     """close to the wooden hull; each knock shakes the picture a little"""
     img = load('knock', 'amb') * 1.4 + load('knock', 'pier') * 2.3; img = img + bloom(img); e = sum(math.exp(-(t - a) / .055) * math.cos(2 * math.pi * 17 * (t - a)) for a in s['at'] if 0 <= t - a < .5); im = push(develop(img), t, s['t0'], 1.10, .012, .30, .40); dx = int(round(7 * e)); return im if not dx else Image.fromarray(np.roll(np.asarray(im), (dx // 2, dx), (0, 1)))
+RIVER = (1.0, 2.2)
 def river(t, s):
     """the hotel in the river at night; at s['at'] something goes off under the water. boat: (from, to) a small lamp that goes around the ship"""
-    k = ('river',)
-    if k not in _c: _c[k] = load('river', 'amb') * 1.0 + load('river', 'pier') * 2.2
+    on = 1.0          # 'off': [(time, part of the lamps that still burns)], somebody puts the light out
+    for q, v in s.get('off', ()):
+        if t >= q: on = v
+    k = ('river', on)
+    if k not in _c: _c[k] = load('river', 'amb') * RIVER[0] + load('river', 'pier') * RIVER[1] * on
     img = _c[k].copy(); y0 = int(H * s.get('water', .625)); yy = np.arange(y0, H, dtype=np.float32); d = (yy - y0) / (H - y0); a = 1.5 + 6 * d; hit = 0.0
     for q in s['at']:
         u = t - q
@@ -190,6 +195,7 @@ def river(t, s):
     if s.get('boat'):
         a, b = s['boat']; u = (t - a) / (b - a); bx = W * L.lerp(1.04, .52, u); by = y0 + 26 + 4 * math.sin(2.1 * t); q = np.zeros((H // 8, W // 8), np.float32); yy, xx = np.mgrid[0:H // 8, 0:W // 8].astype(np.float32); d = np.sqrt((xx * 8 + 4 - bx) ** 2 + (yy * 8 + 4 - by) ** 2); g = 3.2 * np.exp(-(d / 9) ** 2) + .25 * np.exp(-d / 34) + .06 * np.exp(-d / 150) + .5 * np.exp(-(((xx * 8 - bx) / 10) ** 2 + ((yy * 8 - by - 92) / 60) ** 2)) * (.6 + .4 * math.sin(9 * t)); img = img + big(g)[..., None] * np.float32((1.0, .90, .66))
     img = fogged(img, 'river', t, s.get('fog', .10), .3); img = img + bloom(img); im = push(develop(img), t, s['t0'], s.get('z', 1.03), .004, s.get('x', .5), s.get('y', .55)); e = hit * math.sin(2 * math.pi * 11 * t); dy = int(round(5 * e)); return im if not dy else Image.fromarray(np.roll(np.asarray(im), dy, 0))
+GONE = (2.2, 3.6, .9, 1.35)          # night light, lamps of the pier, lamp above the brow, light in the fog
 def gone(t, s):
     """the brow that leads to nothing, seen from its foot"""
-    dawn = L.track(s['dawn'], t)[0] if s.get('dawn') else 0.0; img = load('gone', 'amb') * (1.3 + 7.5 * dawn) + load('gone', 'pier') * (2.4 - 1.2 * dawn) + load('gone', 'brow') * .45; img = fogged(img, 'gone', t, L.track(s['fog'], t)[0] if s.get('fog') else .5, .5, FOGC * (1 + 9 * dawn)); img = img + bloom(img); return push(develop(img), t, s['t0'], s.get('z', 1.0), s.get('zv', .008), .45, .5)
+    dawn = L.track(s['dawn'], t)[0] if s.get('dawn') else 0.0; img = load('gone', 'amb') * (GONE[0] + 6.5 * dawn) + load('gone', 'pier') * (GONE[1] - 1.8 * dawn) + load('gone', 'brow') * GONE[2]; img = fogged(img, 'gone', t, L.track(s['fog'], t)[0] if s.get('fog') else .5, .9, FOGC * (GONE[3] + 9 * dawn)); img = img + bloom(img); return push(develop(img), t, s['t0'], s.get('z', 1.0), s.get('zv', .008), .45, .5)

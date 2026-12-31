@@ -19,15 +19,15 @@ Research: `research/REPORT_2026-12-31_video13_topic.md` (topic, back-test, title
 1. "Worst" means the worst luck, never bad men. The voice says so early ("That's no insult to the crews").
 2. **Never point at a man in the film as Rick.** We can't tell who he is. The oath film gets a label with what it really shows.
 3. The Pueblo is told calmly: no beatings, no fighting in pictures, nothing about today's politics.
-4. When the voice names a ship, the picture shows that ship, or something neutral. For Mattaponi, Washoe County, Rainier and Nitro no film was found: neutral pictures and the painted name.
+4. When the voice names a ship, the picture shows that ship, or something neutral. For Mattaponi, Rainier and Nitro no film was found: neutral pictures or the painted name.
 5. Leave out: fires on carriers, ships that were lost with men, the later story of the Harnett County, the loss of the USS Force, the mining of the Westchester County.
 6. No sick-bay patients (reel 86625, shots 25 to 29) and no prisoners (reel 87747).
 
 ## Nothing repeated (owner's rule, 27 December 2026)
 
-- **Film:** none of the reels below was ever shown (checked with `channel/used_film.py` on 31 December). Exceptions: 83781 was used at 2:11 to 3:30 only, so take the sailor on the ladder (shot 7).
-- **New lettering:** white hull letters with a black shadow, painted on haze gray steel.
-- **New tricks:** (1) a signalman's lamp blinks the letters in real Morse code; (2) the letters are painted on a bow, three seconds to guess; (3) the marks card with seven lines, the last one stays empty; (4) the picture leans over to 45 degrees and back, with the needle of a real roll gauge; (5) the names of all ships of a kind roll by, so that viewers look for theirs; (6) three knocks on wood; (7) dull thumps under dark water; (8) a ship becomes a razor blade.
+- **Film:** none of the reels below was ever shown (checked with `channel/used_film.py` on 31 December). 84581 (USS Henderson) was in Video 10 with other scenes; here only 7:40, a sailor asleep on deck.
+- **New lettering:** white letters on a dark blue canvas banner, like the one on a real gangway; gold letters on the black silk ribbon of a sailor's cap for every label.
+- **New tricks (as built):** (1) a foggy Navy pier at night, made in 3D, with seven berths; berth 7 is number seven, and we walk up to each one; (2) the ship's signal lamp blinks the letters in real Morse code, and they appear on the banner of the gangway, a few seconds to guess before the word is painted on; (3) a berth board with enamel plates on brass hooks keeps the marks, the last hook stays empty; (4) the picture leans over to 45 degrees and back, with a brass roll gauge (our own drawing); (5) walls with the names of all ships of a kind, so that viewers look for theirs; (6) three knocks on the wooden hull; (7) dull thumps under dark water; (8) a ship becomes a razor blade; (9) the crew paints over the banner: LARGE, SLOW TARGET and WELCOME ABOARD; (10) the neon sign of the floating hotel goes on, and later the light goes out; (11) the ship at berth 1 goes in the fog, and only the gangway is left.
 - **Morse:** A .-   B -...   E .   G --.   L .-..   M --   O ---   P .--.   R .-.   S ...   T -
 - **Not again:** everything in the list in `channel/VIDEO_FORMULA.md`, section 7.
 
@@ -36,35 +36,32 @@ Research: `research/REPORT_2026-12-31_video13_topic.md` (topic, back-test, title
 | Part | What we see | Reel and shot |
 |---|---|---|
 | 1 | A sailor takes the oath, USS Skate, 1959 | 83019 (428-NPC-27371), shots 3 and 5 |
-| 1 | Sailors come aboard with sea bags | 23929 (1950), 86051 (1966); 87850 only as old film (1930) |
-| 1 | USS Banner (AGER-1), sister ship of the Pueblo, from the air | 86142 (428-NPC-39437), shot 11 |
-| 1 | A ship is cut up for scrap, 1926 | 91942, 91945, 91946, 91947 (Ford film, FC-FC-1658 and others) |
-| 1 | Old destroyers laid up in San Diego, about 1951 | 75544 (428-NPC-492), 75545 |
+| 1 | Sailors come aboard with sea bags | 23929 (1950) |
+| 1 | A ship is cut up for scrap, 1926 | 91942 (Ford film, FC-FC-1658) |
+| 1 | Old destroyers laid up in San Diego, March 1951 | 75544 (428-NPC-492) |
 | 1 | A signalman with his lamp | 84410 shot 9, 86706 shot 1, 86702 shots 5 and 6 |
-| 1 | A sailor on a ladder paints a ship's number | 83781 shot 7 |
 | 1 | Hassayampa fuels USS Firm (MSO-444), then USS Midway | 84434 (428-NPC-35274), shots 1 to 19 |
 | 1 | Hoses, valves, crates of ice cream | 86521, 84415 shots 16 to 19 |
 | 1 | USS Tolovana (AO-64) in heavy sea, 1950s | 80601 (428-NPC-17088), shot 3 |
 | 1 | USS Bradley (DE-1041), the ship of the officer who wrote the line | 86142, shots 5 and 6 |
-| 1 | USS Kitty Hawk | 85180, 85181, 85182 or 86198: choose seconds that were never shown |
+| 1 | USS Kitty Hawk, 13 May 1966 | 85180 (428-NPC-36827) at 4:46 |
 | 2 | USS Bayfield off Utah Beach, June 1944 | 87416 (428-NPC-43209), shots 2, 23 to 26 |
 | 2 | USS Bayfield off Vietnam, September 1965: Marines at the rail, faces, two men with swabs, landing craft | 84619 (428-NPC-35666), shots 1, 2, 4, 5, 26 to 36, 41 to 46 (not 17 and 25) |
 | 2 | A tank landing ship on a beach, tank landing ships in heavy sea, 1945 | 79357 (428-NPC-12553) |
-| 2 | The needle of a roll gauge in heavy sea, 1945 | 78188 (428-NPC-7670), shot 3 |
+| 2 | USS Washoe County herself, March 1966 (found on 31 December) | 85031 (428-NPC-36582) |
+| 2 | USS Waldo County, a tank landing ship at the beach, 1969 | 87783 (428-NPC-44703) |
 | 2 | USS Harnett County in the river, 1967 | 86683 shots 3 to 10, 86702 shots 3 to 21, 86706 shots 1 to 11, 86673 shots 18 to 22 |
 | 3 | USS Pyro and USS Coral Sea, bombs, May 1965 | 84415 (428-NPC-35244) shots 1 to 3 and 13; 84410 (428-NPC-35224) shots 10 to 16 |
 | 3 | The crew of the Pyro, December 1965 | 84767, shots 29 to 44 |
-| 3 | More ammunition work | 85516 |
 | 4 | A wooden minesweeper is built, San Diego, 1952: wooden pegs, saw, ribs, launch | 80444 (428-NPC-16660), shots 1 to 16 and 24 |
-| 4 | USS Loyalty (MSO-457) and her crew, April 1966 | 85118 (428-NPC-36711), 85115 |
-| 4 | USS Excel (MSO-439), USS Esteem (MSO-438) | 84798 shot 21, 84811 shots 3 to 8 |
+| 4 | USS Loyalty (MSO-457) and her crew, April 1966 | 85118 (428-NPC-36711) |
 | 4 | The exercise off Korea, November 1968: boat hook, practice mine, man on the ladder | 86839 (428-NPC-41259), shots 4 to 7, 14, 19, 20, 23 to 29 (label: USS Phoebe, MSC-199; shots 1 to 3, 21 and 22 are Korean ships) |
 | 5 | USS Nueces, September 1968: supper, library, dentist, the book | 86625 (428-NPC-40733), shots 1 to 24 |
 | 5 | USS Benewah comes in, 23 April 1967 | 85655 (428-NPC-38195), shots 1 to 15 |
-| 5 | River boats, dusk and night | 86678, 86679, 86691 |
-| 6 | The homecoming, 23 December 1968 | 32934 (111-LC-54692), 32932 (111-LC-54690) |
+| 5 | River boats | 86706 (428-NPC-40926), 86678 (428-NPC-40898) |
+| 6 | The homecoming, 23 December 1968 | 32934 (111-LC-54692) |
 | 6 | The crew at home: lighters and an ashtray with "USS PUEBLO (AGER-2)" | 86848 (428-NPC-41277), shots 1 to 5, 13, 19 |
-| 6 | The Pueblo herself | a real photo from the National Archives, to be found for the edit |
+| 6 | Three real photos: a sailor shows his family a picture of the Pueblo, the crew in San Diego, the crew at Kimpo Air Base | 428-N-1140182, 428-N-1140133, 428-KN-18014 |
 
 ## Facts and sources
 
