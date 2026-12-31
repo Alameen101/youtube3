@@ -89,3 +89,13 @@ National Archives numbers. Seen = checked on the film today. The others are from
 - Corrected at the end: the thirteen buttons land a little faster, so all of them are seen for half a second; the fourth button had the lamp in it and no anchor, now it has one (viewers look for clues in this video).
 - Thumbnail: until 31 December the picture from ChatGPT with ONE IS A FAKE; since then our own from real film, QUESTION 9 GOT HIM (`thumbnail/thumbnail_video12_NEW_question_9.jpg`).
 - Before the upload the channel had 208 subscribers, Video 10 111,000 and Video 11 17,000 views.
+
+## Numbers after the new thumbnail (Studio, 31 December 2026)
+
+| Time (UTC) | Age | Views | Clicks on the picture | Average view | Note |
+|---|---|---|---|---|---|
+| 08:54 | 8 h 51 min | 96 | 2.6% | 5:40 | old picture |
+| 11:15 | 11 h 9 min | 113 | 2.7% | 5:28 | old picture; the new one went up between 11:15 and 12:41 |
+| 17:01 | 17 h | 190 | 3.6% (since the start, so the new picture alone is higher) | 4:59 (43%) | 1.6K impressions, 14 views in the last hour, 81% home page, 13% suggested, 8.7 hours, no new subscriber yet |
+
+Decision: the new picture stays. Next look: 1 January, about noon.
