@@ -135,9 +135,10 @@ def light(name, w):
         if a is None: continue
         out = a * k if out is None else out + a * k
     return out
-def push(img, t, t0, z=1.0, zv=.0035, x=.5, y=.5, still=False):
-    """small movements of somebody who stands there, and a slow way in"""
-    k = 1 / (z * (1.012 + zv * max(0, t - t0))); k = min(k, .995); sx, sy = (0, 0) if still else (.0016 * math.sin(1.1 * t) + .0008 * math.sin(2.7 * t), .0016 * math.sin(.83 * t + 1) + .0006 * math.sin(2.1 * t)); bw, bh = W * k, H * k; x0 = L.clamp((W - bw) * x + sx * W, 0, W - bw); y0 = L.clamp((H - bh) * y + sy * H, 0, H - bh); return img.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + bw, y0 + bh))
+def frame(t, t0, z=1.0, zv=.0035, x=.5, y=.5, still=False):
+    """the part of the picture that is seen: small movements of somebody who stands there, and a slow way in"""
+    k = 1 / (z * (1.012 + zv * max(0, t - t0))); k = min(k, .995); sx, sy = (0, 0) if still else (.0016 * math.sin(1.1 * t) + .0008 * math.sin(2.7 * t), .0016 * math.sin(.83 * t + 1) + .0006 * math.sin(2.1 * t)); bw, bh = W * k, H * k; x0 = L.clamp((W - bw) * x + sx * W, 0, W - bw); y0 = L.clamp((H - bh) * y + sy * H, 0, H - bh); return x0, y0, x0 + bw, y0 + bh
+def push(img, *a, **k): return img.resize((W, H), Image.BICUBIC, box=frame(*a, **k))
 def berth(name, t, s):
     """one berth. s: num, n (letters), stop (time the camera stands), lamp (time the light above the banner comes on), let=[(time, letter)], word=(time, text), over=[(time, (text, colour))],
     sig=[(from, to)], red/neon/fog/dawn/dark = [(time, value)] tracks, gone=(from, to): the ship goes in the fog, zoom/x/y tracks"""
@@ -164,7 +165,8 @@ def walk(name, t, s):
     """the way along the pier to the brow; the last picture is reached at s['stop']"""
     K = walkcams()[name]; n = len(K['walk']); i = int(round(n - 1 - (s['stop'] - t) * 24)); i = min(n - 1, max(0, i)); a = np.load(os.path.join(WALK, name, f'{i:03d}.npy')).astype(np.float32); h, w = a.shape[:2]; img = big(a, mode=Image.BICUBIC); img = np.clip(img, 0, None); dk = L.track(s['dark'], t)[0] if s.get('dark') else 1.0; img *= 3.9 * dk; P = np.array(K['walk'][i]); wb = warp(banner_art(s.get('n', 0), '', None), quad(P, K['banner'])) if ahead(P, K['banner']) else None; times(img, wb); times(img, warp(sign_art(s['num']), quad(P, K['sign'])) if ahead(P, K['sign']) else None)
     if K.get('neon') and ahead(P, K['neon']): times(img, warp(neon_art(False), quad(P, K['neon'])), add=.6)
-    k = L.clamp((i - (n - 6)) / 5); img = img + bloom(img); im = develop(img)
+    k = L.clamp((i - (n - 6)) / 5); img = img + bloom(img); im = develop(img); e = L.ease(L.clamp((i - (n - 28)) / 20)); tr = lambda q, d: L.track(s[q], t)[0] if s.get(q) else d
+    if e > 0: im = im.resize((W, H), Image.BICUBIC, box=tuple(u * e + v * (1 - e) for u, v in zip(frame(t, s['stop'], tr('zoom', 1.0), s.get('zv', .0025), tr('x', .30), tr('y', .35)), (0, 0, W, H))))      # the part that the standing picture shows
     if k > 0: im = Image.blend(im, berth(name, t, s), L.ease(k))
     return im
 def ahead(P, pts): return all((P @ np.array([*p, 1.0]))[2] * np.sign((P @ np.array([-2.0, 0, 1.5, 1.0]))[2]) > .3 for p in pts)
