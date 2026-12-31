@@ -177,9 +177,10 @@ def wide(t, s):
         v = clicked(t, a)
         if v > 0: img = img + load('wide', f'l{k}') * WIDE[1] * v
     img = fogged(img, 'wide', t, s.get('fog', .22), .5, FOGC * WIDE[2]); img = img + bloom(img); return push(develop(img), t, s['t0'], s.get('z', 1.0), s.get('zv', .010), s.get('x', .5), s.get('y', .55))
+KNOCK = (2.3, 3.4)
 def knock(t, s):
     """close to the wooden hull; each knock shakes the picture a little"""
-    img = load('knock', 'amb') * 1.4 + load('knock', 'pier') * 2.3; img = img + bloom(img); e = sum(math.exp(-(t - a) / .055) * math.cos(2 * math.pi * 17 * (t - a)) for a in s['at'] if 0 <= t - a < .5); im = push(develop(img), t, s['t0'], 1.10, .012, .30, .40); dx = int(round(7 * e)); return im if not dx else Image.fromarray(np.roll(np.asarray(im), (dx // 2, dx), (0, 1)))
+    img = load('knock', 'amb') * KNOCK[0] + load('knock', 'pier') * KNOCK[1]; img = img + bloom(img); e = sum(math.exp(-(t - a) / .055) * math.cos(2 * math.pi * 17 * (t - a)) for a in s['at'] if 0 <= t - a < .5); im = push(develop(img), t, s['t0'], 1.10, .012, .30, .40); dx = int(round(7 * e)); return im if not dx else Image.fromarray(np.roll(np.asarray(im), (dx // 2, dx), (0, 1)))
 RIVER = (1.0, 2.2)
 def river(t, s):
     """the hotel in the river at night; at s['at'] something goes off under the water. boat: (from, to) a small lamp that goes around the ship"""

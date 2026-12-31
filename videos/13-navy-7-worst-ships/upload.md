@@ -1,7 +1,7 @@
 # Video 13: title, thumbnail, description and upload settings
 
 ## File
-- `Video13_7_Worst_Ships_final.mp4`: 11:49, 1920×1080, 24 fps.
+- `Video13_7_Worst_Ships_final.mp4`: 11:52, 1920×1080, 24 fps.
 - Subtitles: `subtitles.en.srt`. Chapters: `chapters.txt`.
 - Every moving picture of ships and men is real film from the U.S. National Archives, and the three photos of the Pueblo's crew are real Navy photos. No AI images. No scene from Videos 1 to 12 was used again.
 - New in this video: a foggy Navy pier at night, made in 3D. Berth 7 to berth 1. A signal lamp blinks the letters in real Morse code, the banner on the gangway shows the answer, and a board with enamel plates keeps the marks.
@@ -79,7 +79,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Tags | US Navy ships, worst Navy ships, Navy veterans, 1960s Navy, Vietnam draft, oiler, attack transport, LST, ammunition ship, USS Pyro, minesweeper, MSO, barracks ship, USS Pueblo, brown water navy, Mekong Delta, tin can sailor, sea stories, Vietnam veterans, Navy history, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
 | **Pinned comment** | "What did your orders say? Write down her name, and the year. At 1,000 subscribers we read your ships out loud, one by one. And if we got her mark wrong, correct it." |
-| End screen | Studio → Video 13 → Editor → End screen → **Import from video → Video 12**. The two places are the same: the video (Video 10, "7 Worst Places the Navy Sent You") on the painted board at the upper right, Subscribe in the brass ring below the middle. Then press play once: both must start after 11:32 |
+| End screen | In the upload window, on the page "Video elements", next to "Add an end screen": **Import from video → Video 12**. (Later: Studio → Content → Video 13 → End screen → Import from video.) The two places are the same as in Video 12: the video (Video 10, "7 Worst Places the Navy Sent You") on the painted board at the upper right, Subscribe in the brass ring below the middle. The end card is exactly the last 20 seconds, 11:32 to 11:52, so both fit |
 | Playlist | "The 1960s Navy (Real Footage)", with Videos 8, 10, 11 and 12 |
 
 ## After it is live
