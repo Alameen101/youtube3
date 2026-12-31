@@ -83,7 +83,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Playlist | "The 1960s Navy (Real Footage)", with Videos 8, 10, 11 and 12 |
 
 ## After it is live
-- **Video 10** (118,897 views and still running): pinned comment and end screen lead to this video now.
+- **Video 10** (118,897 views and still running): write a new answer under our own pinned comment there, with the link to this video. **Its end screen stays as it is (Video 8):** the voice and the words at its end announce "Why Sailors Called Them Tin Cans".
 - Answer every comment in the first two days. **Write down every ship and year from the comments** (no names of viewers) for the roll call at 1,000 subscribers.
 - After two days: clicks and average view against Video 10 (4.9%, 4:30) and Video 12 (2.7%, 5:28), new subscribers per 1,000 views, and the watch graph from 0:32 to 1:02, where the subscribe ask is.
 
