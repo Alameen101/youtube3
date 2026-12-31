@@ -99,7 +99,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Playlist | "The 1960s Navy (Real Footage)", with Videos 8 and 10 |
 
 ## After it is live
-- **Video 10, end screen:** put this video in it. Its viewers are the same men.
+- **Video 10, end screen:** stays as it is (Video 8). The first note here said to put this video in it; that was wrong, because the voice at the end of Video 10 announces Video 8.
 - **Video 10, pinned comment:** answer it yourself with one line: "Here is the video about the chief: https://youtu.be/ORODUVaWhAM".
 - Answer every comment in the first two days.
 

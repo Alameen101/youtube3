@@ -9,7 +9,7 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - **Never again:** Cold War strategy, machines, "what if" stories (Videos 1 to 6, all flat).
 - **No "vs" titles and no two numbers in a title** (Video 9 stood still at 77 views; on channels up to 650 subscribers 55% of "vs" titles stay under 100 views, against 28% of all). Better forms there: "What happened ..." (71% over 1,000) and "Why ..." (none under 100). Few videos each, so a guide, not a law.
 - ~~No "part 2" of a hit right after it. Same service with another angle, or the other service.~~ **Wrong, corrected 31 December 2026:** see "After a big hit, make its brother" below.
-- **The end screen leads to the video that is closest in subject.** Videos 7 and 8 lead to Video 6, another subject: about 1,200 views brought it 5.
+- **The end screen leads to the video that is closest in subject.** Videos 7 and 8 lead to Video 6, another subject: about 1,200 views brought it 5. **Once a video is out, its end screen stays:** its voice and the words on its end card name that one video. A newer video reaches the viewers of an old one through the pinned comment there, never through the old end screen.
 - **Open with one man and one decision that goes wrong** (Max in Video 10), not with a document. To be checked with the retention graph.
 
 **Changed 29 December 2026 after the study of our viewers and of what brings subscribers** (`research/STUDY_2026-12-29_viewers_and_subscribers.md`):

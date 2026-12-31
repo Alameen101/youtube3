@@ -4,7 +4,7 @@
 #   set      the pier, the board, the gauge and the blade: art, Blender pictures (12 views with their lamps, 8 walks; about three hours on 4 cores). BLENDER_PY is a python that has the bpy module
 #   voice    media/audio/01.mp3 ... 06.mp3: differences with the script, time of every word, shot list with its warnings, hidden cuts, flashes, pictures that go too soon
 #   render   picture (about 25 minutes on 4 cores) with the sound program beside it
-#   check    four moments of every shot (BUILD_DIR/look_*.jpg), flashes, black or frozen picture, loudness of every sound
+#   check    four moments of every shot (BUILD_DIR/look_*.jpg), flashes, black or frozen picture, jumps inside a scene, loudness of every sound
 #   final    two passes, right HD colours, about 295 MB (about 18 minutes)
 set -e
 E="$(cd "$(dirname "$0")" && pwd)"; V="$(dirname "$E")"; B="$(mkdir -p "$2" && cd "$2" && pwd)"; export FILM_DIR="$3" SET_DIR="$B/set" PROPS_DIR="$B/props" PHOTO_DIR="$B/photos" PYTHONDONTWRITEBYTECODE=1; cd "$E"
@@ -21,7 +21,7 @@ render) python3 audio13.py "$B" > "$B/audio.log" 2>&1 & python3 render13.py "$B"
 check)
   python3 check/strip.py "$E" "$B" look_a 0 114 & python3 check/strip.py "$E" "$B" look_b 114 999 & wait
   python3 check/flash.py "$B/video13_silent.mp4" & python3 check/spots.py "$B/video13_silent.mp4" & wait
-  python3 check/levels.py "$E" "$B" ;;
+  python3 check/innercuts.py "$E" "$B"; python3 check/levels.py "$E" "$B" ;;
 final)
   cd "$B"; O=Video13_7_Worst_Ships_final.mp4; D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video13_silent.mp4); R=$(python3 -c "print(int(min(4200, 295*8*1000/$D - 192)))")
   F="zscale=matrixin=170m:rangein=limited:matrix=709:range=limited,format=yuv420p"; X="-c:v libx264 -preset slow -b:v ${R}k -maxrate 7500k -bufsize 12000k -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv"; echo "length $D s, $R kb/s, start $(date +%T)"
