@@ -82,14 +82,18 @@ def silk(w, h, seed=0): n = noise(w, h, 420, 200, seed); a = 8 + 10 * n; return 
 def persp(q, w=W, h=H):
     """numbers for Image.transform: q = the four corners (tl, tr, br, bl) in the source for the four corners of the picture"""
     d = ((0, 0), (w, 0), (w, h), (0, h)); A = []; [A.extend(([x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y])) for (x, y), (u, v) in zip(d, q)]; return np.linalg.solve(np.float64(A), np.float64([c for p in q for c in p]))
-def names(img, t, t0, t1, rows=(), star=None, foot=None, seed=1, speed=46, size=84):
-    """rows of cap ribbons with ship names that pass; star: (time, name) comes to rest in the middle and shines; foot: a small line of gold at the bottom"""
-    n = len(rows); pw, ph = 2500, 1406; g = Image.new('RGB', (pw, ph), (7, 9, 16)); hh = int(size * 1.5); step = ph / n; rng = np.random.default_rng(seed); s = 0.0 if not star else ease((t - star[0] + .15) / .45)
+def names(img, t, t0, t1, rows=(), star=None, stars=(), foot=None, seed=1, speed=46, size=84):
+    """rows of cap ribbons with ship names that pass; star or stars: (time, name) comes to rest in the middle and shines; foot: a small line of gold at the bottom"""
+    stars = [star] if star else list(stars)
+    n = len(rows); pw, ph = 2500, 1406; g = Image.new('RGB', (pw, ph), (7, 9, 16)); hh = int(size * 1.5); step = ph / n; rng = np.random.default_rng(seed); s = 0.0 if not stars else ease((t - stars[0][0] + .15) / .45)
     for i, row in enumerate(rows):
-        row = [r if r.startswith('U.S.') else 'U.S.S. ' + r for r in row]; r = ribbon(' | '.join(row) + ' |', size, pad=0, tail=False, gold=1.0 if not star else lerp(.80, .42, s), width=None); w = r.shape[1]; k = -1 if i % 2 else 1; v = speed * (1 + .35 * rng.random()); off = (k * v * (t - t0) + rng.random() * w) % w; q = np.concatenate([r] * (int(math.ceil(pw / w)) + 1), 1); a = int(off); im = waved(q[:, a:a + pw], t, 3.4, 610, i * 1.7, .42); g.paste(im, (0, int(step * (i + .5) - im.height / 2)), im)
+        row = [r if r.startswith('U.S.') else 'U.S.S. ' + r for r in row]; r = ribbon(' | '.join(row) + ' |', size, pad=0, tail=False, gold=1.0 if not stars else round(lerp(.80, .42, s), 1), width=None); w = r.shape[1]; k = -1 if i % 2 else 1; v = speed * (1 + .35 * rng.random()); off = (k * v * (t - t0) + rng.random() * w) % w; q = np.concatenate([r] * (int(math.ceil(pw / w)) + 1), 1); a = int(off); im = waved(q[:, a:a + pw], t, 3.4, 610, i * 1.7, .42); g.paste(im, (0, int(step * (i + .5) - im.height / 2)), im)
     a = 60 * math.sin(.35 * (t - t0)); img = g.transform((W, H), Image.PERSPECTIVE, persp(((230 + a, 60), (pw - 330 + a, 170), (pw - 60 + a, ph - 40), (90 + a, ph - 150))), Image.BICUBIC)
-    if star and s > 0:
-        img = dim(img, .30 * s); r = ribbon('U.S.S. ' + star[1], 150, pad=70, gold=1.12); im = waved(r, t, 4.2, 780, .4, .30); f = unrolled(im, ease_out((t - star[0]) / .55)); lay(img, f, (W - im.width) / 2, H / 2 - im.height / 2, off=(8, 22), blur=16, strength=.8)
+    if s > 0:
+        img = dim(img, .30 * s); q = 150 if len(stars) == 1 else 128
+        for i, (a, name) in enumerate(stars):
+            u = ease_out((t - a) / .55)
+            if u > .01: r = ribbon('U.S.S. ' + name, q, pad=int(q * .47), gold=1.12); im = waved(r, t, 4.2, 780, .4 + i, .30); lay(img, unrolled(im, u), (W - im.width) / 2, H / 2 + (i - (len(stars) - 1) / 2) * q * 1.92 - im.height / 2, off=(8, 22), blur=16, strength=.8)
     if foot: r = ribbon(foot, 40, gold=.95); im = waved(r, t, 2, 480, 0); u = ease_out((t - t0 - .15) / .5); lay(img, unrolled(im, u), (W - im.width) / 2, H - 118)
     return img
 def blank(img, t, t0, t1, lines=(), sizes=(150, 72), y=.46, t_line=()):
@@ -149,13 +153,14 @@ def board(t, cam, rows, light=1.0):
         for txt, on in r.get('let', ()):
             for i, ch in enumerate(txt): hang(img, ch, X(LET[i]), Z(zz), px, fall(t, on[i] if isinstance(on, (list, tuple)) else on + .09 * i), 1.1 * math.sin(k * 5 + i * 2.3))
         for txt, on, off in r.get('num', ()):
-            for i, ch in enumerate((txt[0], txt[2])): hang(img, ch, X(DIG[i]), Z(zz), px, fall(t, on + .16 * i, None if off is None else off + .05 * i), 1.3 * math.sin(k * 3 + i * 1.9 + 1))
+            for i, ch in enumerate((txt[0], txt[2])): hang(img, ch, X(DIG[i]), Z(zz), px, fall(t, on[i], None if off is None else off + .05 * i), 1.3 * math.sin(k * 3 + i * 1.9 + 1))
     return img
 GX = (-.60, -.20, .20, .60)
-def goal(t, cam, on, sub=None):
-    """a second, smaller board: 1 0 0 0 on four hooks. cam as in board(), the picture is 2 units wide"""
-    x, z, w = track(cam, t); hh = w * 9 / 16; px = W / w; k = 1920 * 1.5 / 2; b = prop('goal').convert('RGB'); K = b.width / 2; it = [(int(K), int(K * (.5625 - .425)), 'SUBSCRIBERS', int(K * .115), 'mm', 1.0), (int(K), int(K * (.5625 + .430)), 'BY JANUARY 31', int(K * .092), 'mm', .92)]; box = ((x - w / 2 + 1) * K, (.5625 - z - hh / 2) * K, (x + w / 2 + 1) * K, (.5625 - z + hh / 2) * K); img = view_of(b, box).point([min(255, int(i * 1.2)) for i in range(256)] * 3); img.paste(Image.new('RGB', (W, H), (226, 221, 204)), (0, 0), view_of(painted(b.size, tuple(it), 9), box))
-    for i, ch in enumerate('1000'): hang(img, ch, (GX[i] - x + w / 2) * px, (z + hh / 2 - .130) * px, px * 2.1, fall(t, on[i]), 1.2 * math.sin(i * 2.7 + 1))
+def goal(t, cam, on, txt='1000', head='SUBSCRIBERS', foot='BY JANUARY 31'):
+    """a second, smaller board with four hooks, two units wide: 1 0 0 0, or another number (a space leaves a hook empty)"""
+    x, z, w = track(cam, t); w = min(w, 2.0); hh = w * 9 / 16; px = W / w; b = prop('goal').convert('RGB'); K = b.width / 2; it = [(int(K), int(K * (.5625 - .425)), head, int(K * .115), 'mm', 1.0), (int(K), int(K * (.5625 + .430)), foot, int(K * .092), 'mm', .92)]; box = ((x - w / 2 + 1) * K, (.5625 - z - hh / 2) * K, (x + w / 2 + 1) * K, (.5625 - z + hh / 2) * K); box = (max(0, box[0]), max(0, box[1]), min(b.width, box[2]), min(b.height, box[3])); img = view_of(b, box).point([min(255, int(i * 1.2)) for i in range(256)] * 3); img.paste(Image.new('RGB', (W, H), (226, 221, 204)), (0, 0), view_of(painted(b.size, tuple(it), 9), box))
+    for i, ch in enumerate(txt):
+        if ch != ' ': hang(img, ch, (GX[i] - x + w / 2) * px, (z + hh / 2 - .130) * px, px * 2.1, fall(t, on[i]), 1.2 * math.sin(i * 2.7 + 1))
     return img
 
 # ---------- the roll gauge ----------
@@ -176,3 +181,27 @@ def tilted(img, a, z=1.0, x=.5, y=.5):
 def spot(img, t, t0, t1, path=(), soft=26, dark=.80):
     """a searchlight: everything outside the circle goes dark. path: list of (time, x, y, radius)"""
     x, y, r = track(path, t); x += 5 * math.sin(2.3 * t); y += 4 * math.sin(1.7 * t + 1); u = ease_out((t - t0) / .25); yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32); d = np.sqrt((xx * 4 - x) ** 2 + (yy * 4 - y) ** 2); m = np.clip((r + soft - d) / (2 * soft), 0, 1); f = 1 - dark * u * (1 - m); f = f + .10 * u * m * np.clip(1 - d / r, 0, 1); v = Image.fromarray(np.clip(f * 200, 0, 255).astype(np.uint8)).resize((W, H), Image.BICUBIC); return ImageChops.multiply(img, Image.merge('RGB', (v, v, v))).point([min(255, int(i * 255 / 200)) for i in range(256)] * 3)
+
+# ---------- razor blade, real photos, end card ----------
+def blade(t, t0, t1):
+    """the blade lies still, a lamp passes over it: ten pictures with the lamp at ten places, neighbours blended"""
+    u = clamp((t - t0) / max(.1, t1 - t0)) * 7.4 + .8; a = int(u); f = u - a; g = lambda k: prop(f'blade_{min(9, max(0, k))}').convert('RGB'); img = Image.blend(g(a), g(a + 1), f); k = 1 / (1.02 + .05 * (t - t0)); return img.resize((W, H), Image.BICUBIC, box=(W * (1 - k) * .5, H * (1 - k) * .5, W * (1 - (1 - k) * .5), H * (1 - (1 - k) * .5)))
+PHOTOS = os.environ.get('PHOTO_DIR', os.path.join(HERE, '..', 'media', 'photos')); _ph = {}
+def photo(t, name, cam):
+    """a camera over a real photograph. cam: (time, middle x, middle y, width, turn in degrees), all in dots of the photograph"""
+    x, y, w, a = track(cam, t); k = 1
+    while w / W / k > 1.45: k *= 2
+    if (name, k) not in _ph: im = Image.open(os.path.join(PHOTOS, name + '.jpg')).convert('RGB'); _ph[(name, k)] = im.reduce(k) if k > 1 else im
+    im = _ph[(name, k)]; s = w / W / k; c, q = math.cos(math.radians(a)) * s, math.sin(math.radians(a)) * s; x, y = x / k, y / k; return im.transform((W, H), Image.AFFINE, (c, -q, x - c * W / 2 + q * H / 2, q, c, y - q * W / 2 - c * H / 2), Image.BICUBIC)
+def end_card(back, t, t0, on=()):
+    """the last seconds: the pier with all its lamps, a painted board where YouTube puts the next video, the gauge around the subscribe button. Nothing that moves lies under YouTube's boxes"""
+    x0, y0, x1, y1 = 905, 118, 1799, 621; k = ('endboard',)
+    if k not in _im:
+        w, h = x1 - x0 + 96, y1 - y0 + 252; b = prop('goal').convert('RGB'); b = b.crop((200, 700, 200 + int(h * 1.6 * w / h), 700 + int(h * 1.0))).resize((w, h), Image.LANCZOS).point([min(255, int(i * 1.25)) for i in range(256)] * 3); d = ImageDraw.Draw(b); d.rectangle([0, 0, w - 1, h - 1], outline=(70, 40, 24), width=16); d.rectangle([16, 16, w - 17, h - 17], outline=(24, 14, 9), width=3); m = painted((w, h), ((w // 2, y1 - y0 + 112, '7 WORST PLACES', 78, 'mm', 1.0), (w // 2, y1 - y0 + 190, 'THE NAVY SENT YOU', 44, 'mm', .92)), 12); b.paste(Image.new('RGB', (w, h), (226, 221, 204)), (0, 0), m); d.rectangle([48, 48, 48 + x1 - x0, 48 + y1 - y0], fill=(9, 12, 18)); d.rectangle([44, 44, 52 + x1 - x0, 52 + y1 - y0], outline=(226, 221, 204), width=4); _im[k] = b.convert('RGBA')
+    img = dim(back, .30); u = ease_out((t - t0) / .6); lay(img, _im[k], x0 - 48, y0 - 48 - (1 - u) * 760, off=(12, 26), blur=20, strength=.75); g = _im.get('endgauge')
+    if g is None: g = prop('gauge').convert('RGBA').copy(); g.alpha_composite(Image.open(os.path.join(ART, 'scale.png')).convert('RGBA')); g.alpha_composite(prop('needle').convert('RGBA')); _im['endgauge'] = g = g.resize((560, 560), Image.LANCZOS)
+    v = ease_out((t - t0 - .25) / .6); lay(img, g, 481 - 280, 702 - 280 + (1 - v) * 700, off=(10, 22), blur=18, strength=.7)
+    for txt, a, s, x, y in (('SUBSCRIBE', .9, 84, 481, 1006 - 30), ('AND HEAR HER NAME', 1.5, 52, 1352, 1000 - 24)):
+        z = ease_out((t - t0 - a) / .55)
+        if z > .01: r = ribbon(txt, s); im = waved(r, t, 2.4, 620, a, .30); lay(img, unrolled(im, z), x - im.width / 2, y - im.height / 2, off=(6, 14), blur=12, strength=.7)
+    return img

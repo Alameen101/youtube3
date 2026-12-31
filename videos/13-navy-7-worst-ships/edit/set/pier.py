@@ -8,7 +8,7 @@ import bpy, bmesh, math, sys, os, json, time
 import numpy as np
 from mathutils import Vector, Matrix
 OUT, SIZE, SPP, WHAT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; WANT = sys.argv[5:]; os.makedirs(OUT, exist_ok=True)
-FOG = (.0165, .0225, .0290); FOGL = [46.0]; FPS = 24
+FOG = FOG0 = (.0165, .0225, .0290); FOGL = [46.0]; FPS = 24
 # berth: kind of ship, height of the deck above the pier, where the brow starts on the ship, way of the camera (start, end), lens
 VIEWS = {'b7': dict(ship='ao', deck=3.5, zs=1.75, a=(1.9, -15.2, 1.72), b=(-.55, -9.5, 1.70), look=(-1.5, 0, 1.75), look0=(-3.6, 14, 3.4), lens=30),
          'b6': dict(ship='apa', deck=4.6, zs=1.95, a=(.4, -14.8, 1.72), b=(-1.0, -9.4, 1.68), look=(-1.45, 0, 1.95), look0=(-6.5, 14, 6.4), lens=30),
@@ -334,7 +334,9 @@ if __name__ == '__main__':
                 t = time.time(); switch({g}); a = shoot(p); print(name, g, f'{time.time() - t:.0f}s mean {a.mean():.4f} max {a.max():.1f}', flush=True)
             if not os.path.exists(os.path.join(OUT, f'{name}_depth.npy')): depth(os.path.join(OUT, f'{name}_depth'))
         if WHAT == 'walk':
-            switch({'amb', 'pier', 'red', 'neon'}); os.makedirs(os.path.join(OUT, name), exist_ok=True)
+            for o in bpy.data.objects:          # one picture with both lights, in the mix that the still pictures have later (amb 2.3 : pier 3.9)
+                if o.type == 'LIGHT' and o.get('grp') == 'amb': o.data.energy *= .59
+            FOG = tuple(c * .59 for c in FOG0); switch({'amb', 'pier'}); os.makedirs(os.path.join(OUT, name), exist_ok=True)
             for i in range(n):
                 p = os.path.join(OUT, name, f'{i:03d}')
                 if os.path.exists(p + '.npy'): continue

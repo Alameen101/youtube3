@@ -65,6 +65,10 @@ def banner_art(n, letters, word, over=None):
     if over:
         txt, col = over; m = rough(txt, BW)[..., None]; a = a * (1 - .55 * np.clip(big(small(m, 4) * 1.0, BW, BH)[..., None], 0, 1)) if False else a * .55; a = a * (1 - m) + lin(col) * m * 1.1
     _art[k] = a.astype(np.float32); return _art[k]
+def wipe(a, b, u, soft=240):
+    """b comes over a from the left"""
+    if u >= 1: return b
+    x = np.arange(BW, dtype=np.float32); m = np.clip((u * (BW + soft) - x) / soft, 0, 1)[None, :, None]; return a * (1 - m) + b * m * (1 + 1.2 * m * (1 - m))
 def sign_art(num, S=640):
     k = ('sign', num)
     if k not in _art:
@@ -122,7 +126,7 @@ def fogged(img, name, t, thick, glow=0.0, col=FOGC):
     dp = small(np.minimum(load(name, 'depth'), 90)[..., None], 4)[..., 0]; n = drift(t); f = 1 - np.exp(-thick * (.30 + 1.5 * n) * np.clip((dp - 5) / 22, 0, 2.2)); f = big(f)[..., None]; warm = (.35 + .9 * big(n))[..., None] * glow; return img * (1 - f) + (col * 1.35 + np.float32((.050, .036, .022)) * warm) * f
 
 # ---------- the pictures ----------
-BASE = dict(amb=1.05, pier=2.9, brow=2.3, sig=.15, red=0.0, neon=0.0)
+BASE = dict(amb=2.3, pier=3.9, brow=2.6, sig=.15, red=0.0, neon=0.0)
 def light(name, w):
     out = None
     for g, k in w.items():
@@ -136,24 +140,28 @@ def push(img, t, t0, z=1.0, zv=.0035, x=.5, y=.5, still=False):
 def berth(name, t, s):
     """one berth. s: num, n (letters), stop (time the camera stands), lamp (time the light above the banner comes on), let=[(time, letter)], word=(time, text), over=[(time, (text, colour))],
     sig=[(from, to)], red/neon/fog/dawn/dark = [(time, value)] tracks, gone=(from, to): the ship goes in the fog, zoom/x/y tracks"""
-    C = cams()[name]; tr = lambda k, d: L.track(s[k], t)[0] if s.get(k) else d; lamp = clicked(t, s.get('lamp')); sg = burning(t, s.get('sig', ())); dawn = tr('dawn', 0.0); w = dict(BASE); w['brow'] = BASE['brow'] * lamp; w['sig'] = BASE['sig'] * sg; w['red'] = tr('red', 0.0) * (.62 + .38 * math.sin(2 * math.pi * .85 * t)); ne = tr('neon', 0.0); w['neon'] = ne * (1 if ne < .95 else .94 + .06 * math.sin(41 * t) * math.sin(13 * t)); dk = tr('dark', 1.0); w = {k: v * dk for k, v in w.items()}; w['amb'] += 7.5 * dawn; w['pier'] *= 1 - .55 * dawn
+    C = cams()[name]; tr = lambda k, d: L.track(s[k], t)[0] if s.get(k) else d; lamp = clicked(t, s.get('lamp')); sg = burning(t, s.get('sig', ())); dawn = tr('dawn', 0.0); w = dict(BASE); w['brow'] = BASE['brow'] * lamp; w['sig'] = 0.0 if name == 'b1' else BASE['sig'] * sg; w['red'] = tr('red', 0.0) * (.62 + .38 * math.sin(2 * math.pi * .85 * t)); ne = tr('neon', 0.0); w['neon'] = ne * (1 if ne < .95 else .94 + .06 * math.sin(41 * t) * math.sin(13 * t)); dk = tr('dark', 1.0); w = {k: v * dk for k, v in w.items()}; w['amb'] += 7.5 * dawn; w['pier'] *= 1 - .55 * dawn
     img = light(name, w)
     if s.get('gone'):
         a, b = s['gone']; k = L.ease((t - a) / (b - a))
         if k > 0: img = img * (1 - k) + light('b1', w) * k
-    num, n = s['num'], s.get('n', 0); let = ''.join(c for a, c in s.get('let', ()) if t >= a); wd = s.get('word'); wd = wd[1] if wd and t >= wd[0] else None; ov = [o for a, o in s.get('over', ()) if t >= a]; art = banner_art(n, let, wd, ov[-1] if ov else None); P = np.array(C['P']); Q = quad(P, C['banner']); wb = warp(art, Q); times(img, wb); ws = warp(sign_art(num), quad(P, C['sign'])); times(img, ws)
+    num, n = s['num'], s.get('n', 0); let = ''.join(c for a, c in s.get('let', ()) if t >= a); wd, art = s.get('word'), None; ov = s.get('over', ()); art = banner_art(n, let, None)
+    if wd and t >= wd[0]: art = wipe(art, banner_art(n, let, wd[1]), (t - wd[0]) / .30)
+    for a, o in ov:
+        if t >= a: art = wipe(art, banner_art(n, let, wd[1] if wd else None, o), (t - a) / 1.5, 60)
+    P = np.array(C['P']); Q = quad(P, C['banner']); wb = warp(art, Q); times(img, wb); ws = warp(sign_art(num), quad(P, C['sign'])); times(img, ws)
     for i, (a, c) in enumerate(s.get('let', ())):          # a letter flares up when the lamp hits it
         if 0 <= t - a < 1.2 and wb: k = .55 * math.exp(-(t - a) / .28); q = np.zeros((BH, BW), np.float32); x = 170 + 232 * (i + .5); (x0, y0, x1, y1), aa, m = wb; u = (Q[1][0] - Q[0][0]) / BW; c0 = Q[0][0] + x * u; c1 = (Q[0][1] + Q[3][1]) / 2 + (x / BW) * ((Q[1][1] + Q[2][1]) - (Q[0][1] + Q[3][1])) / 2; yy, xx = np.mgrid[y0:y1, x0:x1]; r = np.exp(-(((xx - c0) / (95 * u * 1.6)) ** 2 + ((yy - c1) / (120 * u * 1.6)) ** 2)); img[y0:y1, x0:x1] += (aa * r[..., None] * k * 2.2).astype(np.float32)
     if C.get('neon') and ne > .01: times(img, warp(neon_art(True), quad(P, C['neon'])), add=w['neon'] * .9)
     elif C.get('neon'): times(img, warp(neon_art(False), quad(P, C['neon'])), add=.6)
     img = fogged(img, name, t, tr('fog', .15), .7, FOGC * (1 + 9 * dawn))
-    if sg > .01 and name != 'b1':
-        (x, y), = quad(P, [C['sig']]); yy, xx = np.mgrid[0:H // 8, 0:W // 8].astype(np.float32); d = np.sqrt((xx * 8 + 4 - x) ** 2 + (yy * 8 + 4 - y) ** 2); g = 5.5 * np.exp(-(d / 11) ** 2) + .55 * np.exp(-d / 42) + .10 * np.exp(-d / 210); img = img + big(g.astype(np.float32))[..., None] * np.float32((.80, .92, 1.0)) * sg
+    if sg > .01 and (name != 'b1' or s.get('far')):
+        (x, y), = quad(P, [C['sig']]); far = name == 'b1'; x, y = (x + 250, y + 120) if far else (x, y); yy, xx = np.mgrid[0:H // 8, 0:W // 8].astype(np.float32); d = np.sqrt((xx * 8 + 4 - x) ** 2 + (yy * 8 + 4 - y) ** 2); g = 5.5 * np.exp(-(d / 11) ** 2) + .55 * np.exp(-d / 42) + .10 * np.exp(-d / 210) if not far else .42 * np.exp(-(d / 26) ** 2) + .13 * np.exp(-d / 95) + .02 * np.exp(-d / 260); img = img + big(g.astype(np.float32))[..., None] * np.float32((.80, .92, 1.0)) * sg
     if dawn > 0: img = img * (1 - dawn * (1 - np.float32((1.10, .98, .90))))
-    img = img + bloom(img); return push(develop(img), t, s.get('stop', 0), tr('zoom', 1.0), s.get('zv', .0035), tr('x', .5), tr('y', .5))
+    img = img + bloom(img); return push(develop(img), t, s.get('stop', 0), tr('zoom', 1.0), s.get('zv', .0025), tr('x', .30), tr('y', .35))
 def walk(name, t, s):
     """the way along the pier to the brow; the last picture is reached at s['stop']"""
-    K = walkcams()[name]; n = len(K['walk']); i = int(round(n - 1 - (s['stop'] - t) * 24)); i = min(n - 1, max(0, i)); a = np.load(os.path.join(WALK, name, f'{i:03d}.npy')).astype(np.float32); h, w = a.shape[:2]; img = big(a, mode=Image.BICUBIC); img = np.clip(img, 0, None); dk = L.track(s['dark'], t)[0] if s.get('dark') else 1.0; img *= 1.55 * dk; P = np.array(K['walk'][i]); wb = warp(banner_art(s.get('n', 0), '', None), quad(P, K['banner'])) if ahead(P, K['banner']) else None; times(img, wb); times(img, warp(sign_art(s['num']), quad(P, K['sign'])) if ahead(P, K['sign']) else None)
+    K = walkcams()[name]; n = len(K['walk']); i = int(round(n - 1 - (s['stop'] - t) * 24)); i = min(n - 1, max(0, i)); a = np.load(os.path.join(WALK, name, f'{i:03d}.npy')).astype(np.float32); h, w = a.shape[:2]; img = big(a, mode=Image.BICUBIC); img = np.clip(img, 0, None); dk = L.track(s['dark'], t)[0] if s.get('dark') else 1.0; img *= 3.9 * dk; P = np.array(K['walk'][i]); wb = warp(banner_art(s.get('n', 0), '', None), quad(P, K['banner'])) if ahead(P, K['banner']) else None; times(img, wb); times(img, warp(sign_art(s['num']), quad(P, K['sign'])) if ahead(P, K['sign']) else None)
     if K.get('neon') and ahead(P, K['neon']): times(img, warp(neon_art(False), quad(P, K['neon'])), add=.6)
     k = L.clamp((i - (n - 6)) / 5); img = img + bloom(img); im = develop(img)
     if k > 0: im = Image.blend(im, berth(name, t, s), L.ease(k))
