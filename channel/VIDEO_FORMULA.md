@@ -60,6 +60,10 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 - Real frames: make a clean still with `channel/film_still.py`, then darken the background behind the man and put light on his face (example: `videos/09-12-weeks-vs-8-weeks/edit/thumb9.py`).
 - Keep the bottom right corner clear for YouTube's time stamp: at 1920 pixels wide, words at the bottom end before 1670. Always look at it at phone size (360 pixels wide) with a time stamp drawn on it.
 - ChatGPT pictures: check hats, uniforms and gear against the real film before using them. Veterans see mistakes at once.
+- **From 31 December 2026 on, Claude makes the thumbnail from real film (own drawings and 3D parts are fine), no ChatGPT picture** (the owner's wish).
+- **A picture that says it, not a picture that asks "guess who"** (31 December 2026, 53 thumbnails of other channels for the same men looked at). Weak: "SPOT THE FAKE" 1.0K, "WHO'S LYING?" 921, our own "ONE IS A FAKE" 96 views in nine hours at 2.6% clicks. Strong on the same subject: "THE FAKE VIETNAM VETERAN" 264K, "FAKE VETERAN" 89K, "CAUGHT BY ONE QUESTION?" 25K, "ONE QUESTION EXPOSES HIM" 24K. The strong ones are bright, show two sides or a hard stare, and have two to four big words on a bar at the top. Few videos and many other reasons, so it is a direction, not a law.
+- Words that ask "Could you…?" are weak for this audience: 24 titles of that form in our list of 6,059 videos, middle 46 views (all military videos: middle 1,459).
+- A real man in a real picture is never shown as the fake, the liar or the bad one. Use a drawn figure without a face for that.
 
 ## 4. Video structure (10–12 minutes, never over 12)
 1. **0:00–0:20, the hook.** Start inside the moment (the bus arriving, the hatch closing), with the strongest real clip. Say the hardship and the promise: what the viewer will find out. No logo, no title card, no "in this video".

@@ -11,7 +11,9 @@
 **9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)**
 
 ## Thumbnail
-**Finished: `thumbnail/thumbnail_video12_USE_THIS.jpg`.** The picture comes from ChatGPT (`thumbnail/ChatGPT thumbnail prompt - video 12.txt`), the words were added here: ONE IS A FAKE, the word FAKE in yellow. No "REAL FOOTAGE" on it, because the picture isn't real. One thumbnail, no Test & compare.
+**In use from 31 December 2026: `thumbnail/thumbnail_video12_NEW_question_9.jpg`** (made with `edit/thumb12b.py`). Words: QUESTION 9 GOT HIM. Left FAKE: a shop dummy with a Navy cap, our own 3D drawing. Right REAL, 1965: a sailor of USS Intrepid, reel 428-NPC-84393 at 3:18, the same scene that the video shows at about 4:42. No real man is ever shown as the fake. The title stays, only this one thing changes. One thumbnail, no Test & compare.
+
+**Old one, 31 December, first nine hours: `thumbnail/thumbnail_video12_old_30dec_one_is_a_fake.jpg`** (ChatGPT picture, ONE IS A FAKE). 96 views, click rate 4.9% after 5 h 31 and 2.6% after 8 h 51, while the watch time was the best of all our videos (5:40). Compare the click rate again after one to two days.
 
 ## Description (paste as is)
 
