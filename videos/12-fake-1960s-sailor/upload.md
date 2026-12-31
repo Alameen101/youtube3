@@ -15,6 +15,10 @@
 
 **Old one, 31 December, first nine hours: `thumbnail/thumbnail_video12_old_30dec_one_is_a_fake.jpg`** (ChatGPT picture, ONE IS A FAKE). 96 views, click rate 4.9% after 5 h 31 and 2.6% after 8 h 51, while the watch time was the best of all our videos (5:40). Last reading with the old picture: 113 views, 2.7%, 5:28 after 11 h 9 (31 December, 11:15 UTC). **The new picture went live between 11:17 and 12:41 UTC on 31 December** (seen on YouTube at 12:41, 102 views on the public page). Studio's click rate is an average over the whole life of the video, so it moves slowly: compare the number of clicks after this moment, about 1 January, 12:00 UTC.
 
+**Numbers from Studio:**
+- 31 December, 17:01 UTC (17 h): 190 views, 1.6K impressions, click rate 3.6%, 4:59 (43%), 8.7 hours, 14 views in the last hour, 81% home page.
+- 31 December, 19:09 UTC (19 h 5 min): 242 views, 1.8K impressions, click rate 3.8%, 4:57 (43%), 10.2 hours, 22 views in the last hour, 84% home page (100% in the last hour), 0 subscribers, likes 100%. Video 10 had about 300 at the same age (241 at 18 h, 374 at 20 h) and was shown widely from hour 21 on; Video 11 had about 3,300. The watch time is as good as Video 10's (41%). Nothing is changed. Next look: 1 January, about noon.
+
 ## Description (paste as is)
 
 ```
