@@ -194,7 +194,7 @@ def bomb(x, y, z, m, band):
 def ship_ae(d):
     side(d); mast(XS - 3.2, 14, d, 12, .30, ((10.6, 1.8),)); mast(XS - 3.2, 34, d, 14, .32, ((12, 2.2),)); m = mat('mastm', (.2, .2, .2)); cyl((XS - 3.2, 14, d + 2), (XS + 1.0, 6.6, d + 7.4), .12, m); cyl((XS - 3.2, 34, d + 2), (XS + 1, 23, d + 8), .12, m); cyl((XS + 1.0, 6.6, d + 7.4), (XS + 1.0, 6.6, 1.3), .012, m, seg=6)
     ob, ye, pal = mat('bomb', (.055, .070, .036), .42, coat=.15), mat('band', (.55, .38, .03), .5), mat('pallet', (.20, .15, .09), .85)
-    for px, py in ((-4.75, 4.2), (-2.9, 4.5), (6.2, 1.5), (6.35, 4.2)):
+    for px, py in ((-4.75, 4.2), (-2.9, 4.5), (6.2, 1.5), (6.35, 4.2), (-4.45, -3.3), (2.35, -2.9), (3.75, -3.2)):
         for i in range(3): box(px - .62, px + .62, py + .25 + .5 * i, py + .35 + .5 * i, .02, .13, pal)
         for k in range(3):
             for i in range(4 - (k % 2)): bomb(px - .45 + .29 * i + .145 * (k % 2), py, .275 + .25 * k, ob, ye)
@@ -212,7 +212,7 @@ def ship_mso(d):
     for y in (4.2, 5.4): b = lathe((0, 0, 0), [(0, 0), (.12, .08), (.22, .35), (.25, .9), (.22, 1.9), (.10, 2.5), (0, 2.6)], pig, 'y'); b.location = (XS - 1.1, y - .2, d + .42 + .5 * (y > 5));
     lights_on([(XS - .75, 9.6, d + 2.15), (XS - .75, 14.6, d + 2.15), (XS - .9, 2.8, d + 2.5)], WARM, 34); cyl((-4.7, 1.4, .02), (EDGE + .25, 1.75, 2.75), .026, cap); tube([(EDGE + .25, 1.75, 2.75), (EDGE + .20, 1.76, 2.92), (EDGE + .33, 1.74, 2.98), (EDGE + .43, 1.73, 2.90)], .018, mat('brass', (.55, .38, .12), .3, 1))
 def ship_apb(d):
-    m = mat('house', (.235, .255, .272), .5, plates=(4.0, 2.3, .015), rust=.35); side(d, -46, 60, rail=False); box(XS - 12, XS - .9, -46, 58, d, d + 10.5, m); wd = mat('window', (0, 0, 0), emit=(1.0, .70, .36), power=5.2); wd2 = mat('window2', (0, 0, 0), emit=(1.0, .80, .52), power=2.6); fr = mat('frame', (.36, .38, .39), .5); r = mat('rails', (.42, .44, .45), .5); rng = np.random.default_rng(8)
+    m = mat('house', (.235, .255, .272), .5, plates=(4.0, 2.3, .015), rust=.35); side(d, -46, 60, rail=False); box(XS - 12, XS - .9, -46, 58, d, d + 10.5, m); wd = mat('window', (0, 0, 0), emit=(1.0, .66, .30), power=.62); wd2 = mat('window2', (0, 0, 0), emit=(1.0, .76, .46), power=.34); fr = mat('frame', (.36, .38, .39), .5); r = mat('rails', (.42, .44, .45), .5); rng = np.random.default_rng(8)
     for k in range(3):
         z = d + 1.05 + 3.2 * k; box(XS - .9, XS - .02, -46, 58, d + 3.2 * k - .10, d + 3.2 * k, m)
         for h in (.5, 1.0): cyl((XS - .05, -46, d + 3.2 * k + h), (XS - .05, 58, d + 3.2 * k + h), .016, r, seg=6)
@@ -247,6 +247,7 @@ def berth(v):
     return dict(banner=ban, sign=sign, lamps=LAMPS, **ex)
 
 # ---------- three more views: the whole pier, the wooden hull, the hotel in the river ----------
+rngw = np.random.default_rng(3)
 def ghost(y0, y1, deck, kind, k):
     """a ship seen from far away: hull, houses, masts, a few lit windows"""
     m = mat('haze', GRAY, .48, rust=.8, plates=(6.4, 1.9, .022)); h = mat('house', (.235, .255, .272), .5, plates=(4.0, 2.3, .015), rust=.35); x1, x0 = XS, XS - 11; mesh('hull', [(x1, y0 + 2, -3.2), (x1, y1 - 4, -3.2), (x0 / 2 + x1 / 2, y1, -3.2), (x0, y1 - 4, -3.2), (x0, y0 + 2, -3.2), (x1, y0 + 1, deck), (x1, y1 - 4, deck), (x0 / 2 + x1 / 2, y1 + 1.5, deck + .8), (x0, y1 - 4, deck), (x0, y0 + 1, deck)], [(0, 1, 6, 5), (1, 2, 7, 6), (2, 3, 8, 7), (3, 4, 9, 8), (4, 0, 5, 9), (5, 6, 7, 8, 9)], m); L = y1 - y0; g = f'l{k}'
@@ -255,6 +256,9 @@ def ghost(y0, y1, deck, kind, k):
         box(x0 + 2, x1 - 1.2, y0 + a * L, y0 + b * L, z0, z1, h, .05); n = int((b - a) * L / w)
         for r in range(rows):
             for i in range(n): glow(box(x1 - 1.21, x1 - 1.17, y0 + a * L + .7 + i * w, y0 + a * L + 1.15 + i * w, z0 + 1.2 + 2.6 * r, z0 + 1.65 + 2.6 * r, e), g)
+    for i in range(int(L / 1.9)): kind != 'mso' and rngw.random() > .30 and glow(lathe((x1 + .02, y0 + 2.4 + 1.8 * i, deck - 1.5), [(0, 0), (.15, 0)], e, 'x', 10), g)          # lit portholes in her side
+    fun = {'ao': (.15, 6.2), 'apa': (.50, 8.4), 'ae': (.49, 7.6), 'lst': (.16, 5.4), 'mso': (.70, 3.2)}.get(kind)
+    if fun: cyl(((x0 + x1) / 2 - .4, y0 + fun[0] * L, deck + fun[1] - 1), ((x0 + x1) / 2 - .4, y0 + (fun[0] - .012) * L, deck + fun[1] + 4.0), 1.25 if kind != 'mso' else .6, h, seg=22); box(x0 - .3, x1 + .5, y0 + (fun[0] + .055) * L, y0 + (fun[0] + .055) * L + 2.2, deck + fun[1] - 1.4, deck + fun[1] - 1.2, h)          # funnel, wings of the bridge
     M = lambda q, H, yd=0: (mast((x0 + x1) / 2, y0 + q * L, deck, H, .28, ((H * .75, yd),) if yd else ()))
     if kind == 'ao': hou(.05, .26, deck, deck + 7, rows=2); hou(.60, .72, deck, deck + 6, rows=2); M(.38, 12, 4); M(.50, 12, 4); M(.84, 10, 3)
     if kind == 'apa': hou(.36, .62, deck, deck + 9, rows=3); M(.2, 13, 4); M(.8, 13, 4); [boat(x1 - 1.6, y0 + q * L, deck + 2.2) for q in (.36,)]
@@ -273,7 +277,7 @@ def wide():
         for q in (0, 1.0): cyl(a + Vector((0, q, 1.12)), b + Vector((0, q, 1.12)), .03, al, seg=6)
         x, z = 7.4, 6.6; cyl((x + .9, ym, 0), (x + .9, ym, z + .1), .085, post, .06); cyl((x + .9, ym, z + .05), (x, ym, z + .18), .045, post); lathe((x, ym, z), [(.04, .20), (.12, .16), (.30, .02), (.31, 0)], post); glow(lathe((x, ym, z - .02), [(0, -.14), (.12, -.10), (.16, 0)], mat('bulb', (0, 0, 0), emit=WARM, power=55)), g); info.append((x, ym, z))
         lamp(g, 'SPOT', (x, ym, z - .15), 2600, WARM, (x - 5.5, ym, 0), spot_size=math.radians(140), spot_blend=.8, shadow_soft_size=.12); lamp(g, 'SPOT', (-1.5, ym - 5.5, 6.5), 420, (1, .84, .62), (-3, ym, 1.2), spot_size=math.radians(80), spot_blend=.8)
-    lamp('amb', 'AREA', (30, -30, 60), 16000, (.50, .68, 1.0), (-6, 60, 0), size=40); return dict(lamps=info)
+    lamp('amb', 'AREA', (30, -30, 60), 11000, (.50, .68, 1.0), (-6, 60, 0), size=40); return dict(lamps=info)
 def knock():
     """close to the wooden hull, from the edge of the pier"""
     pier(); w = mat('wood', (.245, .262, .275), .52, plates=(5.2, .20, .016), rust=.25); ship_mso(.35 + .75)
@@ -286,11 +290,11 @@ def river():
         z = d + 1.05 + 3.2 * k; box(-.9, -.02, -22, 23, d + 3.2 * k - .10, d + 3.2 * k, m)
         for q in (.5, 1.0): cyl((-.05, -22, d + 3.2 * k + q), (-.05, 23, d + 3.2 * k + q), .018, r, seg=6)
         for i in range(15):
-            y = -20 + 2.9 * i; u = rng.random(); e = mat('window', (0, 0, 0), emit=(1.0, .70, .36), power=5.2) if u > .45 else mat('window2', (0, 0, 0), emit=(1.0, .80, .52), power=2.2) if u > .24 else mat('off', (.02, .025, .03), .2); g = glow(mesh('win', [(-.865, y, z), (-.865, y + 1.2, z), (-.865, y + 1.2, z + .95), (-.865, y, z + .95)], [(0, 1, 2, 3)], e), 'pier')
+            y = -20 + 2.9 * i; u = rng.random(); e = mat('window', (0, 0, 0), emit=(1.0, .66, .30), power=.62) if u > .45 else mat('window2', (0, 0, 0), emit=(1.0, .76, .46), power=.30) if u > .24 else mat('off', (.02, .025, .03), .2); g = glow(mesh('win', [(-.865, y, z), (-.865, y + 1.2, z), (-.865, y + 1.2, z + .95), (-.865, y, z + .95)], [(0, 1, 2, 3)], e), 'pier')
     mast(-6, 14, d + 9.6, 9, .16, ((6.5, 1.8),)); lathe((-6, 14, d + 18.7), [(0, -.12), (.12, 0), (0, .12)], mat('toplight', (0, 0, 0), emit=(1, .95, .85), power=40)); tr = mat('trees', (.012, .018, .012), .95); q = np.random.default_rng(4)
     for i in range(70): y = -190 + i * 8 + q.uniform(-3, 3); s = q.uniform(5, 11); lathe((-120 + q.uniform(-10, 10), y, -2.6), [(0, 0), (s * .9, .3), (s, s * .42), (s * .7, s * .85), (0, s)], tr, seg=9)
     lamp('amb', 'AREA', (70, -60, 80), 26000, (.42, .60, 1.0), (0, 0, 0), size=30); return {}
-MORE = {'wide': (wide, (15.5, -25, 12.5), (-3.4, 38, .5), 38, 92.0), 'knock': (knock, (-4.6, -3.0, 1.45), (XS, 2.9, .05), 34, 60.0), 'river': (river, (47, -26, -.55), (-2, 2.5, 1.75), 46, 150.0)}
+MORE = {'gone': (lambda: berth(VIEWS['b1']), (3.05, .50, 1.98), (-8.2, .58, .95), 25, 40.0), 'wide': (wide, (15.5, -25, 12.5), (-3.4, 38, .5), 38, 74.0), 'knock': (knock, (-4.6, -3.0, 1.45), (XS, 2.9, .05), 34, 60.0), 'river': (river, (47, -26, -.55), (-2, 2.5, 1.75), 46, 150.0)}
 
 # ---------- pictures ----------
 def look(cam, at, to, lens, roll=0.0): cam.location = at; q = (Vector(to) - Vector(at)).to_track_quat('-Z', 'Y'); cam.rotation_euler = (q.to_matrix() @ Matrix.Rotation(roll, 3, 'Z')).to_euler(); cam.data.lens = lens
