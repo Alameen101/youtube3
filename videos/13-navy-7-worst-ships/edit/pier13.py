@@ -181,7 +181,7 @@ KNOCK = (2.3, 3.4)
 def knock(t, s):
     """close to the wooden hull; each knock shakes the picture a little"""
     img = load('knock', 'amb') * KNOCK[0] + load('knock', 'pier') * KNOCK[1]; img = img + bloom(img); e = sum(math.exp(-(t - a) / .055) * math.cos(2 * math.pi * 17 * (t - a)) for a in s['at'] if 0 <= t - a < .5); im = push(develop(img), t, s['t0'], 1.10, .012, .30, .40); dx = int(round(7 * e)); return im if not dx else Image.fromarray(np.roll(np.asarray(im), (dx // 2, dx), (0, 1)))
-RIVER = (1.0, 2.2)
+RIVER = (2.3, 3.3)          # night light, the windows
 def river(t, s):
     """the hotel in the river at night; at s['at'] something goes off under the water. boat: (from, to) a small lamp that goes around the ship"""
     on = 1.0          # 'off': [(time, part of the lamps that still burns)], somebody puts the light out
@@ -189,7 +189,7 @@ def river(t, s):
         if t >= q: on = v
     k = ('river', on)
     if k not in _c: _c[k] = load('river', 'amb') * RIVER[0] + load('river', 'pier') * RIVER[1] * on
-    img = _c[k].copy(); y0 = int(H * s.get('water', .625)); yy = np.arange(y0, H, dtype=np.float32); d = (yy - y0) / (H - y0); a = 1.5 + 6 * d; hit = 0.0
+    img = _c[k].copy(); y0 = int(H * s.get('water', .655)); yy = np.arange(y0, H, dtype=np.float32); d = (yy - y0) / (H - y0); a = 1.5 + 6 * d; hit = 0.0
     for q in s['at']:
         u = t - q
         if 0 <= u < 3: hit = max(hit, math.exp(-u / .75)); a = a + 30 * math.exp(-u / .55) * np.exp(-((d - .75 + .75 * min(1, u * 1.4)) / .30) ** 2) * (.3 + d)

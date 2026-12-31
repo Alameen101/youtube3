@@ -8,11 +8,11 @@ python3 -B - "$F" "$O/sheet.jpg" <<'P' &
 import sys, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
-f,o=sys.argv[1:3]; T=[1,14,22,31,47,51,75,93,118,150,167,200,226,254,283,305,330,358,370,396,415,440,445.6,452,487,505,525,540,556,570,590,602,618,640,655,662,668,680]; W,H=384,216
+f,o=sys.argv[1:3]; T=[1,8,13,16,21,25,30,36,39,43,49,57,63,66,71,76,83,95,110,124,131,140,149,155,166,180,199,204,228,247,266,279,284,297,312,328,337,345,357,366,383,396,412,425,440,452,463,472,480,495,512,523,530,537,543,549,556,563,570,581,591,598,606,611,618,624,630,638,642,650,657,662,669,673,677,684,688,692,695,705,711]; W,H=240,135
 def g(t): r=subprocess.run(['ffmpeg','-nostdin','-v','error','-threads','1','-ss',str(t),'-i',f,'-frames:v','1','-vf',f'scale={W}:{H}','-pix_fmt','rgb24','-f','rawvideo','-'],capture_output=True).stdout; return Image.frombytes('RGB',(W,H),r)
 with ThreadPoolExecutor(2) as ex: ims=list(ex.map(g,T))
-s=Image.new('RGB',(5*W,((len(T)+4)//5)*H)); d=ImageDraw.Draw(s)
-for k,(t,im) in enumerate(zip(T,ims)): x,y=(k%5)*W,(k//5)*H; s.paste(im,(x,y)); d.text((x+4,y+4),f'{int(t//60)}:{t%60:04.1f}',fill=(255,230,60))
+s=Image.new('RGB',(8*W,((len(T)+7)//8)*H)); d=ImageDraw.Draw(s)
+for k,(t,im) in enumerate(zip(T,ims)): x,y=(k%8)*W,(k//8)*H; s.paste(im,(x,y)); d.text((x+4,y+4),f'{int(t//60)}:{t%60:04.1f}',fill=(255,230,60))
 s.save(o,quality=84)
 P
 wait; cat "$O/probe.txt"; echo; grep -E "I:|LRA:|Peak:" "$O/loud.txt"; echo; cat "$O/decode.txt" | tail -n 12; ls -la "$O/sheet.jpg"
