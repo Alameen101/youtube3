@@ -33,3 +33,27 @@ Details used: Chief Harrison's speech to the young ensign Zumwalt, and that he w
 - Two were chiefs themselves and tell their side (one trained his own ensign, one had "the power next to God" with a clipboard).
 - One objects: his chiefs were good bosses, not tyrants. The end of the video says that too, but he judged by the title and the first minutes. For later videos: show earlier that a story has two sides.
 - For a later video: a chief machinist's mate who ordered the captain out of the engine room, and the captain said "yes, chief" and left (one viewer's memory, so only as "one of you told us").
+
+## 31 December 2026, morning (three comments; names of viewers and chiefs are left out)
+
+**1. The Coast Guard sailor who smiled and said "yes, chief"**
+
+```
+Good to see you again! "Yes, chief" was the safest answer on any ship, just not with a smile. We'd have paid to see his face. Did he ever smile back?
+```
+
+**2. The senior chief with nine ships, from the submarine tenders Bushnell and Hunley**
+
+```
+24 years, 4 months and 4 days: a man who counts it to the day loved it. And the Hunley was something special, the first ship built from the keel up to look after missile submarines. Which of your nine ships would you go back to tomorrow?
+```
+
+Sources: https://en.wikipedia.org/wiki/USS_Hunley; https://ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-h/as31.htm.
+
+**3. The viewer whose father was an Army sergeant and set a new lieutenant straight**
+
+```
+Ten years for the Pentagon to find him! We wish we'd had that line for the video. Two bars means captain, so that lieutenant had to ask your dad first for quite a while. Did he listen, or did your dad have to find him a new address?
+```
+
+What they show: the chief story works for men of other services too (Coast Guard, Army), and long-serving men count their time to the day.
