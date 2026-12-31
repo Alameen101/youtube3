@@ -169,13 +169,14 @@ def walk(name, t, s):
     return im
 def ahead(P, pts): return all((P @ np.array([*p, 1.0]))[2] * np.sign((P @ np.array([-2.0, 0, 1.5, 1.0]))[2]) > .3 for p in pts)
 def approach(name, t, s): return walk(name, t, s) if t < s['stop'] else berth(name, t, s)
+WIDE = (2.8, 4.4, 1.35)         # night light, the seven lamps, light in the fog
 def wide(t, s):
     """the whole pier: the lamp of berth k comes on at s['on'][k - 1]"""
-    img = load('wide', 'amb') * 1.15
+    img = load('wide', 'amb') * WIDE[0]
     for k, a in enumerate(s['on'], 1):
         v = clicked(t, a)
-        if v > 0: img = img + load('wide', f'l{k}') * 2.5 * v
-    img = fogged(img, 'wide', t, s.get('fog', .22), .5); img = img + bloom(img); return push(develop(img), t, s['t0'], s.get('z', 1.0), s.get('zv', .010), s.get('x', .5), s.get('y', .55))
+        if v > 0: img = img + load('wide', f'l{k}') * WIDE[1] * v
+    img = fogged(img, 'wide', t, s.get('fog', .22), .5, FOGC * WIDE[2]); img = img + bloom(img); return push(develop(img), t, s['t0'], s.get('z', 1.0), s.get('zv', .010), s.get('x', .5), s.get('y', .55))
 def knock(t, s):
     """close to the wooden hull; each knock shakes the picture a little"""
     img = load('knock', 'amb') * 1.4 + load('knock', 'pier') * 2.3; img = img + bloom(img); e = sum(math.exp(-(t - a) / .055) * math.cos(2 * math.pi * 17 * (t - a)) for a in s['at'] if 0 <= t - a < .5); im = push(develop(img), t, s['t0'], 1.10, .012, .30, .40); dx = int(round(7 * e)); return im if not dx else Image.fromarray(np.roll(np.asarray(im), (dx // 2, dx), (0, 1)))
