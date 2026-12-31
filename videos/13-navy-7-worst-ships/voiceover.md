@@ -1,6 +1,6 @@
 # Video 13 voiceover: 7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)
 
-Total: 1,632 words. About 11.5 minutes finished, with a short pause after each ship's letters. Under 12.
+Total: 1,633 words. About 11.5 minutes finished, with a short pause after each ship's letters. Under 12.
 
 Record each part as its own audio file: `01.mp3` to `06.mp3`. Copy only the text inside each grey box.
 
@@ -32,7 +32,7 @@ Words to listen for. The letters must be read one by one (A.O. = "ay oh"). If on
 - **Anchors Aweigh** (Ankers Uh-way)
 
 ## 01: The late draft letter
-Save as **01.mp3** · 342 words · about 2.3 minutes
+Save as **01.mp3** · 343 words · about 2.3 minutes
 
 ```
 His draft letter came a couple of days too late.
@@ -59,7 +59,7 @@ But this one never closes. And it never stands still. Both ships keep moving, le
 
 This is the Hassayampa. First, she fills up one of the smallest ships out there. And then this comes up behind her. The aircraft carrier Midway. Same hoses. Same tired men.
 
-In 1967, the oiler Mattaponi took care of more than four hundred ships. And the men of the Tolovana, one of their customers wrote, worked their fantails off, day and night, to keep us supplied with beans and gas.
+In 1967, the oiler Mattaponi took care of more than four hundred ships. And about the men of the Tolovana, one customer wrote this. They worked their fantails off, day and night, to keep us supplied with beans and gas.
 
 And one of you refueled the Kitty Hawk. A few times, you told us.
 

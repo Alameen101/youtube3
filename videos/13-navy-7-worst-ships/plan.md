@@ -2,7 +2,7 @@
 
 Research: `research/REPORT_2026-12-31_video13_topic.md` (topic, back-test, title test). It is the brother of Video 10, on purpose. Goal: views from the home page, and subscribers.
 
-- **Length:** 1,632 words, about 11:30 finished. Never over 12.
+- **Length:** 1,633 words, about 11:30 finished. Never over 12.
 - **The idea:** your orders say a ship's name and a few letters. The letters tell you what kind of life you just got. The viewer reads the letters and guesses.
 - **The hook (0:00 to 0:32):** a man whose draft letter came a couple of days too late. The Navy gave him a ship with the letters A G E R, and a few months later she was gone. She is number one.
 - **Subscribe ask (0:32 to 0:55):** most ships from back then are razor blades now, and nobody calls their names anymore. So we will. **At 1,000 subscribers we read the viewers' ships out loud.** One short ask again at the end.
