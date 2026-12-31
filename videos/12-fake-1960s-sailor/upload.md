@@ -82,12 +82,12 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Tags | US Navy, fake sailor, stolen valor, Navy veterans, 1960s Navy, Navy quiz, tin can sailor, bird farm, boilerman, mail buoy, eight bells, sweepers sweepers man your brooms, general quarters, service number, 13 button trousers, operations specialist, radarman, Vietnam veterans, Navy humor, sea stories, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
 | **Pinned comment** | "Who had the rack above yours? And how many did you get, out of nine? One more thing: there's a clue about the liar that the voice never says. Look at the coffee." |
-| End screen | From **11:12** to the end. Video element: Video 10 ("7 Worst Places the Navy Sent You", https://youtu.be/hVGxXqpAFmo) in the photo frame; Subscribe element on the cup at the lower left |
+| End screen | From **11:12** to the end. Video element: Video 10 ("7 Worst Places the Navy Sent You", https://youtu.be/hVGxXqpAFmo) in the photo frame; Subscribe element on the cup at the lower left (`end_screen_guide.jpg` shows both places) |
 | Playlist | "The 1960s Navy (Real Footage)", with Videos 8, 10 and 11 |
 
 ## After it is live
-- **End screens of Videos 10 and 11:** put this video in them. Their viewers are the same men.
-- **Pinned comments of Videos 10 and 11:** answer them yourself with one line: "Here are nine questions only a real sailor can answer: (link)".
+- **End screens of Videos 10 and 11 stay as they are.** The picture and the voice at their end name the next video (Video 8 in Video 10, Video 10 in Video 11), so another video in the frame would be wrong there.
+- **Pinned comments of Videos 10 and 11:** answer them yourself with one line: "New: nine questions only a real 1960s sailor can answer. How many do you get? https://youtu.be/L2xvTTkaGoc".
 - Answer every comment in the first two days.
 - After two days: subscribers per 1,000 views against Video 10 (about 1.5) and Video 11, and the watch graph from 0:30 to 0:55, where the new subscribe ask is.
 
