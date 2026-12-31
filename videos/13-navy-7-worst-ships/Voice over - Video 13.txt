@@ -3,7 +3,7 @@ VIDEO 13: VOICE OVER TO RECORD
 
 Record six files: 01.mp3 to 06.mp3. Same voice, speed 0.9. 1,633 words.
 The letters of each ship must be read one by one. If a word sounds wrong, type it like this:
-A.G.E.R. = ay gee ee ar, A.O. = ay oh, A.P.A. = ay pee ay, L.S.T. = ell ess tee, A.E. = ay ee, M.S.O. = em ess oh, A.P.B. = ay pee bee, Hassayampa = Hass-uh-yam-puh, Mattaponi = Mat-uh-puh-nye, Tolovana = Tol-uh-vah-nuh, Yogi Berra = Yo-gee Bear-uh, Washoe = Wah-show, Harnett = Har-net, Pyro = Pie-row, Rainier = Ray-neer, Subic = Soo-bick, Nueces = New-ay-sis, Notre Dame = No-truh Dahm, Mekong = May-kong, Benewah = Ben-uh-wah, Pueblo = Pweb-low, Anchors Aweigh = Ankers Uh-way
+A.G.E.R. = ay gee ee ar, A.O. = ay oh, A.P.A. = ay pee ay, L.S.T. = ell ess tee, A.E. = ay ee, M.S.O. = em ess oh, A.P.B. = ay pee bee, Hassayampa = Hass-uh-yam-puh, Mattaponi = Mat-uh-puh-nye, Tolovana = Tol-uh-vah-nuh, Yogi Berra = Yoh-ghee Bear-uh, Washoe = Wah-show, Harnett = Har-net, Pyro = Pie-row, Rainier = Ray-neer, Subic = Soo-bick, Nueces = New-ay-sis, Notre Dame = No-truh Dahm, Mekong = May-kong, Benewah = Ben-uh-wah, Pueblo = Pweb-low, Anchors Aweigh = Ankers Uh-way
 
 ============================================================
 PART 01  -  save as 01.mp3  (343 words)

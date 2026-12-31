@@ -18,7 +18,7 @@ Words to listen for. The letters must be read one by one (A.O. = "ay oh"). If on
 - **Hassayampa** (Hass-uh-yam-puh)
 - **Mattaponi** (Mat-uh-puh-nye)
 - **Tolovana** (Tol-uh-vah-nuh)
-- **Yogi Berra** (Yo-gee Bear-uh)
+- **Yogi Berra** (Yoh-ghee Bear-uh)
 - **Washoe** (Wah-show)
 - **Harnett** (Har-net)
 - **Pyro** (Pie-row)
