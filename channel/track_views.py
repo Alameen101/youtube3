@@ -30,6 +30,7 @@ VIDEOS = {
     9: ('B_qCMbYbuvU', '12 vs. 8 weeks', '2026-12-22 19:58'),
     10: ('hVGxXqpAFmo', '7 worst places', '2026-12-25 21:28'),
     11: ('ORODUVaWhAM', 'Navy chief', '2026-12-27 23:00'),
+    12: ('L2xvTTkaGoc', 'Fake sailor', '2026-12-31 00:03'),
 }
 
 
