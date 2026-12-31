@@ -82,7 +82,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Tags | US Navy, fake sailor, stolen valor, Navy veterans, 1960s Navy, Navy quiz, tin can sailor, bird farm, boilerman, mail buoy, eight bells, sweepers sweepers man your brooms, general quarters, service number, 13 button trousers, operations specialist, radarman, Vietnam veterans, Navy humor, sea stories, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
 | **Pinned comment** | "Who had the rack above yours? And how many did you get, out of nine? One more thing: there's a clue about the liar that the voice never says. Look at the coffee." |
-| End screen | From **11:12** to the end. Video element: Video 10 ("7 Worst Places the Navy Sent You", https://youtu.be/hVGxXqpAFmo) in the photo frame; Subscribe element on the cup at the lower left (`end_screen_guide.jpg` shows both places) |
+| End screen | From **11:13:00** (the photo frame lands then) to the end. In the Editor first go to 11:20:00, or the preview shows the start of the video. Video element: Video 10 ("7 Worst Places the Navy Sent You", https://youtu.be/hVGxXqpAFmo) in the photo frame; Subscribe element on the cup at the lower left (`end_screen_guide.jpg` shows both places) |
 | Playlist | "The 1960s Navy (Real Footage)", with Videos 8, 10 and 11 |
 
 ## After it is live
