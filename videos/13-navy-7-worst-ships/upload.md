@@ -11,7 +11,11 @@
 **7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)**
 
 ## Thumbnail
-**`thumbnail/thumbnail_video13_USE_THIS.jpg`** (1920×1080, made with `edit/thumb13.py`). Words: WELCOME ABOARD, small tag USS PYRO, 1965. Left: bombs from the ammunition ship USS Pyro on the deck of USS Coral Sea, May 1965 (reel 428-NPC-35244 at 0:27). Right: a sailor of USS Pyro on 10 December 1965, while the ship gets the Navy Unit Commendation (reel 428-NPC-36010 at 4:30). He looks at the bombs. Only light, colour and background were changed. One thumbnail, no Test & compare.
+**In use: `thumbnail/thumbnail_video13_NEW_USE_THIS.jpg`** (1920×1080, made with `edit/thumb13b.py`). Words: WELCOME ABOARD. The owner made the picture with ChatGPT on 31 December (`thumbnail/chatgpt_picture_video13.webp`, prompt beside it): a new sailor with his seabag on the pier, next to rows of bombs. The man is invented, so there is no "REAL FOOTAGE" and no ship's name on it. Corrected by hand after our film of the crew of USS Pyro (reel 428-NPC-36010, December 1965): the hat sits low and level, no long curls on the forehead, a white T-shirt under the jumper.
+
+**Second one, if the clicks are weak after the first day: `thumbnail/thumbnail_video13_SECOND_real_film.jpg`** (made with `edit/thumb13.py`), all real film. Left: bombs from the ammunition ship USS Pyro on the deck of USS Coral Sea, May 1965 (reel 428-NPC-35244 at 0:27). Right: a sailor of USS Pyro on 10 December 1965 (reel 428-NPC-36010 at 4:30). Only light, colour and background were changed.
+
+Why the new one: one scene tells the whole story in one look, and it is brighter and sharper. In the second one the viewer has to put two pictures together. One thumbnail at a time, no Test & compare.
 
 ## Description (paste as is)
 
@@ -61,7 +65,7 @@ Sources
 • The Kitty Hawk and the Coral Sea: two of our viewers, in the comments
 
 How this video was made
-Script researched and written by Steel and Strategy. Narration is a synthetic voice. The film is shown without its sound, and the sound effects were added. The pier at night, the signs and the board were made for this video. All film is real U.S. government film.
+Script researched and written by Steel and Strategy. Narration is a synthetic voice. The film is shown without its sound, and the sound effects were added. The pier at night, the signs and the board were made for this video. All film is real U.S. government film. The picture on the thumbnail was made with AI.
 
 #Navy #NavyVeterans #History
 ```
@@ -73,7 +77,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Visibility | Schedule: the night from 1 to 2 January 2027, 00:00 UTC (1 a.m. the owner's time) |
 | Audience | **No, it's not made for kids** |
 | Category | Education |
-| **AI use** ("Altered or synthetic content") | **No.** The film and the photos are real, nobody real is shown doing or saying something that they didn't, and the pier is a drawn set where words paint themselves on a banner. The voice is named in the description |
+| **AI use** ("Altered or synthetic content") | **No.** The film and the photos are real, nobody real is shown doing or saying something that they didn't, and the pier is a drawn set where words paint themselves on a banner. The voice is named in the description. The AI picture on the thumbnail doesn't change this answer: YouTube counts thumbnails as production help that needs no label ([YouTube Help](https://support.google.com/youtube/answer/14328491)) |
 | Language | English |
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | US Navy ships, worst Navy ships, Navy veterans, 1960s Navy, Vietnam draft, oiler, attack transport, LST, ammunition ship, USS Pyro, minesweeper, MSO, barracks ship, USS Pueblo, brown water navy, Mekong Delta, tin can sailor, sea stories, Vietnam veterans, Navy history, real footage |

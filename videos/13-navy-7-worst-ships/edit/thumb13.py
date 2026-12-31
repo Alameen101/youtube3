@@ -7,7 +7,7 @@ import sys, os, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 if len(sys.argv) > 1: sys.path.insert(0, sys.argv[1])
 import cv2                                                                     # package opencv-python-headless
-HERE = os.path.dirname(os.path.abspath(__file__)); D = HERE + '/../thumbnail/'; OUT = D + 'thumbnail_video13_USE_THIS.jpg'
+HERE = os.path.dirname(os.path.abspath(__file__)); D = HERE + '/../thumbnail/'; OUT = D + 'thumbnail_video13_SECOND_real_film.jpg'
 BLACK = '/usr/share/fonts/opentype/inter/InterDisplay-Black.otf'; YEL, WHITE, NAVY, RED = (255, 206, 38), (248, 246, 241), (9, 20, 44), (196, 22, 24)
 W, H, BAR, SPLIT, SLANT = 1920, 1080, 214, 1000, 46; LUM = np.float32((.299, .587, .114))
 def blur(a, r): return cv2.GaussianBlur(a.astype(np.float32), (0, 0), r)
