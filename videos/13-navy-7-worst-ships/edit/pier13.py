@@ -63,7 +63,7 @@ def banner_art(n, letters, word, over=None):
         for i, w in enumerate(ls): put(d, x1, BH / 2 + 8 + (i - (len(ls) - 1) / 2) * s * 1.16, w, s, WHITE)
     a = lin(im); wear = np.clip(1.04 - .22 * L.noise(BW, BH, 240, 90, 7) - .10 * L.noise(BW, BH, 24, 24, 8), 0, 1)[..., None]; a = a * wear + .004
     if over:
-        txt, col = over; m = rough(txt, BW)[..., None]; a = a * (1 - .55 * np.clip(big(small(m, 4) * 1.0, BW, BH)[..., None], 0, 1)) if False else a * .55; a = a * (1 - m) + lin(col) * m * 1.1
+        txt, col = over; m = rough(txt, BW)[..., None]; a = a * .55; a[84:BH - 84, 104:BW - 104] *= .32; a = a * (1 - m) + lin(col) * m * 1.1      # the old words stay just visible under the brush
     _art[k] = a.astype(np.float32); return _art[k]
 def wipe(a, b, u, soft=240):
     """b comes over a from the left"""
