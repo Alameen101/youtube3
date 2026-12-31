@@ -8,7 +8,7 @@ Use this for the next 8 videos, without changing it, then judge from YouTube Stu
 - **Lane:** men in service in the 1960s and Vietnam, Navy and Marines, from the hard side (worst, survived, mistakes, what happened when). Videos 7, 8 and 10 have 83% of all our views.
 - **Never again:** Cold War strategy, machines, "what if" stories (Videos 1 to 6, all flat).
 - **No "vs" titles and no two numbers in a title** (Video 9 stood still at 77 views; on channels up to 650 subscribers 55% of "vs" titles stay under 100 views, against 28% of all). Better forms there: "What happened ..." (71% over 1,000) and "Why ..." (none under 100). Few videos each, so a guide, not a law.
-- **No "part 2" of a hit right after it.** Same service with another angle, or the other service.
+- ~~No "part 2" of a hit right after it. Same service with another angle, or the other service.~~ **Wrong, corrected 31 December 2026:** see "After a big hit, make its brother" below.
 - **The end screen leads to the video that is closest in subject.** Videos 7 and 8 lead to Video 6, another subject: about 1,200 views brought it 5.
 - **Open with one man and one decision that goes wrong** (Max in Video 10), not with a document. To be checked with the retention graph.
 
@@ -51,7 +51,13 @@ Words that went with views (716 videos on channels up to 6,000 subscribers, 25 D
 
 **List first, reason second.** "Worst" with a place, base or ship: 43% passed 10,000 (21 videos, channels up to 6,000 subscribers). A question first and a statement after it: 23%.
 
-**After a hit, stay with the same men in the same years, from another angle** (new rule, 27 December 2026). 37 small channels, the first video over 8,000 views, the next three uploads: same men 44 videos, middle 3,750, 30% over 10,000; other men 48 videos, middle 380, 2% over 10,000. But no second list of the same kind right after it (0 of 14 passed 10,000).
+**After a hit, stay with the same men in the same years, from another angle** (new rule, 27 December 2026). 37 small channels, the first video over 8,000 views, the next three uploads: same men 44 videos, middle 3,750, 30% over 10,000; other men 48 videos, middle 380, 2% over 10,000.
+
+**After a big hit, make its brother** (new rule, 31 December 2026, `research/REPORT_2026-12-31_video13_topic.md`; it replaces "no second list after a hit", which came from only 14 videos). A brother is the title of the hit with one new thing in it, for the same men. Channels up to 8,000 subscribers, after a first hit of 50,000 or more: 73 brothers on 21 channels, middle 7,209, 48% over 10,000, 23% over 50,000; everything else 1,072 videos, middle 2,212, 27% and 9%.
+- **New thing, same men:** River Boat, then Navy Base, Navy Ship. That works.
+- **The same thing again dies** (184 views after 125,996; 3,300 after 270,648).
+- Film, look, tricks and facts must all be new. Only the frame of the title stays.
+- One big kind of list beats one single thing: ships ranked 64% over 10,000 on small channels, one kind of ship alone middle 340.
 
 ## 3. Thumbnail
 - **Real faces and one short line of two to six words.** No single layout wins (26 December 2026): Video 7 has one face, Video 8 a ChatGPT picture, Video 10 two photos, and all three move. The older rule "two sides facing off" is one way to do it, not a must; Video 9 had it and stood still.

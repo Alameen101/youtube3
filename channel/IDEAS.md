@@ -10,3 +10,12 @@ Nothing here is planned. The owner says when.
 - **What we have already:** the stories in the `comment_replies` files of Videos 8 and 10, without names. The questions we ask in our replies (which ship, which years, which job) are the same ones that the book would need.
 - **What it needs first:** a yes in writing from each person for the story and the photo, because a comment belongs to the person who wrote it. A place to send stories and photos to (a form or an e-mail address for the channel). Many more viewers.
 - **Careful:** the Navy's old cruise books are often copyrighted, so nothing is copied from them. National Archives film and photos are fine.
+
+## Topics that lost against Video 13, kept for later (31 December 2026)
+Numbers and reasons are in `research/REPORT_2026-12-31_video13_topic.md`.
+
+- **Real voices of veterans.** The hottest thing we saw: 184,000 views in 3 days, and 22,000 in 3 days on a channel with 188 subscribers. We would need real interviews that are free to use (for example on DVIDS, the military's own film site). Check this first for the time after Video 13.
+- **7 lies the Navy recruiter told you if you joined to beat the draft.** Facts we have: in August 1965 the Navy kept about 25,000 sailors four months longer than they had signed for; the free medical care for life that recruiters promised was not binding, a court said. Film of recruiters is thin. Never show a real recruiter as a liar.
+- **What they called you:** snipe, deck ape, squid, bird farm, and at the end "shipmate". Works on channels over 2,500 subscribers, so later.
+- **Every kind of 1960s Navy ship, ranked best to worst.** Only if Video 13 works.
+- **Ports and liberty.** Views yes, but those videos live from bars; ours would need another idea.

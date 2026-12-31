@@ -74,7 +74,7 @@ All together about 3,440 views. Videos 7, 8 and 10 have 2,839 of them (83%), the
 - Cold War strategy, machines and "what if" stories.
 - "vs" titles and titles with two numbers.
 - End screens that lead to another subject. They must lead to the video that is closest in subject.
-- **No "part 2" of a hit right after it.** On channels up to 3,500 subscribers, the three uploads after a jump of 5 times the normal or more: same service with the same kind of list, 14 videos on 8 channels, 0 over 10,000; same service with another angle, 74 videos on 26 channels, 22 over 10,000 (30%).
+- **No "part 2" of a hit right after it.** On channels up to 3,500 subscribers, the three uploads after a jump of 5 times the normal or more: same service with the same kind of list, 14 videos on 8 channels, 0 over 10,000; same service with another angle, 74 videos on 26 channels, 22 over 10,000 (30%). **Corrected 31 December 2026:** with 73 videos on 21 channels it is the other way round, see `research/REPORT_2026-12-31_video13_topic.md`.
 
 **Video 11 stays as decided** (`REPORT_2026-12-26_video11_topic.md`): 1960s Marine recruits, mistakes, real footage, no "vs". It fits all of this.
 
