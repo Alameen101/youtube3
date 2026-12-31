@@ -177,10 +177,13 @@ def wide(t, s):
         v = clicked(t, a)
         if v > 0: img = img + load('wide', f'l{k}') * WIDE[1] * v
     img = fogged(img, 'wide', t, s.get('fog', .22), .5, FOGC * WIDE[2]); img = img + bloom(img); return push(develop(img), t, s['t0'], s.get('z', 1.0), s.get('zv', .010), s.get('x', .5), s.get('y', .55))
+def moved(im, dx, dy):
+    """the whole picture a few pixels to the side; the edge is repeated, nothing comes in from the other side"""
+    a = np.asarray(im); return Image.fromarray(a[np.clip(np.arange(H) - dy, 0, H - 1)][:, np.clip(np.arange(W) - dx, 0, W - 1)])
 KNOCK = (2.3, 3.4)
 def knock(t, s):
     """close to the wooden hull; each knock shakes the picture a little"""
-    img = load('knock', 'amb') * KNOCK[0] + load('knock', 'pier') * KNOCK[1]; img = img + bloom(img); e = sum(math.exp(-(t - a) / .055) * math.cos(2 * math.pi * 17 * (t - a)) for a in s['at'] if 0 <= t - a < .5); im = push(develop(img), t, s['t0'], 1.10, .012, .30, .40); dx = int(round(7 * e)); return im if not dx else Image.fromarray(np.roll(np.asarray(im), (dx // 2, dx), (0, 1)))
+    img = load('knock', 'amb') * KNOCK[0] + load('knock', 'pier') * KNOCK[1]; img = img + bloom(img); e = sum(math.exp(-(t - a) / .055) * math.cos(2 * math.pi * 17 * (t - a)) for a in s['at'] if 0 <= t - a < .5); im = push(develop(img), t, s['t0'], 1.10, .012, .30, .40); dx = int(round(7 * e)); return im if not dx else moved(im, dx, dx // 2)
 RIVER = (2.3, 3.3)          # night light, the windows
 def river(t, s):
     """the hotel in the river at night; at s['at'] something goes off under the water. boat: (from, to) a small lamp that goes around the ship"""
@@ -196,7 +199,7 @@ def river(t, s):
     dx = a * np.sin(yy * (.38 - .22 * d) + t * 3.1) + .6 * a * np.sin(yy * .11 - t * 2.2 + 1); x = np.arange(W, dtype=np.float32)[None] + dx[:, None]; x0 = np.clip(np.floor(x), 0, W - 2).astype(np.int32); f = (x - x0).clip(0, 1)[..., None]; r = np.arange(y0, H)[:, None]; img[y0:] = img[r, x0] * (1 - f) + img[r, x0 + 1] * f
     if s.get('boat'):
         a, b = s['boat']; u = (t - a) / (b - a); bx = W * L.lerp(1.04, .52, u); by = y0 + 26 + 4 * math.sin(2.1 * t); q = np.zeros((H // 8, W // 8), np.float32); yy, xx = np.mgrid[0:H // 8, 0:W // 8].astype(np.float32); d = np.sqrt((xx * 8 + 4 - bx) ** 2 + (yy * 8 + 4 - by) ** 2); g = 3.2 * np.exp(-(d / 9) ** 2) + .25 * np.exp(-d / 34) + .06 * np.exp(-d / 150) + .5 * np.exp(-(((xx * 8 - bx) / 10) ** 2 + ((yy * 8 - by - 92) / 60) ** 2)) * (.6 + .4 * math.sin(9 * t)); img = img + big(g)[..., None] * np.float32((1.0, .90, .66))
-    img = fogged(img, 'river', t, s.get('fog', .10), .3); img = img + bloom(img); im = push(develop(img), t, s['t0'], s.get('z', 1.03), .004, s.get('x', .5), s.get('y', .55)); e = hit * math.sin(2 * math.pi * 11 * t); dy = int(round(5 * e)); return im if not dy else Image.fromarray(np.roll(np.asarray(im), dy, 0))
+    img = fogged(img, 'river', t, s.get('fog', .10), .3); img = img + bloom(img); im = push(develop(img), t, s['t0'], s.get('z', 1.03), .004, s.get('x', .5), s.get('y', .55)); e = hit * math.sin(2 * math.pi * 11 * t); dy = int(round(5 * e)); return im if not dy else moved(im, 0, dy)
 GONE = (2.2, 3.6, .9, 1.35)          # night light, lamps of the pier, lamp above the brow, light in the fog
 def gone(t, s):
     """the brow that leads to nothing, seen from its foot"""

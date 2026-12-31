@@ -140,7 +140,7 @@ def base(i, t, src, u):
 # a finished shot is kept until its own spec, its texts, the pictures it is made of, or the code that draws exactly those things changes
 COMMON = (L.finish, L.grain, L.vignette, L.dim, L.noise, L.track, L.ease_out); FILMS = (film_look, graded, view, levels, crop, cadence, chain, flashes, Reel); RIBS = (L.ribbon, L.waved, L.lay, L.shadow_of, L.unrolled)
 MORE = {'label': RIBS, 'blank': RIBS, 'gauge': (L.lean, L.lay, L.shadow_of), 'spot': ()}
-PIERS = (P.load, P.small, P.big, P.blur, P.bloom, P.develop, P.light, P.push, P.drift, P.fogged, P.clicked); BERTHS = (P.berth, P.banner_art, P.rough, P.wipe, P.sign_art, P.neon_art, P.quad, P.warp, P.times, P.morse, P.burning, P.fit_font, P.put)
+PIERS = (P.load, P.small, P.big, P.moved, P.blur, P.bloom, P.develop, P.light, P.push, P.drift, P.fogged, P.clicked); BERTHS = (P.berth, P.banner_art, P.rough, P.wipe, P.sign_art, P.neon_art, P.quad, P.warp, P.times, P.morse, P.burning, P.fit_font, P.put)
 BOARDS = (L.hang, L.enamel, L.fall, L.painted, L.view_of, L.prop)
 KIND = {'film': FILMS, 'pier': PIERS, 'board': (L.board, *BOARDS), 'goal': (L.goal, *BOARDS), 'names': (L.names, L.persp, *RIBS), 'blank': (cloth, L.silk, L.blank, *RIBS), 'blade': (L.blade,), 'photo': (L.photo,), 'end': (L.end_card, P.wide, *PIERS, *RIBS, L.painted)}
 def files_of(sh):
