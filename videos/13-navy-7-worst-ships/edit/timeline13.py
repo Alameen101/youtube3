@@ -113,6 +113,7 @@ def mark(t0, k, phrase, txt, nth=1, end=None):
     """the mark for a ship: the camera is at the right side of her line, two plates drop with the words, then it goes back a little so that the marks above can be compared"""
     z = L.ROWS[k]; a, b = c(phrase, nth, w=0), c(phrase, nth, w=2); put(k, 'num', txt, [a + .12, b + .10], gain=.24); return board(t0, [(t0 - .1, .56, z + .02, 1.50), (b + .15, .54, z + .05, 1.56), (b + 2.4, .44, z + .16, 2.1)])
 def names(t0, rows, lead=LEAD, **kw): fx(t0, 'silk', .10, dur=1.1); return add(t0, 'names', lead, rows=rows, **kw)
+def wall(t0, lists, lead=LEAD, **kw): fx(t0, 'silk', .10, dur=1.1); return add(t0, 'wall', lead, lists=lists, **kw)
 def photo(t0, name, cam, tag=None, lead=LEAD): return add(t0, 'photo', lead, name=name, cam=[(round(q[0], 3), *q[1:]) for q in cam], tag=tag or False)
 def ribbon(t, d=.55, gain=.12): fx(t, 'silk', gain, dur=d)
 

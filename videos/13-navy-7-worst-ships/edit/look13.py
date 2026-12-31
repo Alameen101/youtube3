@@ -96,6 +96,16 @@ def names(img, t, t0, t1, rows=(), star=None, stars=(), foot=None, seed=1, speed
             if u > .01: r = ribbon('U.S.S. ' + name, q, pad=int(q * .47), gold=1.12); im = waved(r, t, 4.2, 780, .4 + i, .30); lay(img, unrolled(im, u), (W - im.width) / 2, H / 2 + (i - (len(stars) - 1) / 2) * q * 1.92 - im.height / 2, off=(8, 22), blur=16, strength=.8)
     if foot: r = ribbon(foot, 40, gold=.95); im = waved(r, t, 2, 480, 0); u = ease_out((t - t0 - .15) / .5); lay(img, unrolled(im, u), (W - im.width) / 2, H - 118)
     return img
+def wall(t, t0, t1, lists, foot=None, speed=9, room=100, top=232, low=1130):
+    """a wall of cap ribbons that hardly moves: every name of every row stands completely in the picture (around them, the same names go on)"""
+    n = len(lists); pw, ph = 2500, 1406; g = Image.new('RGB', (pw, ph), (7, 9, 16)); step = (low - top) / (n - 1); full = [[q if q.startswith('U.S.') else 'U.S.S. ' + q for q in row] for row in lists]; yy = lambda i: top + i * step
+    if ('wall', n) not in _im: s = 90; _im['wall', n] = min(int(step / 1.56), *(int(s * (1960 + 410 * yy(i) / ph - 2 * room) / ribbon(' | '.join(q), s, pad=0, tail=False).shape[1]) for i, q in enumerate(full)))
+    size = _im['wall', n]; u = t - (t0 + t1) / 2
+    for i in range(-3, n + 4):
+        r = ribbon(' | '.join(full[i % n]) + ' |', size, pad=0, tail=False); w = r.shape[1]; x0 = 1200 + 65 * yy(i) / ph - w / 2 + (1 if i % 2 else -1) * speed * u; k = int(math.ceil(x0 / w)); q = np.concatenate([r] * (k + 2 + int(math.ceil((pw - x0) / w))), 1); a = int(round(k * w - x0)); im = waved(q[:, a:a + pw], t, 2.6, 610, i * 1.7, .42); g.paste(im, (0, int(yy(i) - im.height / 2)), im)
+    a = 30 * math.sin(.5 * u); img = g.transform((W, H), Image.PERSPECTIVE, persp(((230 + a, 60), (pw - 330 + a, 170), (pw - 60 + a, ph - 40), (90 + a, ph - 150))), Image.BICUBIC)
+    if foot: r = ribbon(foot, 40, gold=.95); im = waved(r, t, 2, 480, 0); v = ease_out((t - t0 - .15) / .5); lay(img, unrolled(im, v), (W - im.width) / 2, H - 92)
+    return img
 def blank(img, t, t0, t1, lines=(), sizes=(150, 72), y=.46, t_line=()):
     """big ribbons in the middle of the picture, one below the other; each unrolls at its time. '_' is a place that is still empty"""
     tot = sum(s * 1.5 + 34 for s in sizes) - 34; yy = H * y - tot / 2

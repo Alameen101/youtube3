@@ -131,6 +131,7 @@ def base(i, t, src, u):
     if k == 'board': return L.board(t, sh['cam'], sh['rows'], sh['light'])
     if k == 'goal': return L.goal(t, sh['cam'], sh['on'], **{q: sh[q] for q in ('txt', 'head', 'foot') if q in sh})
     if k == 'names': return L.names(None, t, sh['t0'], sh['t1'], sh['rows'], **{q: sh[q] for q in ('star', 'stars', 'foot') if sh.get(q)})
+    if k == 'wall': return L.wall(t, sh['t0'], sh['t1'], sh['lists'], sh.get('foot'))
     if k == 'blank': return L.blank(cloth(), t, sh['t0'], sh['t1'], sh['lines'], sh['sizes'], sh['y'], sh['t_line'])
     if k == 'blade': return L.blade(t, sh['t0'], sh['t1'])
     if k == 'photo': return L.photo(t, sh['name'], sh['cam'])
@@ -142,7 +143,7 @@ COMMON = (L.finish, L.grain, L.vignette, L.dim, L.noise, L.track, L.ease_out); F
 MORE = {'label': RIBS, 'blank': RIBS, 'gauge': (L.lean, L.lay, L.shadow_of), 'spot': ()}
 PIERS = (P.load, P.small, P.big, P.moved, P.frame, P.blur, P.bloom, P.develop, P.light, P.push, P.drift, P.fogged, P.clicked); BERTHS = (P.berth, P.banner_art, P.rough, P.wipe, P.sign_art, P.neon_art, P.quad, P.warp, P.times, P.morse, P.burning, P.fit_font, P.put)
 BOARDS = (L.hang, L.enamel, L.fall, L.painted, L.view_of, L.prop)
-KIND = {'film': FILMS, 'pier': PIERS, 'board': (L.board, *BOARDS), 'goal': (L.goal, *BOARDS), 'names': (L.names, L.persp, *RIBS), 'blank': (cloth, L.silk, L.blank, *RIBS), 'blade': (L.blade,), 'photo': (L.photo,), 'end': (L.end_card, P.wide, *PIERS, *RIBS, L.painted)}
+KIND = {'film': FILMS, 'pier': PIERS, 'board': (L.board, *BOARDS), 'goal': (L.goal, *BOARDS), 'names': (L.names, L.persp, *RIBS), 'wall': (L.wall, L.persp, *RIBS), 'blank': (cloth, L.silk, L.blank, *RIBS), 'blade': (L.blade,), 'photo': (L.photo,), 'end': (L.end_card, P.wide, *PIERS, *RIBS, L.painted)}
 def files_of(sh):
     """the pictures a shot is made of: name and size"""
     k = sh['kind']; q = []
