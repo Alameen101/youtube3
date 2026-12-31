@@ -1,5 +1,7 @@
 # Channel brief: "Steel and Strategy"
 
+> **Out of date since 22 December 2026.** This is the plan the channel started with: Cold War stories of about 20 minutes with AI pictures. It did not work. Read `PROGRESS.md` first; the rules that hold now are in `channel/VIDEO_FORMULA.md`.
+
 Handover document, written 3 December 2026. It is self-contained: someone who has seen none of the earlier conversation can work from it. All numbers were measured from YouTube's public pages on 3 December 2026 unless marked as an estimate, an assumption or general knowledge.
 
 **Updated 3 December 2026** after reading YouTube's official policy pages (sections 6, 8, 10 and 11) and checking the facts behind the first ten videos (section 7). The evidence for each change is in `research/REPORT_2026-12-03.md`. The niche numbers in sections 2, 4, 5 and 9 have **not** been re-measured since the first snapshot.

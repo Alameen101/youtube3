@@ -1,5 +1,7 @@
 # Steel and Strategy: everything to paste into YouTube
 
+Where the project stands: `PROGRESS.md`. The banner text, the playlists, the first video and the upload schedule further down are the plan of 4 December and are out of date.
+
 ## Name and handle
 
 - **Channel name:** Steel and Strategy
@@ -10,22 +12,28 @@
 
 ## Channel description (YouTube Studio → Customization → Basic info → Description)
 
+**New text, 31 December 2026.** The old one (still on the channel page on 29 December) said that our pictures are AI paintings and promised Cold War stories. That has been wrong since Video 6: every visitor who thinks about subscribing reads it.
+
 ```
-Steel and Strategy tells one complete story from military history in each video: a Cold War crisis, a Second World War campaign, or a machine like the SR-71 or the B-52, from beginning to end.
+What was life really like for the men who served in the 1960s? The ship, the rack, the chief, the long watches, boot camp. Steel and Strategy tells it with real film.
 
-How the videos are made: every script is researched and written by us from published histories and government archives, and every date and number is checked against at least two sources. The pictures are paintings made with AI image tools, which show the mood of each moment and are not photographs of real events, together with maps and diagrams we draw ourselves. Narration is by a synthetic voice.
+The film comes from the U.S. National Archives. Navy, Marine Corps and Army cameramen shot it at the time. The catalog numbers are in the descriptions of our videos, so anyone can check them. Every date and number is checked with two sources before we say it.
 
-We focus on strategy, machines, logistics, espionage and diplomacy. We don't show graphic violence, and we don't cover ongoing conflicts.
+The voice is made with AI. Our five oldest videos also show paintings made with AI, and their descriptions say so.
 
-New videos every two to three days.
+If you served, or if you love someone who did: tell us the ship or the base, and the years. We read every comment.
+
+We are an independent channel and not part of the U.S. Navy or any other service.
 ```
+
+742 characters, YouTube's limit is 1,000.
 
 ## Channel keywords (Settings → Channel → Basic info → Keywords)
 
-YouTube's limit is 500 characters, counted after it puts quotation marks around every keyword of two or more words. This list counts 445.
+YouTube's limit is 500 characters, counted after it puts quotation marks around every keyword of two or more words. This list counts 364. New on 31 December 2026, for the subject we have now.
 
 ```
-military history, Cold War, Cold War history, World War II, WW2 history, Second World War, history documentary, aviation history, naval history, Soviet Union, Cuban Missile Crisis, Berlin Airlift, Berlin Wall, Space Race, nuclear arms race, espionage history, spy planes, SR-71 Blackbird, B-52 bomber, MiG-25, Typhoon class submarine, submarine history, aircraft carrier history, Battle of the Atlantic, military aircraft
+1960s Navy, Navy life, US Navy history, Navy veterans, Vietnam era Navy, life on a Navy ship, tin can sailor, Navy destroyer, Navy chief, Navy boot camp, Marine boot camp, 1960s boot camp, Vietnam draft, Vietnam veterans, Navy ships, Marine Corps history, real military footage, National Archives film, 1960s military, military history, sailors
 ```
 
 ## Basic settings

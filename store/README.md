@@ -55,6 +55,7 @@ From Video 14 on, when the book has been bought once as a test: six to eight sec
 - `Prompt for Duet - Whop store.txt`: the first prompt, the empty store. Done.
 - `Prompt 2 for Duet - memory book.txt`: the second prompt, the product page of the book.
 - `my-navy-years/1_cover.jpg` to `6_what_you_get.jpg`: the six pictures of the product page, 1920 x 1080. The pages are the real pages of the book, the book on the desk is our own 3D model.
+- `my-navy-years/source/`: how the six pictures were made. `shot.js` turns pages into pictures and writes the example answers in, `holes.py` punches the holes for the spiral, `book3d.py` is the 3D model (Blender as `bpy`, `python book3d.py jobs.json`), `topng.py closed:1.5 open:1.5 chief:1.5 family:1.5` makes PNGs, `typed.py` types into the real form, `pictures.js` puts everything together. The scripts need the book itself (`../src`), and that is not here on purpose. The owner has it as a zip file called "workshop". The same 3D model is meant for the short animation in Video 14.
 - `store_logo.png`, `store_banner.jpg`: made by `make_store_pictures.py`. The ship is real film of 1965 (reel 428-NPC-35566 at 3:42, National Archives), only light and color changed.
 
 ## Order of work

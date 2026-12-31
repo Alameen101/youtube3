@@ -1,5 +1,7 @@
 # Starting the channel: setup steps for the owner
 
+> **Done, and partly out of date.** The channel exists since 4 December 2026. The text for the About section is now in `channel/CHANNEL_INFO.md`. Where the project stands: `PROGRESS.md`.
+
 Prepared 4 December 2026. These steps need your Google account, so only you can do them. Everything written for the channel is below, ready to paste.
 
 ## 1. Before creating anything (about 30 minutes)

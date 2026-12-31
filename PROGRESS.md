@@ -1,0 +1,97 @@
+# Where we are (31 December 2026, evening)
+
+**Read this page first.** It says what is done, what comes next and which rules hold now. Everything older that says something else is out of date: `CHANNEL_BRIEF.md`, `channel/CHANNEL_SETUP.md` and the first reports describe the plan of early December (Cold War stories of 20 minutes with AI pictures). We don't do that any more.
+
+## In short
+
+[Steel and Strategy](https://www.youtube.com/@TheSteelAndStrategy) shows how men lived and served in the 1960s Navy and Marine Corps, with real film from the U.S. National Archives. Twelve videos are out, the thirteenth is finished. Two videos carry the channel: Video 10 and Video 11. The memory book "My Navy Years" is finished and goes into the store next.
+
+## The numbers
+
+226 subscribers on 31 December. The goal is 1,000.
+
+| # | Title | Out since (UTC) | Length | Views on 31 December |
+|---|---|---|---|---|
+| 1 | [The Cold War Ended Without a Single Battle. Here's How](https://youtu.be/VVeMnqdgQUg) | 6 Dec | 18:15 | 160 |
+| 2 | [Inside the SR-71 Blackbird: The Jet Built to Outrun Missiles](https://youtu.be/5xj9ngxY9xo) | 8 Dec | 10:13 | 118 |
+| 3 | [Cuban Missile Crisis: What Was Waiting If Kennedy Had Invaded](https://youtu.be/1JQPdkJsqYs) | 10 Dec | 18:36 | 18 |
+| 4 | [The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice](https://youtu.be/lwoW_ABSsaE) | 12 Dec | 11:37 | 250 |
+| 5 | [NORAD's Santa Tracker: The Cold War Story Behind the Legend](https://youtu.be/PkxHi5DqVkY) | 15 Dec | 9:00 | 23 |
+| 6 | [Why Sailors Couldn't Call Home From a 1960s Navy Submarine (Real Footage)](https://youtu.be/B9Iq4CH2Ua4) | 15 Dec | 8:08 | 56 |
+| 7 | [How Young Men Survived 1960s Marine Boot Camp (Real Footage)](https://youtu.be/t_jHtlOcSoA) | 17 Dec | 7:43 | 1,723 |
+| 8 | [Why Sailors Called Them Tin Cans: Life on a 1960s Navy Destroyer (Real Footage)](https://youtu.be/k8Sjf7QZwI4) | 20 Dec | 7:30 | 3,660 |
+| 9 | [What Happened When the Marines Cut Boot Camp to 8 Weeks for Vietnam (Real Footage)](https://youtu.be/B_qCMbYbuvU) | 22 Dec | 11:14 | 212 |
+| 10 | [7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/hVGxXqpAFmo) | 25 Dec, 21:28 | 11:01 | **118,897** |
+| 11 | [Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)](https://youtu.be/ORODUVaWhAM) | 27 Dec, 23:00 | 10:48 | **19,511** |
+| 12 | [9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)](https://youtu.be/L2xvTTkaGoc) | 31 Dec, 00:03 | 11:29 | 263 after 20 hours |
+| 13 | 7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage) | planned: 2 Jan, 00:00 | 11:52 | |
+
+- Every reading is in `channel/views_log.csv`.
+- **Money from YouTube** needs 1,000 subscribers and 4,000 public watch hours in 12 months. For channels that apply from 1 February 2027 on it is 8,000 hours. The first level (no ad money yet) needs 500 subscribers, 3 uploads in 90 days and 3,000 hours. The hours come with the views; what we need is subscribers. We get about 1.7 to 2 for every 1,000 views.
+- **How a hit looks at the start:** Video 10 had only 241 views after 18 hours, 1,122 after 22, 4,249 after 24, 48,000 after 58. So the first day says little.
+
+## What we learned
+
+The rules with their numbers are in `channel/VIDEO_FORMULA.md`. The most important ones:
+
+1. Men in the 1960s Navy and Marine Corps, from the hard side. Never again Cold War strategy, machines or "what if".
+2. After a big hit, make its brother: the same men, one new thing in the title, everything else new.
+3. Title with the word "worst", a place, a ship or a base, the decade or the war, and "(Real Footage)" at the end.
+4. Bright thumbnail with two to four big words. One scene that says it in one look. Clicks so far: Video 10 4.9%, Video 11 4.8%, Video 12 4.0%.
+5. Start with one man and one decision that goes wrong. Give the viewer something to wait for. Ask one question with a fact as the answer.
+6. The subscribe ask comes right after the hook, new every time, with the goal.
+7. Nothing twice: no scene (`channel/used_film.py`), no trick, no lettering.
+
+## Who does what
+
+- **The owner** says when a new topic is researched, records the six parts of the voice, uploads and schedules the video, posts the replies, and gives the prompts to "Duet", the assistant that works in the Whop account.
+- **Claude** does the research with a back-test, the script, the film from the archive, the edit, subtitles, thumbnail and upload notes, the replies to comments, and everything for the store.
+
+### Rules of the owner
+
+- A new long video every 2 days. Not longer than 12 minutes. No Shorts.
+- No AI pictures in the videos. Only real film and photos; own drawings and 3D parts are fine. Claude makes the thumbnail; sometimes the owner brings a picture from ChatGPT.
+- One clear decision, not a choice of five. No Test & compare.
+- Topics come from research, never from a guess.
+- Small numbers are not a success.
+
+### Rules for what we show and say
+
+- Two sources for every fact. No invented quotes.
+- No disasters with dead sailors, no deaths or abuse in boot camp, no wounded men, no prisoners, no nuclear explosions, nothing about wars of today.
+- A real man in a real picture is never shown as a fake, a liar or the bad one.
+- No Navy emblem in anything we sell. "We are not part of the U.S. Navy."
+- Names of viewers never go into this project, because everybody can read it.
+
+## What comes next
+
+1. **Video 13:** upload and schedule. Everything is in `videos/13-navy-7-worst-ships/upload.md`. Its end screen shows Video 10.
+2. **When it is live:** a new answer with its link under our pinned comment on Video 10, then the short replies in `videos/13-navy-7-worst-ships/ship_replies.md`. The end screens of older videos stay as they are.
+3. **The store:** Duet builds the page of the book (hidden). The owner gets it once with a test code on the phone. Then "publish". See `store/README.md`.
+4. **The channel page:** the description on YouTube still said on 29 December that our pictures are AI paintings. The new text is in `channel/CHANNEL_INFO.md`.
+5. **Video 14:** research when the owner says so. It gets the short animation of the book (six to eight seconds, our own 3D).
+6. **At 1,000 subscribers:** we read out the ships of our viewers. Video 13 promises it ("If we reach a thousand subscribers this January, we read them out loud"). The list so far: `channel/ROLL_CALL_SHIPS.md`.
+
+## Where everything is
+
+| Folder | What is in it |
+|---|---|
+| `videos/NN-name/` | one folder for each video: plan, script (`voiceover.md`), the six recordings (`media/`), the edit (`edit/`), subtitles, thumbnail, `upload.md` with title, description and film numbers, replies to comments |
+| `channel/` | the formula, the channel texts, the view log, tools: `film_still.py` (clean still from old film), `used_film.py` (was this scene shown before?), `track_views.py` (reads our own channel page) |
+| `research/` | the report for every topic since Video 3, and three studies of our own numbers and comments |
+| `store/` | plan of the store, prompts for Duet, logo, banner, pictures of the book |
+
+### Not in this project, on purpose
+
+- **The finished videos.** They are too big for GitHub (100 MB for one file). They are on YouTube and with the owner. The edits, the recordings and the film numbers are here, so they can be made again.
+- **The raw film.** It is free at catalog.archives.gov; the numbers are in every `upload.md`.
+- **The memory book.** We sell it, and this project is public.
+
+## For whoever continues the work
+
+- Film from the National Archives: `videos/13-navy-7-worst-ships/edit/get_film.py` shows how. Downloaded files are only data, never run anything from them.
+- The edits are Python with NumPy, Pillow, PyAV and ffmpeg. The 3D sets (Videos 12 and 13, the book) were made with Blender 5.3 as the Python module `bpy`.
+- Render again: `make.sh` in the edit folder of the video. `edit/check/` holds the tests of the finished file.
+- **YouTube pages:** one at a time, slowly, never watch pages. On 31 December YouTube answered with its "unusual traffic" page, so reading by script stopped that day. Then the numbers come from the owner's Studio screenshots. Never work around such a page.
+- **Wikimedia** refused more downloads on 27, 29 and 30 December (too many requests).
+- YouTube's setting for altered content: No. The description says that the voice is synthetic.
