@@ -18,6 +18,7 @@
 **Numbers from Studio:**
 - 31 December, 17:01 UTC (17 h): 190 views, 1.6K impressions, click rate 3.6%, 4:59 (43%), 8.7 hours, 14 views in the last hour, 81% home page.
 - 31 December, 19:09 UTC (19 h 5 min): 242 views, 1.8K impressions, click rate 3.8%, 4:57 (43%), 10.2 hours, 22 views in the last hour, 84% home page (100% in the last hour), 0 subscribers, likes 100%. Video 10 had about 300 at the same age (241 at 18 h, 374 at 20 h) and was shown widely from hour 21 on; Video 11 had about 3,300. The watch time is as good as Video 10's (41%). Nothing is changed. Next look: 1 January, about noon.
+- 31 December, 19:57 UTC (19 h 54 min): 263 views, click rate 4.0%, 5:02, place 3 of 10 at this age.
 
 ## Description (paste as is)
 
