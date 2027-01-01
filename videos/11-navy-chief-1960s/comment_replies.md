@@ -57,3 +57,61 @@ Ten years for the Pentagon to find him! We wish we'd had that line for the video
 ```
 
 What they show: the chief story works for men of other services too (Coast Guard, Army), and long-serving men count their time to the day.
+
+## 1 January 2027, 22:05 UTC (seven comments; names of viewers and of their chiefs are left out)
+
+**1. A-gang on the landing ship Tuscaloosa (LST-1187), first chief an engineman**
+
+```
+ENC [name], A-gang, USS Tuscaloosa: a perfect answer! The LST is number five in our video about the 7 worst Navy ships, but yours was the new kind. No doors in the bow, just a 112-foot ramp hanging out over it. Did A-gang have to keep that ramp working?
+```
+
+**2. The quartermaster of the Coral Sea, 1985: a tape dispenser thrown by a senior chief, and a liberty card fifteen years after they were "gone"**
+
+```
+That's one way to find out what's inside a tape dispenser! And thanks for the liberty card. In our video they disappear in 1970, and the Coral Sea still handed you one in March 1985. Were you at the chart that October, when she went back to the Mediterranean for the first time since 1957?
+```
+
+**3. The sailor of USS Leahy (CG-16), 1975, whose chief kept a weak j.g. out of the way**
+
+```
+Our video starts with a brand-new officer and the chief who set him straight. It sounds like OSC [name] skipped that part and just kept yours out of the way! And what a year for the Leahy: before the Med she spent five days in Leningrad, and we read that Elizabeth Taylor came on board. Is that true?
+```
+
+**4. CG-21, 1977: the senior chief who ended a Navy career before it began**
+
+```
+CG-21, the Gridley! She was named after the man who got the most polite order in Navy history: "You may fire when you are ready, Gridley." Your senior chief clearly never learned that tone. But you did your time and got out honorably, and that part is all yours. What was your job on board?
+```
+
+**5. "Your misery index": from a respected chief to a brand-new one**
+
+```
+"Misery index" is a good name for it! In our video, an old chief goes up to captain's mast with his man and speaks up for him. That's the kind who keeps the index low. What was the first thing that went wrong when the new one took over?
+```
+
+**6. "Real CPO's, real Navy. Just a memory now."**
+
+```
+Just a memory, but a strong one. Look at the comments here: fifty and sixty years later, people still know his name, his rate and the ship. Whose name comes back to you first?
+```
+
+**7. The radioman of the wooden minesweeper Exultant (MSO-441), 1975, who retired in 1994 as a senior chief**
+
+```
+That's the best thing a chief can leave behind: his seaman retired as a senior chief himself. And your wooden ship nearly lasted as long as you did, the Exultant was in service until June 1993. We put the minesweepers at number three in our video about the 7 worst Navy ships. Were we too hard on them?
+```
+
+Sources:
+- Tuscaloosa, no bow doors, 112-foot ramp: [USS Tuscaloosa](https://en.wikipedia.org/wiki/USS_Tuscaloosa_(LST-1187)), [Newport class](https://man.fas.org/dod-101/sys/ship/lst-1179.htm)
+- Coral Sea back in the Mediterranean in October 1985, first time since 1957: [USS Coral Sea](https://en.wikipedia.org/wiki/USS_Coral_Sea_(CV-43)), [hullnumber.com](https://www.hullnumber.com/CV-43). Left out: her collision in April 1985.
+- Leahy in Leningrad, May 1975: [Naval History, June 2022](https://www.usni.org/magazines/naval-history/2022/june/back-ussr), [The Press, 12 May 1975](https://paperspast.natlib.govt.nz/newspapers/CHP19750512.2.103). Elizabeth Taylor on board: only in [Wikipedia](https://en.wikipedia.org/wiki/USS_Leahy_(DLG-16)), so the reply asks if it is true.
+- Gridley and Dewey's order, 1 May 1898: [Navy history](https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-018/h-018-5.html), [USS Gridley](https://en.wikipedia.org/wiki/USS_Gridley_(DLG-21))
+- Exultant in service until 30 June 1993: [hullnumber.com](https://www.hullnumber.com/MSO-441), [USS Exultant](https://en.wikipedia.org/wiki/USS_Exultant_(AM-441)). Left out: the fire of 1960.
+
+**What these seven show**
+- Five of the seven name their ship, four of them also the chief. The first-minute question still works five days later.
+- **A correction from a viewer:** the liberty cards were gone for young sailors in May 1970 (Navy notice, in the video), but they came back at least on one ship: the Coral Sea gave one out in March 1985 and dropped them at the end of that year. If we ever speak of liberty cards again: "gone in 1970, and back on some ships later".
+- Two of the seven had a bad chief, and say so without anger. "Misery index" is their word.
+
+Questions used (not to be used again): Did A-gang have to keep that ramp working? / Were you at the chart that October? / Is it true about Elizabeth Taylor? / What was your job on board? / What was the first thing that went wrong when the new one took over? / Whose name comes back to you first? / Were we too hard on them?
