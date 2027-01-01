@@ -2,7 +2,7 @@
 
 Video 13 promises: "Write yours in the comments. If we reach a thousand subscribers this January, we read them out loud." This is the list. **After every round of comments: add each new ship and the years.** No names of viewers in here, because everybody can read this project.
 
-Made again on 1 January 2027 from all comment screenshots since 24 December: 43 ships and cutters (the last four added on 1 January, about 22:00 UTC). "Wall" = her name is on the wall of names in Video 13 (0:38 to 0:41).
+Made again on 1 January 2027 from all comment screenshots since 24 December: 46 ships and cutters (the last seven added on 1 January, between 22:00 and 22:45 UTC). "Wall" = her name is on the wall of names in Video 13 (0:38 to 0:41).
 
 | Ship | Years the viewer wrote | Who, in a few words | Under video | Wall |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Made again on 1 January 2027 from all comment screenshots since 24 December: 43 
 | USS Allen M. Sumner (DD-692) | not said | "It was a family", they still meet every year | 8 | yes |
 | USS Anzio (CVE-57) | from 1944 | the viewer's father | 10 | yes |
 | USS Bainbridge (DLGN-25) | April 1972 to October 1975 | found our mistake in Video 8 | 8 | yes |
+| USS Benewah (APB-35) | not said, joined in 1966 | corpsman, "volunteered" twice for the river boats | 10 | no, but the ship herself is in Video 13 at 8:26 |
 | USS Biddle | 1981 | a friend of the viewer, "Don't Fiddle with the Biddle" | 8 | yes |
 | USS Boyd (DD-544) | 1968 to 1969 | corpsman, gun line off Vietnam | 10 | **no** |
 | USS Bushnell | not said | senior chief with nine ships | 11 | yes |
@@ -23,6 +24,7 @@ Made again on 1 January 2027 from all comment screenshots since 24 December: 43 
 | USCGC Evergreen | one season before the Escanaba | the same sailor | 8, 10, 11, 13 | yes |
 | USS Exultant (MSO-441) | 1975 | radioman, retired in 1994 as a senior chief | 11 | **no** |
 | USS Floyd B. Parks (DD-884) | 1972 | | 10 | yes |
+| USS Forrestal | not said | the viewer's uncle ("unfortunately"): read the name, nothing more | 10 | no |
 | USS Glennon (DD-840) | not said | boilerman, first class | 8 | yes |
 | USS Gridley (CG-21) | 1977 | did the time and got out honorably | 11 | **no** |
 | USS Hancock | not said, joined in January 1962 | plane captain on the flight deck, VF-213 | 10 | yes |
@@ -34,6 +36,7 @@ Made again on 1 January 2027 from all comment screenshots since 24 December: 43 
 | USS John F. Kennedy (CV-67) | 1976 | a second viewer was there with VF-32 | 11, 10 | yes |
 | USS John R. Craig (DD-885) | 1967 to 1968 | San Diego | 8 | yes |
 | USS Kiska (AE-35) | not said | the second ship of the sailor from the Wichita | 13 | no |
+| USS Kitty Hawk | not said | the viewer's dad | 10 | yes |
 | USS Leahy (CG-16) | 1975 and 1976 | Mediterranean cruise, then through the Panama Canal to San Diego | 11 | **no** |
 | USS Leary (DD-879) | not said | boilerman, first class | 8 | yes |
 | USS Lexington (CVA-16) | about 1961 to 1964 | signal bridge | 11 | yes |
