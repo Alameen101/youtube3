@@ -44,3 +44,23 @@ Sources: HMM-162, the Golden Eagles, several times on USS Saipan between 1980 an
 **For the roll call at 1,000 subscribers:** USS Midway (CVA-41), 1965 to 1967; USS Enterprise, 1967 and 1968; USS Saipan with HMM-162.
 
 **What this shows for the memory book:** number 3 writes nothing but his years and his ships. That is the cover of his own book.
+
+## 1 January 2027, about 15:15 UTC (two comments)
+
+**5. The boilerman, first class, from Leary, Cecil and Glennon: he had the top rack, and names the two men who slept below him, one after the other**
+
+```
+The top rack! So our question nine had no right answer for you, and you still gave us two names with their rates. That's two more than the man on the left could come up with. And take a look at our new video about the ships, 39 seconds in: the Leary, the Cecil and the Glennon are all on the wall. On which of the three did you sleep above Helms?
+```
+
+This also does the job of the first line of group C in `videos/13-navy-7-worst-ships/ship_replies.md`.
+
+**6. The corpsman who found it odd how many junior sailors "fell up the ladders" and came to sick call with black eyes**
+
+```
+Up and forward on starboard, down and aft on port, Doc. That was question six, and those junior sailors clearly found a third way! Which ship had such dangerous ladders? At 1,000 subscribers we read our viewers' ships out loud, and she belongs on that list.
+```
+
+Light on purpose: we don't say what really happened to the men.
+
+**What this shows:** question nine works. The answer comes at once, with names, and in the same words as on the page "My rack" in the memory book.

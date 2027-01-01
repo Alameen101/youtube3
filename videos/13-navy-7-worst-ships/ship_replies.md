@@ -31,7 +31,7 @@ A reply sends that viewer a notification. Each one goes under the viewer's own c
 
 | Video | Ship | Reply |
 |---|---|---|
-| 8 | Leary, Charles P. Cecil, Glennon | Leary, Cecil and Glennon: all three are on the wall in our new video, 39 seconds in. Three fire rooms for one man! |
+| 8 | Leary, Charles P. Cecil, Glennon | **Done on 1 January** in the reply under Video 12 (`videos/12-fake-1960s-sailor/comment_replies.md`, no. 5). Don't send it twice. |
 | 8 | Allen M. Sumner | Something for the next reunion: the Allen M. Sumner is in our new video, 39 seconds in. Show it to the family. |
 | 8 | Nicholas | The Nicholas has her place in our new video, 39 seconds in. Pause it there and you'll see her name in gold. |
 | 8 | John R. Craig | We didn't forget the John R. Craig. Her name is in our new video, 39 seconds in. |
