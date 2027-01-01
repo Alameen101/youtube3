@@ -31,22 +31,23 @@ The hits: "5 Worst Ships to Be Stationed On in the Navy" 236,521 · "5 Worst Dut
 
 The misses: 5,359 · 3,100 · 1,400 · 979 · 778 · 30 · 22 · 16. So a base alone is not enough. The ranking and the man who gets sent there make it work.
 
-**One small channel proves the form.** NAMTRACE has 361 subscribers. Its ranked lists of places and units: 68,975 in 9 days, 37,000, 35,479, 27,405, 17,252, 14,262, 14,048 and one miss (1,800). Seven of eight over 10,000. Its ten other older videos all stayed under 4,000. The reason is simple: everybody waits for HIS base.
+**One small channel proves the form.** NAMTRACE has 361 subscribers. Its ranked lists of places and units: 68,975 in 9 days, 37,000, 35,479, 27,405, 17,252, 14,262, 14,048 and one miss (1,800). Seven of eight over 10,000. Its ten other older videos all stayed under 4,000. One of those ten is also a ranking, of the seats inside a gunship: 289 views. So "ranked" alone does nothing. It has to be the places where men were sent, because everybody waits for HIS base.
 
-### Test 2: is it a good brother for Video 10?
-Video 10 has 125,241 views. Small channels, videos after a first hit of 50,000 or more:
+### Test 2: what should follow Video 10 and Video 13?
+Video 10 has 125,241 views. Video 13 is its first "brother": nearly the same title, ships instead of places. This is what happened on channels up to 8,000 subscribers after a first hit of 50,000 or more:
 
-| | Over 10,000 | Over 50,000 | Over 100,000 |
-|---|---|---|---|
-| First brother | 58% | 32% | 21% |
-| Next brother after one that worked | 45% | 30% | 20% |
-| Next brother after one that failed | 30% | 8% | |
-| Everything else | 24% | 8% | 4% |
+| | Videos | Over 10,000 | Over 50,000 | Over 100,000 |
+|---|---|---|---|---|
+| The first one in the same form (our Video 13) | 19 | 58% | 32% | 21% |
+| The second one in the same form | 11 | 27% | 18% | 0% |
+| The next one, when the one before worked | 17 | 41% | 41% | 24% |
+| The next one, when the one before failed | 32 | 25% | 9% | 0% |
+| Everything else they made later | 1,088 | 29% | 9% | 5% |
 
-So another brother has the better odds, whatever Video 13 does. But it must bring one new thing for the same men. Video 10 showed the places that did NOT keep you safe. Video 14 shows the ones that did. Only 3 of its 9 key words are in an older title of ours.
+The same form a second time is weak, unless the first one runs well. Video 13 was four hours old when we decided, so nobody can know that yet. That is why Video 14 keeps what worked (the same men, the same promise: no Vietnam) and changes the form: bases instead of ships, good ones and bad ones instead of seven bad ones, from the top down. Video 10 showed the places that did NOT keep you safe. Video 14 shows the ones that did. Only 3 of its 9 key words are in an older title of ours. Its chances come from Test 1, not from Video 10.
 
 ### Test 3: has somebody made it?
-No. We typed the title and eleven shorter forms into YouTube. There is no ranking of the Navy's bases of the 1960s from best to worst. For "worst navy bases vietnam era" YouTube already shows our own Video 10. The closest title anywhere shares a third of the words.
+No. We typed the title and fourteen shorter forms into YouTube. There is no ranking of the Navy's bases of the 1960s from best to worst. For "worst navy bases vietnam era" YouTube already shows our own Video 10. The closest title anywhere shares a third of the words.
 
 ### Test 4: do our own viewers want it?
 They wrote it under our videos without being asked: Rota and Perth, Asmara ("Best place we were ever stationed"), Diego Garcia (coconut crabs and a tan), Key West, Hawaii, Japan, Guantanamo. They argue about the good places. This video gives them the list to argue with.
@@ -67,7 +68,7 @@ About 90 titles went through two tests. Both tests are weak (they often miss), s
 - It is high in both tests, and it says something new. "Beat the draft" was in two of our titles already; a third time would be the same thing again.
 - "Worst to Best" gets a little more in the first test (92%). We still go from best to worst: the lists that are closest to ours and did well go that way ("Ranked Best to Worst" 148,000; three lists "From Safest to Deadliest" 35,479, 17,252 and 14,262 on a channel with 361 subscribers), and the worst base is the strongest ending.
 - 79 characters. On a phone you read "10 Navy Bases That Kept You Out of Vietnam".
-- Ten, not twelve: small channels do a little better with 9 or 10 in front (28% over 10,000, 7% over 100,000) than with 11 to 15 (26% and 3%), and every base gets almost a minute.
+- Ten, not twelve: the number hardly matters on small channels (9 or 10 in front: 25% of 131 videos over 10,000; 11 to 15: 26% of 158). With ten, every base gets almost a minute and its own small story.
 
 ## 3. Honest chances
 
@@ -142,7 +143,7 @@ It is the best bet we can find, and it can still miss.
 - Land duty that counts as sea duty: [MILPERSMAN 1306-102, 16 June 2026](https://www.mynavyhr.navy.mil/Portals/55/Reference/MILPERSMAN/1000/1300Assignment/1306-102.pdf), [NAVADMIN of 2006](https://www.mynavyhr.navy.mil/Portals/55/Messages/NAVADMIN/NAV2006/NAV06015.txt)
 - Adak: [Adak National Forest, Wikipedia](https://en.wikipedia.org/wiki/Adak_National_Forest), [Amusing Planet](https://amusingplanet.com/2015/10/america-smallest-forest-in-adak.html), [a photo of 1962 on the Navy's own site](https://www.bracpmo.navy.mil/Library/Photo-Gallery/igphoto/2003001265/)
 - Argentia: [The Canadian Encyclopedia, Fog](https://thecanadianencyclopedia.ca/en/article/fog)
-- Midway: [memories of an officer who was there in 1963](https://n6qw.blogspot.com/2026/03/three-thousand-sailors-and-six-single.html)
+- Midway: [memories of a man who was there in 1963](https://n6qw.blogspot.com/2026/03/three-thousand-sailors-and-six-single.html)
 - China Lake: [U.S. Naval Institute, "China Lake Still Tests for the Navy"](https://www.usni.org/magazines/naval-history/1998/december/china-lake-still-tests-navy), [base history](https://cnrsw.cnic.navy.mil/Installations/NAWS-China-Lake/About/History)
 - Norfolk: [Snopes, "Keep off the grass"](https://www.snopes.com/fact-check/keep-off-the-grass/), [*Time*](https://content.time.com/time/magazine/article/0,9171,774764,00.html)
 - Film and photos: catalog.archives.gov, the numbers are in the table

@@ -14,7 +14,7 @@ Nothing here is planned. The owner says when.
 ## Topics that lost against Video 14, kept for later (1 January 2027)
 Numbers and reasons are in `research/REPORT_2027-01-01_video14_topic.md`.
 
-- **Real voices of veterans: still the strongest signal.** One channel had 0 of 20 videos over 10,000. Since it builds its videos on real quotes of veterans, 6 of 7 passed it (63,000 and 40,839 among them). Another one: 201,522 views in 3 days. We found no interviews that are free to use. Where to look next: videos of the Hampton Roads Naval Museum on DVIDS (722948, 722939, 721081) and 900146, 794669, 765157; the transcripts on vietnamwar50th.com; voice messages from our own viewers (they would have to say yes in writing).
+- **Real voices of veterans: still the strongest signal.** One channel had 0 of 20 videos over 10,000. Since it builds its videos on real quotes of veterans, 6 of 7 passed it (63,000 and 40,839 among them). Another one: 201,689 views in 3 days and 100,679 in 5 days. We found no interviews that are free to use. Where to look next: videos of the Hampton Roads Naval Museum on DVIDS (722948, 722939, 721081) and 900146, 794669, 765157; the transcripts on vietnamwar50th.com; voice messages from our own viewers (they would have to say yes in writing).
 - **The Navy took away the sailor suit, and had to give it back.** Ordered in 1971, new uniform for recruits from July 1973, for everybody by July 1975, the old one again from 1980. And the peacoat ends on 1 October 2027 (order of 13 November 2026). Uniform videos get good views but few subscribers, and we found no film of the 1970s uniforms.
 - **Spare bases that don't fit into Video 14.** If Video 14 works, there is a second list: the bases of our viewers.
 
