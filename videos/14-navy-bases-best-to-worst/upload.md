@@ -18,7 +18,7 @@ Why: every sailor asked for Hawaii. One look at the two halves tells the joke, a
 ## Description (paste as is)
 
 ```
-One year on dry land. No ship. No Vietnam. Would you take it? In the 1960s thousands of sailors got orders to a base instead of a ship. Some got palm trees. One got an island with a forest of sixteen trees. Here are ten of those bases, ranked from best to worst, shown with the Navy's own film.
+One year on dry land. No ship. No Vietnam. Would you take it? In the 1960s thousands of sailors got orders to a base instead of a ship. Some got palm trees. One got an island with a forest of sixteen trees. Here are ten of those bases, ranked from best to worst, shown with real film from the U.S. National Archives.
 
 What was your first base, or your dad's? And what did the first card home say? Tell us below.
 
@@ -67,7 +67,7 @@ Sources
 • The birds of Midway: The Condor, 1958. Wisdom: U.S. Fish and Wildlife Service
 • Nixon on Midway: https://www.nixonlibrary.gov/research/almanac/june-8-1969
 • "Relative undesirability": Navy manual, MILPERSMAN 1306-102
-• The man in the barber chair and the base in Asmara: two of our viewers, in the comments
+• The old chief and his son in Key West, and the base in Asmara: two of our viewers, in the comments
 
 How this video was made
 Script researched and written by Steel and Strategy. Narration is a synthetic voice. The film is shown without its sound; the sound effects and the short old tunes were made for this video. The postcards, the table, the mailbox, the map and the little forest are our own drawings. All film and photos are real U.S. government pictures, also on the thumbnail (Waikiki 1966, Adak 1943).
