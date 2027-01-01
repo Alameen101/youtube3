@@ -16,6 +16,16 @@ You called it, she's our number one. On paper her mission was "minimal risk", so
 - "They have suffered enough", no action against anybody: [The Press, 8 May 1969](https://paperspast.natlib.govt.nz/newspapers/CHP19690508.2.124), [NBC News, 2004](https://www.nbcnews.com/id/wbna4099949). He made no judgment about guilt, so the reply doesn't say that he agreed with anybody.
 - This viewer served in the time of Admiral Zumwalt, in Key West. The years are still open for the roll call.
 
+## 1 January 2027, 07:32 UTC
+
+**2. The sailor of the oiler Wichita (AOR-1) and the ammunition ship Kiska (AE-35), who says the oiler was not a bad ship at all: plenty of shore time** (the end of the comment was cut off)
+
+```
+You're right, and the Navy's own history backs you up: on her first Vietnam cruise the Wichita went out to the line five times, came back to Subic Bay every time, and got two liberty calls in Hong Kong on top. The oiler got the best mark of our seven, a 3.4, but maybe that was still too low. Add the Kiska, and you served on two of our seven! Where did you get most of your shore time?
+```
+
+Source: [USS Wichita (AOR-1)](https://en.wikipedia.org/wiki/USS_Wichita_(AOR-1)), text taken from the Navy's Dictionary of American Naval Fighting Ships. In the video: the oiler is number seven (3.4), the ammunition ship number four (2.3).
+
 ## For the top of the comments under Video 10 (new comment, then pin it)
 
 ```

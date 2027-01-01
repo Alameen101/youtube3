@@ -2,7 +2,7 @@
 
 Video 13 promises: "Write yours in the comments. If we reach a thousand subscribers this January, we read them out loud." This is the list. **After every round of comments: add each new ship and the years.** No names of viewers in here, because everybody can read this project.
 
-Made again on 1 January 2027 from all comment screenshots since 24 December: 36 ships and cutters. "Wall" = her name is on the wall of names in Video 13 (0:38 to 0:41).
+Made again on 1 January 2027 from all comment screenshots since 24 December: 38 ships and cutters (the last two added at 07:32 UTC). "Wall" = her name is on the wall of names in Video 13 (0:38 to 0:41).
 
 | Ship | Years the viewer wrote | Who, in a few words | Under video | Wall |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ Made again on 1 January 2027 from all comment screenshots since 24 December: 36 
 | USS Independence | World War II | the viewer's father, boilers | 10 | yes |
 | USS John F. Kennedy (CV-67) | 1976 | a second viewer was there with VF-32 | 11, 10 | yes |
 | USS John R. Craig (DD-885) | 1967 to 1968 | San Diego | 8 | yes |
+| USS Kiska (AE-35) | not said | the second ship of the sailor from the Wichita | 13 | no |
 | USS Leary (DD-879) | not said | boilerman, first class | 8 | yes |
 | USS Lexington (CVA-16) | about 1961 to 1964 | signal bridge | 11 | yes |
 | USS Long Beach (CGN-9) | not said | E3 Division | 11 | yes |
@@ -42,6 +43,7 @@ Made again on 1 January 2027 from all comment screenshots since 24 December: 36 
 | USS Saipan | not said | a Marine of HMM-162 | 12 | **no** |
 | USS Shangri-La | 1966 to 1970 | aviation electrician's mate, VA-83 | 11 | **no** |
 | USS Tutuila (ARG-4) | 1967 and 1968 | the barber, Vietnam | 11 | **no** |
+| USS Wichita (AOR-1) | not said | an oiler, "plenty of shore-time" | 13 | no |
 
 **Names still open:** the replenishment ship that refueled the Kitty Hawk, 1970 to 1972 (Video 10, told in Video 13 at 2:06); seven of the nine ships of the senior chief (Video 11); three carriers and a tender of one viewer (Video 8); the World War II destroyers of a sailor of 1969 to 1973 (Video 8).
 **Not ships, but also named:** VP-17 in 1972 and VA-192 (Video 11), VF-32 and River Division 521, April 1969 to June 1970 (Video 10).
