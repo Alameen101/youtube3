@@ -10,7 +10,7 @@ Where the project stands: `PROGRESS.md`. The banner text, the playlists, the fir
   - The Whole Campaign
   - Flight Deck History
 
-## Channel description (YouTube Studio → Customization → Basic info → Description)
+## Channel description (YouTube Studio → Customization → Profile → Description)
 
 **New text, 31 December 2026.** The old one (still on the channel page on 29 December) said that our pictures are AI paintings and promised Cold War stories. That has been wrong since Video 6: every visitor who thinks about subscribing reads it.
 
@@ -24,9 +24,11 @@ The voice is made with AI. Our five oldest videos also show paintings made with 
 If you served, or if you love someone who did: tell us the ship or the base, and the years. We read every comment.
 
 We are an independent channel and not part of the U.S. Navy or any other service.
+
+My Navy Years, our fill-in memory book for Navy veterans and their families (PDF, $12): https://whop.com/steel-and-strategy/my-navy-years-pdf
 ```
 
-742 characters, YouTube's limit is 1,000.
+885 characters, YouTube's limit is 1,000. The last line (our book) was added on 1 January 2027: one line, at the very end, so that a visitor sees a history channel first.
 
 ## Channel keywords (Settings → Channel → Basic info → Keywords)
 
@@ -75,7 +77,7 @@ YouTube's limit is 500 characters, counted after it puts quotation marks around 
 ## Contact and links
 
 - **Business email (Basic info → Contact info):** use a separate email made for the channel, not your personal one.
-- **Links:** none needed at launch.
+- **Links (Customization → Profile → Links → Add link), since 1 January 2027:** title `My Navy Years (memory book)`, URL `https://whop.com/steel-and-strategy/my-navy-years-pdf`. The first link shows right on the channel page.
 
 ## First video
 
