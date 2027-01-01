@@ -65,13 +65,14 @@ def text(txt, name, size, col=(20, 22, 28), sp=0.0, pad=6):
         m = np.asarray(m); _im[k] = (np.dstack([np.full_like(m, c) for c in col] + [m]), pad + a)
     return _im[k]
 class Pen:
-    """handwriting on a card: lines = [(x, y of the base line, size, [(word, start, end), ...]), ...]; a word appears from left to right while the voice says it"""
-    def __init__(s, name, ink, lines, seed=1):
-        s.ink, s.w = ink, []; r = np.random.default_rng(seed)
+    """handwriting on a card: lines = [(x, y of the base line, size, [(word, start, end), ...]), ...]; a word appears from left to right while the voice says it.
+    bold = thicker line in pixels, halo = soft dark air around the words (for white ink on film)"""
+    def __init__(s, name, ink, lines, seed=1, bold=0, halo=0.0):
+        s.ink, s.w, s.halo = ink, [], halo; r = np.random.default_rng(seed)
         for x, y, size, ws in lines:
             F = font(name, size); sp = F.getlength(' ') * 1.05; asc, des = F.getmetrics()
             for w, a, b in ws:
-                l = F.getlength(w); p = int(size * .30); box = F.getbbox(w, anchor='ls'); m = Image.new('L', (int(box[2] - min(0, box[0])) + 2 * p, asc + des + 2 * p), 0); ImageDraw.Draw(m).text((p - min(0, box[0]), p + asc), w, font=F, fill=255, anchor='ls'); m = np.asarray(m).astype(np.float32); g = cv2.resize(r.random((m.shape[0] // 26 + 2, m.shape[1] // 40 + 2)).astype(np.float32), (m.shape[1], m.shape[0]), interpolation=cv2.INTER_CUBIC)
+                l = F.getlength(w); p = int(size * .30); box = F.getbbox(w, anchor='ls'); m = Image.new('L', (int(box[2] - min(0, box[0])) + 2 * p, asc + des + 2 * p), 0); ImageDraw.Draw(m).text((p - min(0, box[0]), p + asc), w, font=F, fill=255, anchor='ls'); m = np.asarray(m); m = (cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * bold + 1,) * 2)) if bold else m).astype(np.float32); g = cv2.resize(r.random((m.shape[0] // 26 + 2, m.shape[1] // 40 + 2)).astype(np.float32), (m.shape[1], m.shape[0]), interpolation=cv2.INTER_CUBIC)
                 s.w.append((int(x) - p + int(min(0, box[0])), int(y) - p - asc, (m * (.80 + .20 * g)).clip(0, 255), a, b)); x += l + sp
                 y += r.normal(0, size * .012)
     def draw(s, tex, t, scale=None):
@@ -81,7 +82,9 @@ class Pen:
             if k != 1: m = cv2.resize(m, None, fx=k, fy=k, interpolation=cv2.INTER_AREA); x, y = int(x * k), int(y * k)
             h, w = m.shape; u = clamp((t - a) / max(.05, b - a)); n = m if u >= 1 else m * np.clip((u * (w + 40) - np.arange(w, dtype=np.float32)) / 24, 0, 1)[None]; x0, y0, x1, y1 = max(0, x), max(0, y), min(ww, x + w), min(hh, y + h)
             if x1 <= x0 or y1 <= y0: continue
-            n = (n[y0 - y:y1 - y, x0 - x:x1 - x] / 255 * .94)[..., None]; q = tex[y0:y1, x0:x1]; tex[y0:y1, x0:x1] = (q * (1 - n) + np.float32(s.ink) * n).astype(np.uint8)
+            q = tex[y0:y1, x0:x1].astype(np.float32); a_ = np.float32(n)[y0 - y:y1 - y, x0 - x:x1 - x]
+            if s.halo: z = h * .055; q *= (1 - s.halo * np.minimum(1, cv2.GaussianBlur(np.float32(n), (0, 0), z)[y0 - y:y1 - y, x0 - x:x1 - x] / 255 * 2.4))[..., None]
+            n = (a_ / 255 * .94)[..., None]; tex[y0:y1, x0:x1] = (q * (1 - n) + np.float32(s.ink) * n).astype(np.uint8)
         return tex
 # ---------- the strip with place and year ----------
 def strip(lines, col=(176, 58, 46)):
@@ -97,10 +100,10 @@ def strip(lines, col=(176, 58, 46)):
         x0 = w - b - 4 * Q; d.rectangle([x0, 12 * Q, w - 13 * Q, h - 12 * Q], fill=col); d.rectangle([x0 + 4 * Q, 16 * Q, w - 17 * Q, h - 16 * Q], outline=(250, 244, 230), width=Q); x = (x0 + w - 13 * Q) / 2 - lw(year) / 2 + sp / 2
         for ch in year: d.text((x, y), ch, font=F, fill=(253, 248, 236), anchor='ls'); x += F.getlength(ch) + sp
     p = np.asarray(c).astype(np.float32); g = cv2.resize(rg.normal(0, 1, (h // 3, w // 3)).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC) * 2.6; p = np.clip(p + g[..., None], 0, 255); out = np.dstack([p.astype(np.uint8), np.asarray(m)]); _im[k] = cv2.resize(out, (w // Q, h // Q), interpolation=cv2.INTER_AREA); return _im[k]
-def label(img, t, t0, t1, lines=(), x=58, y=960, right=False, col=(176, 58, 46), deg=-1.4):
+def label(img, t, t0, t1, lines=(), x=58, y=960, right=False, col=(176, 58, 46), deg=-1.4, size=1.0):
     """pressed on like a stamp: it comes down a little too big and sits at once"""
     u = (t - t0 - .12) / .13
     if u <= 0: return img
-    im = strip(lines, col); k = 1 + .34 * (1 - ease_out(u)); op = clamp(u * 1.6)
+    im = strip(lines, col); im = cv2.resize(im, None, fx=size, fy=size, interpolation=cv2.INTER_AREA) if size < 1 else im; k = 1 + .34 * (1 - ease_out(u)); op = clamp(u * 1.6)
     if t1 - t0 > 1.4: op *= 1 - ease((t - t1 + .16) / .16)
     q = turned(im, k, deg); cx = (W - x - im.shape[1] / 2) if right else x + im.shape[1] / 2; return lay(img, q, cx - q.shape[1] / 2, y - q.shape[0] / 2, op, .55, (3, 6), 6)

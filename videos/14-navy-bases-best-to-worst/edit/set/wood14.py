@@ -16,7 +16,7 @@ def fir(name, h, seed, m, tr):
                         l = h * .052 * (1 - .45 * t[j]) * r.uniform(.7, 1.2); d = a + (side * r.uniform(.55, 1.05)); up = r.uniform(-.25, .35) if side else r.uniform(.5, 1.1); p = np.array([rr[j] * ca, rr[j] * sa, zz[j]]); e = p + l * np.array([math.cos(d) * math.cos(up), math.sin(d) * math.cos(up), math.sin(up)]); n = np.cross(e - p, (0, 0, 1)); n = n / (np.linalg.norm(n) + 1e-9) * h * .0046
                         V += [p - n, p + n, e + n * .25, e - n * .25]; C.append(r.uniform(0, 1) * .6 + .4 * t[j])
     V = np.array(V); me = bpy.data.meshes.new(name); me.from_pydata(V.tolist(), [], np.arange(len(V)).reshape(-1, 4).tolist()); me.materials.append(m); f = np.array(C)[:, None]; a, b = np.array((.022, .070, .030)), np.array((.110, .230, .075)); K4 = np.repeat((a * (1 - f) + b * f)[:, None], 4, 1); L = me.color_attributes.new('c', 'FLOAT_COLOR', 'POINT'); L.data.foreach_set('color', np.concatenate([K4, np.ones((len(f), 4, 1))], -1).astype(np.float32).ravel()); return me
-TREES = [(-3.35, 1.2, 1.25), (-2.45, 2.3, 1.55), (-1.60, .9, 1.10), (-1.05, 2.9, 1.70), (-.55, 1.7, 1.35), (.10, .7, .95), (.35, 2.6, 1.60), (1.00, 1.5, 1.30), (1.45, 3.1, 1.75), (1.95, .8, 1.05), (2.45, 2.2, 1.50), (3.05, 1.2, 1.20), (3.45, 3.0, 1.65), (4.10, 1.9, 1.35), (4.75, 2.8, 1.55), (-3.95, 2.9, 1.60)]
+TREES = [(-1.42, 2.0, 1.42), (2.75, 1.9, 1.30), (1.42, .95, 1.00), (-1.05, 2.9, 1.70), (-.55, 1.7, 1.35), (.10, .7, .95), (.35, 2.6, 1.60), (1.00, 1.5, 1.30), (1.45, 3.1, 1.75), (1.95, .8, 1.05), (2.45, 2.2, 1.50), (3.05, 1.2, 1.20), (3.45, 3.0, 1.65), (4.10, 1.9, 1.35), (4.75, 2.8, 1.55), (1.93, 2.4, 1.42)]
 BOARD = (-1.62, -1.55, .52, 1.56, .90, .13)            # middle, lower edge, width, height, turn
 def forest(j):
     day, flash = j['light'] == 'day', j['light'] == 'flash'; c = dict(az=-50, el=36, sun=2.3, col=(.96, .97, 1), zen=(.40, .44, .50), hor=(.66, .69, .72), sky=.95, g=((.055, .058, .020), (.260, .245, .090), .62), leaf=None, ground=(.10, .085, .05), field=(.30, .28, .12))
@@ -45,7 +45,7 @@ def shoebox(j):
         mesh('shelf', [(-.9, -.40, 0), (.9, -.40, 0), (.9, .42, 0), (-.9, .42, 0)], [(0, 1, 2, 3)], shelf); mesh('front', [(-.9, -.40, 0), (.9, -.40, 0), (.9, -.40, -.05), (-.9, -.40, -.05)], [(0, 1, 2, 3)], shelf); mesh('wall', [(-.9, .42, 0), (.9, .42, 0), (.9, .42, .9), (-.9, .42, .9)], [(0, 1, 2, 3)], wall)
         wool = [mat('wool%d' % k, c, .95, **{'Sheen Weight': .4}) for k, c in enumerate(((.045, .070, .15), (.50, .46, .36), (.24, .035, .035)))]      # folded blankets beside the box
         for k, (m, z0, z1, dx) in enumerate(((wool[0], 0, .062, 0), (wool[1], .062, .112, .010), (wool[2], .112, .168, -.006))): noisy(m, tuple(v * .75 for v in bsdf(m).inputs['Base Color'].default_value[:3]), tuple(bsdf(m).inputs['Base Color'].default_value[:3]), 190, 2, bump=.25); b = box(.30 + dx, .74 + dx, -.20 + dx, .24, z0 + .001, z1, m, .022); b.modifiers[0].segments = 6
-    board = T('board', 'card.jpg', (.5, .5), rough=.85, bump='card_b.jpg', strength=.25, dist=.0006) if os.path.exists(os.path.join(TEX, 'card.jpg')) else mat('board', (.42, .30, .18), .85); W2, D2, H2, t = .165, .095, .115, .0022; lidm = mat('lid', (.16, .24, .33), .6); noisy(lidm, (.14, .215, .30), (.18, .265, .36), 60, 5, bump=.08); inn = mat('inn', (.62, .56, .46), .9)
+    board = mat('board', (.44, .315, .19), .88); noisy(board, (.40, .285, .17), (.49, .355, .22), 34, 6, bump=.05); W2, D2, H2, t = .165, .095, .115, .0022; lidm = mat('lid', (.16, .24, .33), .6); noisy(lidm, (.14, .215, .30), (.18, .265, .36), 60, 5, bump=.08); inn = mat('inn', (.62, .56, .46), .9)
     e = bpy.data.objects.new('B', None); link(e)
     if part != 'lid':
         O = [box(-W2, W2, -D2, D2, 0, t, inn)] + [box(-W2, W2, s * D2 - t / 2, s * D2 + t / 2, 0, H2, board, .0006) for s in (-1, 1)] + [box(s * W2 - t / 2, s * W2 + t / 2, -D2, D2, 0, H2, board, .0006) for s in (-1, 1)]
@@ -56,6 +56,8 @@ def shoebox(j):
             for k, (n, px, py, a) in enumerate(names):
                 m = mat('c' + n, rough=.45, coat=.12); v = coords(m, (.140, .089)); LK(m, img(m, os.path.join(os.path.abspath(j['dir']), n + '_front.jpg'), vec=v).outputs[0], bsdf(m).inputs['Base Color']); O.append(put(box(-.070, .070, -.0445, .0445, 0, .0005, m), (px, py, .064 + k * .0062), (r.normal(0, .035), r.normal(0, .035), a)))
         for o in O: o.parent = e
+    if part != 'lid' and os.path.exists(os.path.join(os.path.abspath(j['dir']), 'tape_note.png')):      # a strip of tape on the front with a note in handwriting
+        m = mat('tapenote', rough=.6); v = coords(m, (.226, .040), (0, 0), axes='xz'); LK(m, img(m, os.path.join(os.path.abspath(j['dir']), 'tape_note.png'), vec=v).outputs[0], bsdf(m).inputs['Base Color']); o = put(box(-.113, .113, -.0003, .0003, -.020, .020, m), (-.012, -D2 - t / 2 - .0005, .046), (0, .022, 0)); o.parent = e
     if part in ('closed', 'lid'):
         g = .0030; L = [box(-W2 - g, W2 + g, -D2 - g, D2 + g, H2 + .001, H2 + .0032, lidm, .0008)] + [box(-W2 - g, W2 + g, s * (D2 + g) - t / 2, s * (D2 + g) + t / 2, H2 - .034, H2 + .0032, lidm, .0006) for s in (-1, 1)] + [box(s * (W2 + g) - t / 2, s * (W2 + g) + t / 2, -D2 - g, D2 + g, H2 - .034, H2 + .0032, lidm, .0006) for s in (-1, 1)]
         for o in L: o.parent = e

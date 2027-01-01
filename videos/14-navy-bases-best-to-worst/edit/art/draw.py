@@ -147,14 +147,57 @@ def patch():
     b = f'<rect x="18" y="24" width="400" height="326" rx="10" fill="#000" opacity=".35" filter="url(#soft)"/><rect x="10" y="10" width="404" height="330" rx="9" fill="{grad([(0, "#b9c4ca"), (.5, "#87949c"), (1, "#a7b3b9")], x2=1)}"/><rect x="16" y="16" width="392" height="318" rx="7" fill="none" stroke="#dfe7ea" stroke-width="3" opacity=".7"/>'; return b + ''.join(el(x + 2, y + 3, 10, 10, '#4a555b') + el(x, y, 9.5, 9.5, '#c9d3d8') + el(x - 3, y - 3, 3.5, 3.5, '#ffffff') for k in range(6) for x, y in ((40 + 69 * k, 38), (40 + 69 * k, 312))) + ''.join(el(x + 2, y + 3, 10, 10, '#4a555b') + el(x, y, 9.5, 9.5, '#c9d3d8') + el(x - 3, y - 3, 3.5, 3.5, '#ffffff') for k in range(1, 4) for x, y in ((40, 38 + 68 * k), (385, 38 + 68 * k)))
 @pic(1100, 420)
 def rts(): c = '#b81f26'; return f'<g filter="url(#ink)"><rect x="22" y="22" width="1056" height="376" rx="18" fill="none" stroke="{c}" stroke-width="20"/><rect x="50" y="50" width="1000" height="320" rx="8" fill="none" stroke="{c}" stroke-width="7"/>' + txt(550, 196, 'RETURN TO', 'league-gothic', 158, c, sp=14) + txt(550, 342, 'SENDER', 'league-gothic', 158, c, sp=42) + '</g>'
+# ---------- rubber stamps that fall on the first card ----------
+def _rubber(w, h, c, rows): return f'<rect x="14" y="14" width="{w - 28}" height="{h - 28}" rx="20" fill="#fbf6e6" fill-opacity=".86"/><g filter="url(#ink)"><rect x="20" y="20" width="{w - 40}" height="{h - 40}" rx="16" fill="none" stroke="{c}" stroke-width="18"/><rect x="46" y="46" width="{w - 92}" height="{h - 92}" rx="6" fill="none" stroke="{c}" stroke-width="6"/>' + ''.join(txt(w / 2, y, q, 'league-gothic', z, c, sp=sp) for q, y, z, sp in rows) + '</g>'
+@pic(1040, 470)
+def st_year(): return _rubber(1040, 470, '#173a92', [('1 YEAR', 236, 200, 20), ('ON DRY LAND', 400, 158, 14)])
+@pic(1000, 330)
+def st_noship(): return _rubber(1000, 330, '#c4161f', [('NO SHIP', 256, 232, 26)])
+@pic(1300, 330)
+def st_novn(): return _rubber(1300, 330, '#c4161f', [('NO VIETNAM', 256, 232, 22)])
+# ---------- more cards to write on ----------
+def _back(c, title, right=True): return paper(1760, 1120, '#f6efdc') + txt(880, 116, title, 'playfair-display', 74, c, sp=18) + (line([(1168, 176), (1168, 1000)], c, 4) if right else '')
+def _field(c, rows): return f'<rect x="1462" y="58" width="226" height="278" fill="none" stroke="{c}" stroke-width="5" stroke-dasharray="14 10"/>' + ''.join(txt(1575, 150 + 52 * k, s, 'josefin-sans', 39, c, sp=2) for k, s in enumerate(rows))
+def _to(c): return txt(1220, 522, 'TO', 'josefin-sans', 42, c, 'start', 4) + ''.join(line([(1220, 560 + 112 * k), (1690, 560 + 112 * k)], c, 4) for k in range(4))
+@pic(1760, 1120)
+def ask2():
+    c, r = '#7a3b22', '#23566e'; sq = lambda x, q: f'<rect x="{x}" y="318" width="92" height="92" fill="#fffaf0" stroke="{c}" stroke-width="7"/>' + txt(x + 122, 392, q, 'josefin-sans', 76, c, 'start', 5)
+    return _back(c, 'WITNESS CARD') + txt(74, 262, 'DID YOU SEE THE SIGN?', 'josefin-sans', 50, r, 'start', 5) + sq(78, 'YES') + sq(560, 'NO') + txt(74, 622, 'ON WHICH STREET?', 'josefin-sans', 50, r, 'start', 5) + line([(70, 790), (1110, 790)], c, 5) + line([(70, 950), (1110, 950)], c, 5) + _field(c, ('NO', 'STAMP', 'NEEDED')) + _to(c)
+@pic(1760, 1120)
+def quote():
+    c = '#2f5d4a'; C.G.append('<path id="qa" d="M1242 268 A 116 116 0 0 1 1474 268"/>'); k = '#2b3440'
+    st = f'<g transform="rotate(3 1575 200)"><rect x="1458" y="56" width="236" height="288" fill="#fffdf5"/>' + ''.join(el(1458 + 23.6 * j, y, 8, 8, '#efe6d0') for j in range(11) for y in (56, 344)) + ''.join(el(x, 56 + 24 * j, 8, 8, '#efe6d0') for j in range(13) for x in (1458, 1694)) + rect(1476, 74, 200, 252, '#c8692c') + el(1576, 168, 54, 54, '#f6d27a') + poly([(1476, 326), (1476, 250), (1540, 210), (1590, 246), (1640, 206), (1676, 236), (1676, 326)], '#7c3d1c') + txt(1576, 312, 'AIR MAIL', 'josefin-sans', 30, '#fff6df', sp=3) + '</g>'
+    mark = f'<g filter="url(#ink)" opacity=".85" transform="rotate(-9 1358 268)"><circle cx="1358" cy="268" r="150" fill="none" stroke="{k}" stroke-width="7"/><circle cx="1358" cy="268" r="98" fill="none" stroke="{k}" stroke-width="4"/><text font-family="josefin-sans" font-size="33" letter-spacing="5" fill="{k}"><textPath href="#qa" startOffset="50%" text-anchor="middle">ASMARA</textPath></text>' + txt(1358, 284, '1966', 'josefin-sans', 60, k, sp=2) + '</g>'
+    return _back(c, 'POST CARD') + _to(c) + txt(1338, 548, 'Steel', 'zeyada', 104, '#1c244e', 'start') + txt(1262, 660, 'and Strategy', 'zeyada', 96, '#1c244e', 'start') + st + mark
+@pic(1760, 1120)
+def plain_back():
+    c = '#3b4650'; return paper(1760, 1120, '#efe6cf') + txt(880, 150, 'OFFICIAL BUSINESS', 'league-gothic', 104, c, sp=16) + line([(110, 196), (1650, 196)], c, 6) + line([(110, 210), (1650, 210)], c, 2) + txt(880, 520, 'YOUR NEXT ORDERS', 'special-elite', 148, '#1f2226', sp=2) + txt(880, 760, 'turn over', 'special-elite', 92, '#a02a24', sp=4) + line([(620, 850), (1120, 850), (1060, 812)], '#a02a24', 8) + line([(1120, 850), (1060, 888)], '#a02a24', 8)
+@pic(600, 600)
+def kwmark():
+    c = '#22314f'; C.G.append('<path id="ka" d="M88 300 A 212 212 0 0 1 512 300"/><path id="kb" d="M46 300 A 254 254 0 0 0 554 300"/>'); leaf = ''.join(f'<path d="M300 268 q {dx * .5:.0f} {-46 + abs(dx) * .12:.0f} {dx} {dy} q {-dx * .42:.0f} {-22:.0f} {-dx} {-dy}Z" fill="{c}"/>' for dx, dy in ((-112, 26), (112, 26), (-96, -30), (96, -30), (-44, 66), (48, 64), (-30, -62), (34, -60)))
+    return f'<g filter="url(#ink)"><circle cx="300" cy="300" r="282" fill="none" stroke="{c}" stroke-width="15"/><circle cx="300" cy="300" r="176" fill="none" stroke="{c}" stroke-width="8"/><text font-family="josefin-sans" font-size="76" letter-spacing="10" fill="{c}"><textPath href="#ka" startOffset="50%" text-anchor="middle">KEY WEST</textPath></text><text font-family="josefin-sans" font-size="60" letter-spacing="10" fill="{c}"><textPath href="#kb" startOffset="50%" text-anchor="middle">FLORIDA</textPath></text>{leaf}<path d="M292 262 Q 316 350 286 430 L 312 430 Q 332 350 308 262Z" fill="{c}"/><path d="M196 434 q 52 -30 104 -4 q 52 -26 104 4" fill="none" stroke="{c}" stroke-width="12"/></g>'
 # ---------- the end card ----------
-@pic(1920, 1080)
-def end():
+def _end(part):
     c = '#23566e'; r = '#b0402e'; b = paper(1920, 1080, '#f4ecd8') + f'<rect x="26" y="26" width="1868" height="1028" fill="none" stroke="{c}" stroke-width="5"/><rect x="40" y="40" width="1840" height="1000" fill="none" stroke="{r}" stroke-width="3"/>'
     x0, y0, x1, y1 = 905, 118, 1799, 621; m = 34; n1, n2 = 24, 14; dx, dy = (x1 - x0 + 2 * m) / n1, (y1 - y0 + 2 * m) / n2; b += f'<rect x="{x0 - m + 8}" y="{y0 - m + 12}" width="{x1 - x0 + 2 * m}" height="{y1 - y0 + 2 * m}" fill="#000" opacity=".30" filter="url(#soft)"/><rect x="{x0 - m}" y="{y0 - m}" width="{x1 - x0 + 2 * m}" height="{y1 - y0 + 2 * m}" fill="#fffdf5"/>' + ''.join(el(x0 - m + dx * k, y, 11, 11, '#e9dfc8') for k in range(n1 + 1) for y in (y0 - m, y1 + m)) + ''.join(el(x, y0 - m + dy * k, 11, 11, '#e9dfc8') for k in range(n2 + 1) for x in (x0 - m, x1 + m)) + rect(x0, y0, x1 - x0, y1 - y0, '#16303e')
-    cx, cy = 481, 702; C.G.append(f'<path id="ta" d="M{cx - 206} {cy} A 206 206 0 0 1 {cx + 206} {cy}"/><path id="tb" d="M{cx - 244} {cy} A 244 244 0 0 0 {cx + 244} {cy}"/>'); ink = '#2b3440'; w = ''.join(f'<path d="M{cx + 276} {cy - 92 + 46 * k} q 58 -34 116 0 t 116 0 t 116 0 t 116 0" fill="none" stroke="{ink}" stroke-width="9"/>' for k in range(5))
-    b += f'<g filter="url(#ink)" opacity=".88"><circle cx="{cx}" cy="{cy}" r="268" fill="none" stroke="{ink}" stroke-width="10"/><circle cx="{cx}" cy="{cy}" r="186" fill="none" stroke="{ink}" stroke-width="6"/><text font-family="josefin-sans" font-size="58" letter-spacing="10" fill="{ink}"><textPath href="#ta" startOffset="50%" text-anchor="middle">WRITE HOME</textPath></text><text font-family="josefin-sans" font-size="58" letter-spacing="10" fill="{ink}"><textPath href="#tb" startOffset="50%" text-anchor="middle">SUBSCRIBE</textPath></text>{w}</g>' + el(cx, cy, 158, 158, '#fffdf5') + txt(118, 232, 'Different orders?', 'reenie-beanie', 116, '#24406e', 'start', rot=-3) + txt(140, 348, 'We have those, too.', 'reenie-beanie', 98, '#24406e', 'start', rot=-3) + line([(600, 420), (700, 440), (790, 410), (850, 352)], '#24406e', 8) + line([(806, 352), (854, 348), (860, 398)], '#24406e', 8)
-    return b
+    if part == 'paper': return b + el(481, 702, 158, 158, '#fffdf5')
+    cx, cy = 481, 702; ink = '#2b3440'
+    if part == 'mark':
+        C.G.append(f'<path id="ta" d="M{cx - 206} {cy} A 206 206 0 0 1 {cx + 206} {cy}"/><path id="tb" d="M{cx - 244} {cy} A 244 244 0 0 0 {cx + 244} {cy}"/>'); w = ''.join(f'<path d="M{cx + 276} {cy - 92 + 46 * k} q 58 -34 116 0 t 116 0 t 116 0 t 116 0" fill="none" stroke="{ink}" stroke-width="9"/>' for k in range(5))
+        return f'<g filter="url(#ink)" opacity=".88"><circle cx="{cx}" cy="{cy}" r="268" fill="none" stroke="{ink}" stroke-width="10"/><circle cx="{cx}" cy="{cy}" r="186" fill="none" stroke="{ink}" stroke-width="6"/><text font-family="josefin-sans" font-size="58" letter-spacing="10" fill="{ink}"><textPath href="#ta" startOffset="50%" text-anchor="middle">WRITE HOME</textPath></text><text font-family="josefin-sans" font-size="58" letter-spacing="10" fill="{ink}"><textPath href="#tb" startOffset="50%" text-anchor="middle">SUBSCRIBE</textPath></text>{w}</g>'
+    if part == 'hand1': return txt(118, 232, 'Different orders?', 'reenie-beanie', 116, '#24406e', 'start', rot=-3)
+    if part == 'hand2': return txt(140, 348, 'We have those, too.', 'reenie-beanie', 98, '#24406e', 'start', rot=-3)
+    return '<path d="M596 418 C 690 462 800 440 850 352 M 804 356 L 853 347 L 861 398" fill="none" stroke="#24406e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
+@pic(1920, 1080)
+def end(): return _end('paper')
+@pic(1920, 1080)
+def end_mark(): return _end('mark')
+@pic(1920, 1080)
+def end_hand1(): return _end('hand1')
+@pic(1920, 1080)
+def end_hand2(): return _end('hand2')
+@pic(1920, 1080)
+def end_arrow(): return _end('arrow')
 @pic(330, 220)
 def bird_u(): return '<g transform="translate(165 126)">' + _bird(-46) + '</g>'
 @pic(330, 220)

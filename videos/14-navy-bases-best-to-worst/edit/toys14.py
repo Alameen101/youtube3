@@ -51,11 +51,11 @@ def wave(flag, w, h, t, amp=.10, sp=7.5):
     """a flag in the wind: the cloth bends, folds are darker"""
     k = ('fl', flag, w, h)
     if k not in L._im: L._im[k] = cv2.resize(rgb(flag), (w, h), interpolation=cv2.INTER_AREA)
-    p = int(h * .22); gx, gy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h + 2 * p, dtype=np.float32)); q = gx / w; ph = 2 * np.pi * (1.35 * q) - t * sp; d = amp * h * q ** .8 * np.sin(ph) + .03 * h * q * np.sin(2.3 * ph + 1); mx = gx * (1 + .035 * np.abs(np.sin(t * 1.7))) + .010 * w * np.sin(ph * 1.4 + gy / h); my = gy - p - d; c = cv2.remap(L._im[k], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT); al = np.clip(np.minimum(my + 1, h - my), 0, 1) * np.clip(w - mx, 0, 1); sh = 1 - .24 * np.cos(ph + .5) * q ** .5 - .05; return np.dstack([np.clip(c * sh[..., None], 0, 255).astype(np.uint8), (al * 255).astype(np.uint8)]), p
+    p = int(h * .22); gx, gy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h + 2 * p, dtype=np.float32)); q = gx / w; ph = 2 * np.pi * (1.35 * q) - t * sp; d = amp * h * q ** .8 * np.sin(ph) + .03 * h * q * np.sin(2.3 * ph + 1); mx = gx * (1 + .035 * np.abs(np.sin(t * 1.7))) + .010 * w * np.sin(ph * 1.4 + gy / h); my = gy - p - d; mx, my = mx.astype(np.float32), my.astype(np.float32); c = cv2.remap(L._im[k], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT); al = np.clip(np.minimum(my + 1, h - my), 0, 1) * np.clip(w - mx, 0, 1); sh = 1 - .24 * np.cos(ph + .5) * q ** .5 - .05; return np.dstack([np.clip(c * sh[..., None], 0, 255).astype(np.uint8), (al * 255).astype(np.uint8)]), p
 class Poles(Toy):
     """two poles. sh: cam, up = (from, to) the second flag goes up"""
     def frame(s, k, t, u):
-        sh = s.sh; i = rgb('draw/poles.png').copy(); f, p = wave('draw/flag_es.png', 330, 220, t); i = onto(i, f, 571 + 165, 118 + 110); a, b = sh.get('up', (1e9, 1e9)); v = clamp((t - a) / (b - a))
+        sh = s.sh; i = rgb('draw/poles.png').copy(); f, p = wave('draw/flag_es.png', 330, 220, t); i = onto(i, f, 571 + 165, 118 + 110); a, b = sh.get('up') or (1e9, 2e9); v = clamp((t - a) / (b - a))
         if v > 0: f, p = wave('draw/flag_us.png', 400, 211, t + 1.3, .10 + .05 * (1 - v)); i = onto(i, f, 1241 + 200, lerp(690, 118, ease(v)) + 105)
         return look_at(i, *track(sh['cam'], t))
 # ---------- the map ----------
@@ -78,6 +78,7 @@ class Map(Toy):
         if t < sh.get('ring', 1e9) + 4: r = 70 + 16 * math.sin(t * 3); cv2.ellipse(i, ((float(x), float(y)), (2 * r, 1.5 * r), 0), (250, 246, 230), 5, cv2.LINE_AA)
         draw = []
         for j, (e, lag, bow, lost, ph) in enumerate(s.b):
+            if sh.get('one') and j != 2: continue                 # only the one bird that came back again
             v = ease(clamp((t - a) / (b - a) * 1.25 - lag)); back = 0 if lost else ease(clamp((t - c) / (d - c) * 1.3 - lag * 1.15)); q = v * (1 - back)
             if q <= .002 and t < a: continue
             m = e - MID; nrm = np.array((-m[1], m[0])) / (np.hypot(*m) + 1e-6); f = lambda g: MID + m * g + nrm * bow * math.sin(math.pi * g); p = f(q); p2 = f(min(1, q + .02)) if back == 0 else f(max(0, q - .02)); fl = np.sin(t * 9 + ph); draw.append((p[1], p, (p2 - p)[0] < 0, fl, q, lost, back))
@@ -140,6 +141,12 @@ class Book(Toy):
         return s.last.copy()
     def close(s): s.p.stdout.close(); s.p.kill(); s.p.wait()
 class End(Toy):
-    """the back of a card: a big stamp for the next video, a postmark around the subscribe circle"""
+    """the back of a card: a big stamp for the next video, a postmark around the subscribe circle. sh: mark = the postmark falls, hand1, hand2, arrow = (from, to) somebody writes"""
     def frame(s, k, t, u):
-        i = rgb('draw/end.png').copy(); z = 1 + .0005 * (t - s.sh['t0']); return i
+        sh = s.sh; i = rgb('draw/end.png').copy(); on = sh.get('mark', 0); q = (t - on + .10) / .10
+        if q > 0:
+            m = L.load('draw/end_mark.png'); w = 1 + .5 * (1 - ease_out(q)); a = m if w < 1.001 else cv2.warpAffine(m, np.float32([[w, 0, 481 * (1 - w)], [0, w, 702 * (1 - w)]]), (W, H)); i = L.mix(i, np.ascontiguousarray(a[..., :3]), cv2.convertScaleAbs(np.ascontiguousarray(a[..., 3]), alpha=clamp(q)))
+        for f, x0, x1 in (('hand1', 110, 800), ('hand2', 130, 800), ('arrow', 590, 870)):
+            a, b = sh.get(f, (0, .1)); v = clamp((t - a) / (b - a))
+            if v > 0: p = L.load(f'draw/end_{f}.png'); m = (p[..., 3] * np.clip((x0 + (x1 - x0 + 40) * v - np.arange(W, dtype=np.float32)) / 30, 0, 1)[None]).astype(np.uint8); i = L.mix(i, np.ascontiguousarray(p[..., :3]), m)
+        return i

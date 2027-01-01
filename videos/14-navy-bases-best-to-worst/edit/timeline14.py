@@ -75,9 +75,10 @@ def m(x):
 def rd(v): return [[round(x, 3) if isinstance(x, float) else x for x in q] for q in v]
 def add(t0, kind, lead=LEAD, **kw):
     sh = dict(t0=round(max(0.0, t0 - (lead if SHOTS else 0)), 3), kind=kind, **{k: v for k, v in kw.items() if v is not None}); SHOTS.append(sh); return sh
+GRADE = {'SU': dict(own=True, sat=.8)}          # this reel looks natural only when every scene gets its own levels
 def clip(reel, tin, z=(1.03, 1.09), x=.5, y=.40, speed=1.0, win=None, **kw):
     """a piece of archive film: z, x, y = zoom and place of the 16:9 piece in the 4:3 picture, one number or (from, to)"""
-    return dict(reel=reel, tin=m(tin), speed=speed, win=[m(q) for q in win] if win else None, z=z, x=x, y=y, **{k: v for k, v in kw.items() if v is not None})
+    kw = {**GRADE.get(reel, {}), **kw}; return dict(reel=reel, tin=m(tin), speed=speed, win=[m(q) for q in win] if win else None, z=z, x=x, y=y, **{k: v for k, v in kw.items() if v is not None})
 def film(t0, reel, tin, z=(1.03, 1.09), x=.5, y=.40, speed=1.0, win=None, tag=True, lead=LEAD, right=False, ly=None, reuse=False, fog=None, rain=None, white=None, pen=None, blur=None, late=None, **kw):
     """archive film in the whole picture; kw: floor, lift, soft, gain, own, sat, dim, turn (film14.py)"""
     return add(t0, 'film', lead, q=clip(reel, tin, z, x, y, speed, win, **kw), tag=tag, right=right or None, ly=ly, late=late, reuse=reuse or None, fog=fog and rd(fog), rain=rain and rd(rain), white=white, pen=pen, blur=blur)
@@ -87,9 +88,9 @@ def says(phrase, nth=1, s=None, early=.05):
     txt = re.findall(r'[^\s]+', phrase); n = [len(toks(w)) for w in txt]; out = []; k = 0
     for w, q in zip(txt, n): a = c(phrase, nth, w=k, s=s); b = c(phrase, nth, w=k + q - 1, s=s, end=True); out.append((w, round(a - early, 3), round(max(b, a + .12), 3))); k += q
     return out
-def pen(font, ink, rows, seed=1):
+def pen(font, ink, rows, seed=1, **kw):
     """rows = [(x, y, size, [(word, start, end)])]"""
-    return dict(name=font, ink=ink, lines=[[x, y, size, [list(w) for w in ws]] for x, y, size, ws in rows], seed=seed)
+    return dict(name=font, ink=ink, lines=[[x, y, size, [list(w) for w in ws]] for x, y, size, ws in rows], seed=seed, **kw)
 exec(open(os.path.join(HERE, 'shots14.py')).read()) if os.path.exists(os.path.join(HERE, 'shots14.py')) else None        # build(): the shot list itself
 
 def window(q):

@@ -93,7 +93,7 @@ def enter(style, t, t0, x, y, rot):
     raise SystemExit('style ' + style)
 # ---------- the front of a card ----------
 BOX = dict(HAWAII=(190, 372, 1600, 830), ROTA=(330, 372, 1420, 850), NAPLES=(150, 380, 1610, 800), KEYWEST=(170, 396, 1600, 800), NORFOLK=(120, 408, 1640, 780), SUBIC=(150, 400, 1610, 800), CHINALAKE=(300, 330, 1500, 860), DRYLAKE=(300, 330, 1500, 860), MIDWAY=(210, 372, 1570, 770), VIETNAM=(200, 352, 1560, 840))
-def seal_at(name): return {'KEYWEST': (1490, 150), 'NORFOLK': (1570, 190), 'MIDWAY': (1585, 905), 'CHINALAKE': (1585, 920), 'DRYLAKE': (1585, 920), 'ROTA': (1585, 190), 'NAPLES': (1600, 190), 'SUBIC': (1580, 190), 'ARGENTIA': (1560, 210), 'ADAK': (1575, 200)}.get(name, (1590, 190))
+def seal_at(name): return {'KEYWEST': (1592, 178), 'NORFOLK': (1570, 190), 'MIDWAY': (1585, 905), 'CHINALAKE': (1585, 920), 'DRYLAKE': (1585, 920), 'ROTA': (1585, 190), 'NAPLES': (1600, 190), 'SUBIC': (1580, 190), 'ARGENTIA': (1560, 210), 'ADAK': (1575, 200)}.get(name, (1590, 190))
 class Front:
     """one card: painted background, film in the letters, everything that lies on top"""
     def __init__(s, name):
