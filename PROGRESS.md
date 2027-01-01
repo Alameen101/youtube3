@@ -1,30 +1,30 @@
-# Where we are (31 December 2026, evening)
+# Where we are (1 January 2027, early morning)
 
 **Read this page first.** It says what is done, what comes next and which rules hold now. Everything older that says something else is out of date: `CHANNEL_BRIEF.md`, `channel/CHANNEL_SETUP.md` and the first reports describe the plan of early December (Cold War stories of 20 minutes with AI pictures). We don't do that any more.
 
 ## In short
 
-[Steel and Strategy](https://www.youtube.com/@TheSteelAndStrategy) shows how men lived and served in the 1960s Navy and Marine Corps, with real film from the U.S. National Archives. Thirteen videos are out. Two videos carry the channel: Video 10 and Video 11. The memory book "My Navy Years" is finished and goes into the store next.
+[Steel and Strategy](https://www.youtube.com/@TheSteelAndStrategy) shows how men lived and served in the 1960s Navy and Marine Corps, with real film from the U.S. National Archives. Thirteen videos are out. Two videos carry the channel: Video 10 and Video 11. The memory book "My Navy Years" is on sale since 1 January 2027.
 
 ## The numbers
 
-226 subscribers on 31 December. The goal is 1,000.
+242 subscribers on 1 January 2027, 02:46 UTC (226 the evening before). The goal is 1,000.
 
-| # | Title | Out since (UTC) | Length | Views on 31 December |
+| # | Title | Out since (UTC) | Length | Views on 1 January, 02:19 UTC |
 |---|---|---|---|---|
-| 1 | [The Cold War Ended Without a Single Battle. Here's How](https://youtu.be/VVeMnqdgQUg) | 6 Dec | 18:15 | 160 |
+| 1 | [The Cold War Ended Without a Single Battle. Here's How](https://youtu.be/VVeMnqdgQUg) | 6 Dec | 18:15 | 161 |
 | 2 | [Inside the SR-71 Blackbird: The Jet Built to Outrun Missiles](https://youtu.be/5xj9ngxY9xo) | 8 Dec | 10:13 | 118 |
 | 3 | [Cuban Missile Crisis: What Was Waiting If Kennedy Had Invaded](https://youtu.be/1JQPdkJsqYs) | 10 Dec | 18:36 | 18 |
 | 4 | [The Soviet Plan to Hide Nuclear Missiles Under the Arctic Ice](https://youtu.be/lwoW_ABSsaE) | 12 Dec | 11:37 | 250 |
 | 5 | [NORAD's Santa Tracker: The Cold War Story Behind the Legend](https://youtu.be/PkxHi5DqVkY) | 15 Dec | 9:00 | 23 |
-| 6 | [Why Sailors Couldn't Call Home From a 1960s Navy Submarine (Real Footage)](https://youtu.be/B9Iq4CH2Ua4) | 15 Dec | 8:08 | 56 |
-| 7 | [How Young Men Survived 1960s Marine Boot Camp (Real Footage)](https://youtu.be/t_jHtlOcSoA) | 17 Dec | 7:43 | 1,723 |
-| 8 | [Why Sailors Called Them Tin Cans: Life on a 1960s Navy Destroyer (Real Footage)](https://youtu.be/k8Sjf7QZwI4) | 20 Dec | 7:30 | 3,660 |
-| 9 | [What Happened When the Marines Cut Boot Camp to 8 Weeks for Vietnam (Real Footage)](https://youtu.be/B_qCMbYbuvU) | 22 Dec | 11:14 | 212 |
-| 10 | [7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/hVGxXqpAFmo) | 25 Dec, 21:28 | 11:01 | **118,897** |
-| 11 | [Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)](https://youtu.be/ORODUVaWhAM) | 27 Dec, 23:00 | 10:48 | **19,511** |
-| 12 | [9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)](https://youtu.be/L2xvTTkaGoc) | 31 Dec, 00:03 | 11:29 | 263 after 20 hours |
-| 13 | [7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/4t8BHAVz9qs) | 31 Dec, 23:00 | 11:52 | just out |
+| 6 | [Why Sailors Couldn't Call Home From a 1960s Navy Submarine (Real Footage)](https://youtu.be/B9Iq4CH2Ua4) | 15 Dec | 8:08 | 61 |
+| 7 | [How Young Men Survived 1960s Marine Boot Camp (Real Footage)](https://youtu.be/t_jHtlOcSoA) | 17 Dec | 7:43 | 1,800 |
+| 8 | [Why Sailors Called Them Tin Cans: Life on a 1960s Navy Destroyer (Real Footage)](https://youtu.be/k8Sjf7QZwI4) | 20 Dec | 7:30 | 3,900 |
+| 9 | [What Happened When the Marines Cut Boot Camp to 8 Weeks for Vietnam (Real Footage)](https://youtu.be/B_qCMbYbuvU) | 22 Dec | 11:14 | 237 |
+| 10 | [7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/hVGxXqpAFmo) | 25 Dec, 21:28 | 11:01 | **125,241** |
+| 11 | [Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)](https://youtu.be/ORODUVaWhAM) | 27 Dec, 23:00 | 10:48 | **20,798** |
+| 12 | [9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)](https://youtu.be/L2xvTTkaGoc) | 31 Dec, 00:03 | 11:29 | 357 after 26 hours |
+| 13 | [7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/4t8BHAVz9qs) | 31 Dec, 23:00 | 11:52 | 75 after 3 hours |
 
 - Every reading is in `channel/views_log.csv`.
 - **Money from YouTube** needs 1,000 subscribers and 4,000 public watch hours in 12 months. For channels that apply from 1 February 2027 on it is 8,000 hours. The first level (no ad money yet) needs 500 subscribers, 3 uploads in 90 days and 3,000 hours. The hours come with the views; what we need is subscribers. We get about 1.7 to 2 for every 1,000 views.
@@ -68,8 +68,8 @@ The rules with their numbers are in `channel/VIDEO_FORMULA.md`. The most importa
 1. **Video 13 is live** since 31 December, 23:00 UTC. Its end screen shows Video 10. First look at the numbers after a day.
 2. **Bring its viewers:** a new pinned comment with its link under Video 10 (text in `videos/13-navy-7-worst-ships/comment_replies.md`), then the short replies in `ship_replies.md` in the same folder. The end screens of older videos stay as they are.
 3. **The store is open** since 1 January 2027: "My Navy Years", $12, https://whop.com/steel-and-strategy/my-navy-years-pdf. The texts for the descriptions of Videos 10 to 13 and for the pinned comment of Video 13 are in `store/Line for the video descriptions.txt`. In Video 14 the book gets a short animation. See `store/README.md`.
-4. **The channel page:** the description on YouTube still said on 29 December that our pictures are AI paintings. The new text is in `channel/CHANNEL_INFO.md`.
-5. **Video 14:** research when the owner says so. It gets the short animation of the book (six to eight seconds, our own 3D).
+4. **The channel page:** on 1 January, 02:46 UTC, the description on YouTube still said that our pictures are AI paintings. The owner has the new text with the line for the book (`channel/CHANNEL_INFO.md`).
+5. **Video 14: the topic is decided** (1 January 2027): "10 Navy Bases That Kept You Out of Vietnam, Ranked Best to Worst (Real Footage)". Why, with all numbers: `research/REPORT_2027-01-01_video14_topic.md`. The script waits for the owner's go. Due out in the night from 2 to 3 January. The memory book gets its short animation (8.5 seconds, finished) in the middle, with the link in the description and in the pinned comment.
 6. **At 1,000 subscribers:** we read out the ships of our viewers. Video 13 promises it ("If we reach a thousand subscribers this January, we read them out loud"). The list so far: `channel/ROLL_CALL_SHIPS.md`.
 
 ## Where everything is
