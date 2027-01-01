@@ -24,7 +24,7 @@ A reply sends that viewer a notification. Each one goes under the viewer's own c
 | 11 | Shangri-La | We made a wall of your ships in our new video, and we missed the Shangri-La. Sorry! She's on the list now, 1966 to 1970, and at 1,000 subscribers we read her name out loud. |
 | 11 | Tutuila | The Tutuila should have been on the wall in our new video. She's on the list now, 1967 and 1968, and so is her barber. At 1,000 subscribers we read her name out loud. |
 | 11 | Hayler | We owe you one: the Hayler isn't on the wall in our new video yet. She's on the list now, 1989 to 1992, and we call her name at 1,000 subscribers. |
-| 11 | Niagara Falls, and the ship with Master Chief P. | (first check: AO-30 was the Chemung, not the Castor) |
+| 11 | Niagara Falls, and the ship with Master Chief P. | The Niagara Falls is on our list for the roll call. One question about your other ship: you wrote Castor, AO-30, and in the Navy's list AO-30 is the Chemung. Which name should we read out? |
 | 10 | Boyd | Our new video is about the ships, and one is still missing on the wall: your Boyd, DD-544. She's on the list now, with the gun line of 1968 and 1969. At 1,000 subscribers we read her name out loud. |
 
 ## C. On the wall at 0:38
