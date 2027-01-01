@@ -1,7 +1,7 @@
 # Video 14: title, thumbnail, description and upload settings
 
 ## File
-- `Video14_10_Navy_Bases_final.mp4`: length and chapters are filled in when the recordings are in the edit (under 12:00), 1920×1080, 24 fps.
+- `Video14_10_Navy_Bases_final.mp4`: 11:55, 1920×1080, 24 fps.
 - Subtitles: `subtitles.en.srt`. Chapters: `chapters.txt`.
 - Every moving picture of bases, ships, planes and people is real film from the U.S. National Archives. No AI images. No scene from Videos 1 to 13 was used again.
 - New in this video: ten big-letter postcards on a table, made by us. The film plays inside the letters and opens to the full picture. A barometer falls with every base. On the back of every card stands a short joke for Mom.
@@ -25,9 +25,19 @@ What was your first base, or your dad's? And what did the first card home say? T
 For your own years in the Navy: "My Navy Years", a memory book to fill in. 48 pages, more than 240 questions only a sailor can answer. It's a PDF you print yourself: https://whop.com/steel-and-strategy/my-navy-years-pdf
 
 Chapters
-CHAPTERS
+0:00 The place with no name
+1:08 1. Hawaii
+2:01 2. Rota
+2:41 3. Naples
+3:23 4. Key West
+4:02 5. Norfolk
+5:37 6. Subic Bay
+6:22 7. China Lake
+7:13 8. Midway
+8:32 9. Argentia
+9:19 10. The place with no name
 
-Next: NEXT
+Next: 7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft: https://youtu.be/4t8BHAVz9qs
 
 The ranking is ours. If we put your base in the wrong place, correct us. The cards to Mom are our jokes, not real mail.
 
