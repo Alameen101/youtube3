@@ -97,7 +97,8 @@ def seal_at(name): return {'KEYWEST': (1490, 150), 'NORFOLK': (1570, 190), 'MIDW
 class Front:
     """one card: painted background, film in the letters, everything that lies on top"""
     def __init__(s, name):
-        s.name = name; s.bg = L.load(f'cards/{name}_bg.png')[..., :3].copy(); s.ov = L.load(f'cards/{name}_ov.png'); s.mk = L.load(f'cards/{name}_mk.png')[..., 0].copy(); s.lv = {}; x0, y0, x1, y1 = BOX.get(name, (100, 100, 1660, 1020)); w = x1 - x0 + 24; h = round(w * 9 / 16); s.rect = (x0 - 12, (y0 + y1) // 2 - h // 2, w, h)
+        s.name = name; s.bg = L.load(f'cards/{name}_bg.png')[..., :3].copy(); s.solo = not os.path.exists(os.path.join(L.SETS, f'cards/{name}_mk.png')); s.ov = np.zeros((TH, TW, 4), np.uint8) if s.solo else L.load(f'cards/{name}_ov.png'); s.mk = np.zeros((TH, TW), np.uint8) if s.solo else L.load(f'cards/{name}_mk.png')[..., 0].copy(); s.lv = {}; x0, y0, x1, y1 = BOX.get(name, (100, 100, 1660, 1020)); w = x1 - x0 + 24; h = round(w * 9 / 16); s.rect = (x0 - 12, (y0 + y1) // 2 - h // 2, w, h)
+        if name == 'ADAKFOTO': s.rect = (880 - 918, 43, 1836, 1034)
         s.dist = None
     def level(s, k):
         """the card in full, half or quarter size"""
@@ -109,12 +110,11 @@ class Front:
         return s.dist
     def picture(s, film=None, k=1, grow=0.0, glow=1.0):
         """film: RGB picture 16:9 (any size) that plays in the letters"""
-        v = s.level(k); out = v['bg'].copy()
-        if film is not None and s.name not in ('ARGENTIA',):
-            x, y, w, h = (q // k for q in s.rect); f = cv2.resize(film, (w, h), interpolation=cv2.INTER_AREA if film.shape[1] > w else cv2.INTER_LINEAR); y0, y1 = max(0, y), min(TH // k, y + h); f = f[y0 - y:y1 - y]; m = v['mk'][y0:y1, x:x + w]; out[y0:y1, x:x + w] = L.mix(out[y0:y1, x:x + w], f, m)
-        out = L.mix(out, v['ov'], v['oa'])
-        if film is not None and grow > 0:
-            d = cv2.resize(s.grown(0), (TW // k, TH // k), interpolation=cv2.INTER_LINEAR)[y0:y1, x:x + w]; g = (np.clip((grow - d) / 16 + .5, 0, 1) * 255).astype(np.uint8); out[y0:y1, x:x + w] = L.mix(out[y0:y1, x:x + w], f, g)
+        v = s.level(k); out = v['bg'].copy(); play = film is not None and not s.solo and s.name != 'ARGENTIA'
+        if play:
+            x, y, w, h = (int(round(q / k)) for q in s.rect); f = cv2.resize(film, (w, h), interpolation=cv2.INTER_AREA if film.shape[1] > w else cv2.INTER_LINEAR); x0, x1, y0, y1 = max(0, x), min(TW // k, x + w), max(0, y), min(TH // k, y + h); f = f[y0 - y:y1 - y, x0 - x:x1 - x].copy(); m = v['mk'][y0:y1, x0:x1].copy(); out[y0:y1, x0:x1] = L.mix(out[y0:y1, x0:x1], f, m)
+        if not s.solo: out = L.mix(out, v['ov'], v['oa'])
+        if play and grow > 0: d = cv2.resize(s.grown(0), (TW // k, TH // k), interpolation=cv2.INTER_LINEAR)[y0:y1, x0:x1]; g = (np.clip((grow - d) / 16 + .5, 0, 1) * 255).astype(np.uint8); out[y0:y1, x0:x1] = L.mix(out[y0:y1, x0:x1], f, g)
         return out
 def stamped(tex, im, cx, cy, u, size, deg=-12.0):
     """something round or square pressed on the card (a seal, a stamp): u = seconds since it was pressed on"""
@@ -161,8 +161,9 @@ class Table:
     def lit(s, V): return warp(s.lp, V, full=PW)
 def put_card(img, V, lit, p, tex, back, op=1.0, k=.62):
     """one card with its shadow: tex = its front, back = its back"""
-    up = front_up(p); pts, q = quads_of(p, V, not up); img = shadow(img, pts, V, float(pts[..., 2].mean()), k); t = tex if up else back; l = lit
-    if p['bend'] or p['twist'] or p['fx'] or p['fy']: l = lit * (1 - .10 * abs(math.sin(math.radians(p['fx']))) - .16 * abs(math.sin(math.radians(p['fy']))))
+    up = front_up(p); pts, q = quads_of(p, V, not up); z = float(pts[..., 2].mean()); img = shadow(img, pts, V, z, k); t = tex if up else back; l = lit; hi = clamp((z - .006) / .05)
+    if hi > 0: l = lit * (1 - hi) + .98 * hi
+    if p['bend'] or p['twist'] or p['fx'] or p['fy']: l = l * (1 - .10 * abs(math.sin(math.radians(p['fx']))) - .16 * abs(math.sin(math.radians(p['fy']))))
     return paste(img, t, q, l, op)
 def to_screen(name, V, p, u):
     """while the film opens: the card comes up until the film in its letters covers the picture exactly. u = 0..1"""

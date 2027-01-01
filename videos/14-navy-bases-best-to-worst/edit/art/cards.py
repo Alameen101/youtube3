@@ -7,7 +7,7 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 HERE = os.path.dirname(os.path.abspath(__file__)); FD = os.environ.get('FONTS14', os.path.join(HERE, '..', 'fonts')); W, H, B = 1760, 1120, 44
 # ---------- letters ----------
 def outline(font, text, track=0.0):
-    f = TTFont(os.path.join(FD, font + '.woff2')); gs, cm, hm = f.getGlyphSet(), f.getBestCmap(), f['hmtx']; x = 0; polys = []
+    f = TTFont(os.path.join(FD, font + ('.ttf' if os.path.exists(os.path.join(FD, font + '.ttf')) else '.woff2'))); gs, cm, hm = f.getGlyphSet(), f.getBestCmap(), f['hmtx']; x = 0; polys = []
     for ch in text:
         g = cm[ord(ch)]
         if ch == ' ': x += hm[g][0] * .55; continue
@@ -201,6 +201,10 @@ def adak():
     o = ''.join(line([(x, y), (x - 34, y + 92)], '#eaf1f4', 2.6, opacity=.42) for x, y in zip(r.uniform(0, W + 40, 170), r.uniform(-60, H, 170)))
     return b, dict(font='ultra', t=['ADAK'], box=[(330, 404, 1430, 836)], warp='rise', k=-.22, van=(880, 1500), depth=.12, side=('#3a5566', '#14202a'), edge='#f6f8f6', line='#14202a', cap='ALASKA'), script('Greetings from', 'lobster', 330, 262, 172, '#f6f8f6', '#1b2a36', -5), o
 @card
+def adakfoto():
+    """a real-photo card: the old black and white film fills the whole card, the writing lies on top"""
+    return rect(0, 0, W, H, '#33373a'), dict(font='ultra', t=['ADAK'], box=[(350, 452, 1410, 800)], warp='plain', k=0, van=(880, 1500), depth=.07, side=('#4a4d4e', '#15181a'), edge='#f7f1de', line='#15181a', cap='ALASKA', solid=True), script('Greetings from', 'lobster', 300, 300, 196, '#f7f1de', '#15181a', -5, 16), ''
+@card
 def vietnam():
     b = rect(0, 0, W, H, grad([(0, '#3a1420'), (.45, '#b23a24'), (.72, '#f2963c')])) + el(1180, 600, 210, 210, '#ffd98a') + cloud(430, 300, 620, 91, '#8a2c2a', '#4a1822', .75) + cloud(1380, 250, 560, 93, '#9c3628', '#521a22', .75) + hills(800, 230, '#5a2426', 51, smooth=1) + hills(820, 140, '#3a1a1e', 53, smooth=1) + water(812, H, '#a8402a', '#2c1018', 21, '#ffc680')
     b += palm(150, 1140, 780, .05, '#170c10', '#22121a', '#170c10', 21) + palm(1650, 1150, 720, -.03, '#170c10', '#22121a', '#170c10', 22); o = ''
@@ -213,6 +217,7 @@ def make(name, out):
         for t, bx in zip(L['t'], L['box']): ps += place(outline(L['font'], t, L.get('track', .015)), bx, L['warp'], L['k'])
         d = path(ps); front = f'<path d="{d}" transform="translate(10 16)" fill="#000" opacity=".28" filter="url(#soft)"/>' + block(ps, L['van'], L['depth'], *L['side']) + f'<path d="{d}" fill="{L["edge"]}" stroke="{L["line"]}" stroke-width="25" stroke-linejoin="round"/><path d="{d}" fill="{L["edge"]}" stroke="{L["edge"]}" stroke-width="15" stroke-linejoin="round"/>'; mask = f'<path d="{d}" fill="#fff" stroke="#000" stroke-width="7" stroke-linejoin="round"/>'
         if L.get('cap'): greet += f'<g font-family="josefin-sans" font-weight="700" font-size="92" letter-spacing="34" text-anchor="middle"><text x="{W / 2 + 17}" y="1012" fill="{L["line"]}" stroke="{L["line"]}" stroke-width="22" stroke-linejoin="round">{L["cap"]}</text><text x="{W / 2 + 17}" y="1012" fill="{L["edge"]}">{L["cap"]}</text></g>'
+    if L and L.get('solid'): over, front, mask = front + f'<path d="{d}" fill="#f7f1de"/>', '', rect(0, 0, W, H, '#fff')
     ins = lambda s: f'<g clip-path="url(#in)">{s}</g>'
     open(f'{out}/{name}_bg.svg', 'w').write(svg(paper + ins(f'<g filter="url(#paint)">{b}</g>' + front))); open(f'{out}/{name}_ov.svg', 'w').write(svg(ins(over + greet))); open(f'{out}/{name}_mk.svg', 'w').write(svg(rect(0, 0, W, H, '#000') + ins(mask)))
 if __name__ == '__main__':

@@ -74,8 +74,8 @@ class Pen:
                 l = F.getlength(w); p = int(size * .30); box = F.getbbox(w, anchor='ls'); m = Image.new('L', (int(box[2] - min(0, box[0])) + 2 * p, asc + des + 2 * p), 0); ImageDraw.Draw(m).text((p - min(0, box[0]), p + asc), w, font=F, fill=255, anchor='ls'); m = np.asarray(m).astype(np.float32); g = cv2.resize(r.random((m.shape[0] // 26 + 2, m.shape[1] // 40 + 2)).astype(np.float32), (m.shape[1], m.shape[0]), interpolation=cv2.INTER_CUBIC)
                 s.w.append((int(x) - p + int(min(0, box[0])), int(y) - p - asc, (m * (.80 + .20 * g)).clip(0, 255), a, b)); x += l + sp
                 y += r.normal(0, size * .012)
-    def draw(s, tex, t):
-        hh, ww = tex.shape[:2]; k = ww / 1760
+    def draw(s, tex, t, scale=None):
+        hh, ww = tex.shape[:2]; k = scale or ww / 1760
         for x, y, m, a, b in s.w:
             if t < a: continue
             if k != 1: m = cv2.resize(m, None, fx=k, fy=k, interpolation=cv2.INTER_AREA); x, y = int(x * k), int(y * k)

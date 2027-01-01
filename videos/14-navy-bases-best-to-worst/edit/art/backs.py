@@ -51,4 +51,4 @@ if __name__ == '__main__':
     out('HAWAII_bare', back('HAWAII', False)); out('ADAK_bare', back('ADAK', False, False)); out('ARGENTIA_bare', back('ARGENTIA', False)); p = BACKS['HAWAII']; out('stamp', svg(f'<g transform="translate(14 14)">{stamp(p[6], p[7], p[5], "x")}</g>', 260, 312), 260, 312); out('postmark', svg(f'<g transform="translate(130 130)">{mark(p[2], p[3], p[4], "y")}</g>', 580, 260), 580, 260)
     G = ['#ffd23c', '#ffcb3c', '#ffc23c', '#ffb53a', '#ffa438', '#f78f36', '#ef7a36', '#e46438', '#d84c38', '#c8323a']
     for k in range(1, 11): out(f'seal{k}', seal(k, G[k - 1], '#1b2430' if k < 8 else '#fff8ea'), 340, 340)
-    out('strip', strip(1400, 300, 4), 1400, 300); out('strip2', strip(620, 130, 9), 620, 130); open(f'{o}/list.txt', 'w').write('\n'.join(L))
+    out('strip', strip(1400, 300, 4), 1400, 300); out('strip2', strip(620, 130, 9), 620, 130); out('tape', strip(1400, 470, 14, '#c8a574'), 1400, 470); out('tape2', strip(860, 190, 19, '#c8a574'), 860, 190); open(f'{o}/list.txt', 'w').write('\n'.join(L))
