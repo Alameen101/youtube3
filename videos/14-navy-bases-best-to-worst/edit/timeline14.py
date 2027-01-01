@@ -138,7 +138,7 @@ def srt_time(x): ms = int(round(x * 1000)); return f'{ms // 3600000:02d}:{ms // 
 def sentences(txt):
     out = []
     for para in txt.strip().split('\n'):
-        if para.strip(): out += [x.strip() for x in re.split(r'(?<=[.?!:])\s+(?=[A-Z“"0-9])', para.strip()) if x.strip()]
+        if para.strip(): out += [x.strip() for x in re.split(r'(?<=[.?!:])(?<!U\.S\.)\s+(?=[A-Z“"0-9])', para.strip()) if x.strip()]
     return out
 def chunks_of(sent, maxc=84):
     if len(sent) <= maxc: return [sent]
@@ -160,6 +160,7 @@ def subtitles():
         if k != len(al): raise SystemExit(f'subtitles: part {s} has {len(al)} words, used {k}')
     cues.sort(key=lambda q: q[0])
     for a, b in zip(cues, cues[1:]): a[1] = min(max(a[1] + .25, a[0] + 1.0), b[0] - .05)
+    cues[-1][1] += .90
     with open(os.path.join(SRC if DRAFT else VID, 'subtitles.en.srt'), 'w') as f:
         for i, (a, b, txt) in enumerate(cues, 1): f.write(f'{i}\n{srt_time(a)} --> {srt_time(b)}\n{txt}\n\n')
     return len(cues)
