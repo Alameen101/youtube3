@@ -23,11 +23,11 @@
 | 9 | [What Happened When the Marines Cut Boot Camp to 8 Weeks for Vietnam (Real Footage)](https://youtu.be/B_qCMbYbuvU) | 22 Dec | 11:14 | 237 |
 | 10 | [7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/hVGxXqpAFmo) | 25 Dec, 21:28 | 11:01 | **125,241** |
 | 11 | [Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)](https://youtu.be/ORODUVaWhAM) | 27 Dec, 23:00 | 10:48 | **20,798** |
-| 12 | [9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)](https://youtu.be/L2xvTTkaGoc) | 31 Dec, 00:03 | 11:29 | 357 after 26 hours |
-| 13 | [7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/4t8BHAVz9qs) | 31 Dec, 23:00 | 11:52 | 75 after 3 hours |
+| 12 | [9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)](https://youtu.be/L2xvTTkaGoc) | 31 Dec, 00:03 | 11:29 | 582 after 30 hours |
+| 13 | [7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/4t8BHAVz9qs) | 31 Dec, 23:00 | 11:52 | 338 after 7½ hours |
 
 - Every reading is in `channel/views_log.csv`.
-- **Money from YouTube** needs 1,000 subscribers and 4,000 public watch hours in 12 months. For channels that apply from 1 February 2027 on it is 8,000 hours. The first level (no ad money yet) needs 500 subscribers, 3 uploads in 90 days and 3,000 hours. The hours come with the views; what we need is subscribers. We get about 1.7 to 2 for every 1,000 views.
+- **Money from YouTube** needs 1,000 subscribers and 4,000 public watch hours in 12 months. For channels that apply from 1 February 2027 on it is 8,000 hours. The first level (no ad money yet) needs 500 subscribers, 3 uploads in 90 days and 3,000 hours. On 1 January, 06:37 UTC, the dashboard showed 4.6K watch hours for the last 28 days, so the 4,000 look done (the Earn page in Studio has the exact number that counts). What we need is subscribers. We get about 1.7 to 2 for every 1,000 views.
 - **How a hit looks at the start:** Video 10 had only 241 views after 18 hours, 1,122 after 22, 4,249 after 24, 48,000 after 58. So the first day says little.
 
 ## What we learned
