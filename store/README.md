@@ -41,6 +41,7 @@ From Video 14 on, when the book has been bought once as a test: six to eight sec
 
 ## Whop
 
+- **1 January 2027, Duet's report:** name, logo, headline and banner are set; the old welcome post holds the full description with six answers; only Home, the support chat and the files are switched on; the member count is hidden. The product page is ready and hidden: https://whop.com/steel-and-strategy/my-navy-years-pdf ($12, six pictures, test code SHIPSTORE-TEST for one use). **Still open:** the two PDFs (the owner uploads them by hand), the welcome text above them, the old answer with "the chat on this page", the five questions from prompt 3, then the test purchase. Whop allows five questions for a product, so the eleven were put together into five. A store can't buy from itself: the test needs another Whop account. Three of the old Cricut products were deleted for good, the fourth is archived, and the old links show "not found".
 - What Duet found on 31 December: the old Cricut store itself was turned into this store. Its four products are hidden, not deleted. A Cricut store would need a store of its own again. Whop can't hide a whole store: anyone with the link can open it. The description field holds 400 characters. Payouts go to a bank without PayPal, identity is confirmed; a next-day transfer to a U.S. bank costs $2.50, the ways in other countries were not checked.
 - The product page: name best under 30 characters, headline under 80, description under 1,500, up to eight pictures in 16:9, questions and answers ([set up the page](https://docs.whop.com/set-up-store-page), [API](https://docs.whop.com/api-reference/products/create-product)). A hidden product can only be opened with its direct link.
 - The files: the "Files" app, open only for buyers of this product. Each file has a setting that allows or blocks downloading ([Whop](https://whop.com/blog/whop-files-app/)). Some reviews say that downloading failed, so the test purchase has to check it on a phone and on a computer.
@@ -53,7 +54,8 @@ From Video 14 on, when the book has been bought once as a test: six to eight sec
 ## Files
 
 - `Prompt for Duet - Whop store.txt`: the first prompt, the empty store. Done.
-- `Prompt 2 for Duet - memory book.txt`: the second prompt, the product page of the book.
+- `Prompt 2 for Duet - memory book.txt`: the second prompt, the product page of the book. Done, except the files.
+- `Prompt 3 for Duet - questions, files, check.txt`: the third one: five questions instead of eleven, the files, a look at everything as a buyer.
 - `my-navy-years/1_cover.jpg` to `6_what_you_get.jpg`: the six pictures of the product page, 1920 x 1080. The pages are the real pages of the book, the book on the desk is our own 3D model.
 - `my-navy-years/source/`: how the six pictures were made. `shot.js` turns pages into pictures and writes the example answers in, `holes.py` punches the holes for the spiral, `book3d.py` is the 3D model (Blender as `bpy`, `python book3d.py jobs.json`), `topng.py closed:1.5 open:1.5 chief:1.5 family:1.5` makes PNGs, `typed.py` types into the real form, `pictures.js` puts everything together. The scripts need the book itself (`../src`), and that is not here on purpose. The owner has it as a zip file called "workshop". The same 3D model is meant for the short animation in Video 14.
 - `store_logo.png`, `store_banner.jpg`: made by `make_store_pictures.py`. The ship is real film of 1965 (reel 428-NPC-35566 at 3:42, National Archives), only light and color changed.
