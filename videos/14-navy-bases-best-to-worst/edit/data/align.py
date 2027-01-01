@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); VID = os.path.dirname(os.path
 from spoken import words
 BUILD = sys.argv[1]; os.makedirs(os.path.join(BUILD, 'wav'), exist_ok=True)
 DICT = os.path.join(os.path.dirname(pocketsphinx.__file__), 'model', 'en-us', 'cmudict-en-us.dict')
-EXTRA = {'adak': 'EY D AE K', 'argentia': 'AA R JH EH N SH AH', 'asmara': 'AE Z M AA R AH', 'gooney': 'G UW N IY', 'hilo': 'HH IY L OW', 'rota': 'R OW T AH', 'seabees': 'S IY B IY Z', 'shoebox': 'SH UW B AA K S', 'sidewinder': 'S AY D W AY N D ER', 'subic': 'S UW B IH K', 'waikiki': 'W AY K IY K IY', 'yokosuka': 'Y OW K OW S AH K AH'}
+EXTRA = {'adak': 'EY D AE K', 'argentia': 'AA R JH EH N SH AH', 'asmara': 'AE Z M AA R AH', 'gooney': 'G UW N IY', 'hilo': 'HH IY L OW', 'rota': 'R OW T AH', 'seabees': 'S IY B IY Z', 'shoebox': 'SH UW B AA K S', 'sidewinder': 'S AY D W AY N D ER', 'subic': 'S UW B IH K', 'undesirability': 'AH N D IH Z AY R AH B IH L AH T IY', 'waikiki': 'W AY K IY K IY', 'yokosuka': 'Y OW K OW S AH K AH'}
 base = {l.split(' ', 1)[0]: l.strip() for l in open(DICT) if '(' not in l.split(' ', 1)[0]}
 def dictionary(ws, name):
     miss = sorted({w for w in ws if w not in base and w not in EXTRA})

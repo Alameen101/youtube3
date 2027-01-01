@@ -18,7 +18,7 @@ Why: every sailor asked for Hawaii. One look at the two halves tells the joke, a
 ## Description (paste as is)
 
 ```
-One year on dry land. No ship. No Vietnam. Would you take it? In the 1960s thousands of sailors got orders to a base instead of a ship. Some got palm trees. One got an island where the whole forest was sixteen trees. Here are ten of those bases, ranked from best to worst, shown with the Navy's own film.
+One year on dry land. No ship. No Vietnam. Would you take it? In the 1960s thousands of sailors got orders to a base instead of a ship. Some got palm trees. One got an island with a forest of sixteen trees. Here are ten of those bases, ranked from best to worst, shown with the Navy's own film.
 
 What was your first base, or your dad's? And what did the first card home say? Tell us below.
 
