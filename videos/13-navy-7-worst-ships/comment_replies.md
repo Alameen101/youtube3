@@ -20,7 +20,13 @@ You called it, she's our number one. On paper her mission was "minimal risk", so
 
 ```
 These were the 7 worst places. Here are the 7 worst ships: https://youtu.be/4t8BHAVz9qs
-Thirty ships from your comments are in it too, 39 seconds in. If yours is missing, write her name and the year here.
+Your ships are in it too, 39 seconds in. If yours is missing, write her name and the year here.
 ```
 
+(First version, sent to the owner on 1 January: "Thirty ships from your comments". One of the thirty, the Intrepid, came from our own notes.)
+
 It takes the place of the line with the link to Video 12, because these two videos are brothers. "39 seconds in", never "0:39": under Video 10 that would jump inside the old video.
+
+## Numbers
+
+- **1 January 2027, 00:10 UTC (1 h 10 min, Studio):** 29 views (usual for us at that age: 2), 2.5 hours of watch time, so about 5 min 10 s a view (43%), 56 impressions, click rate 16.1% (nine clicks, far too few to mean anything), 89% from Browse features, 0 subscribers. For comparison: Video 10 showed 10 views on the public page after 6 hours, Video 12 had 96 in Studio after 8 h 51 min. No change to title or thumbnail.
