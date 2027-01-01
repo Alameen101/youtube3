@@ -8,7 +8,7 @@ python3 -B - "$F" "$O/sheet.jpg" <<'P' &
 import sys, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
-f,o=sys.argv[1:3]; T=[1,8,13,16,21,25,30,36,39,43,49,57,63,66,71,76,83,95,110,124,131,140,149,155,166,180,199,204,228,247,266,279,284,297,312,328,337,345,357,366,383,396,412,425,440,452,463,472,480,495,512,523,530,537,543,549,556,563,570,581,591,598,606,611,618,624,630,638,642,650,657,662,669,673,677,684,688,692,695,705,711]; W,H=240,135
+f,o=sys.argv[1:3]; D=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout); T=[1+k*(D-2)/79 for k in range(80)]; W,H=240,135
 def g(t): r=subprocess.run(['ffmpeg','-nostdin','-v','error','-threads','1','-ss',str(t),'-i',f,'-frames:v','1','-vf',f'scale={W}:{H}','-pix_fmt','rgb24','-f','rawvideo','-'],capture_output=True).stdout; return Image.frombytes('RGB',(W,H),r)
 with ThreadPoolExecutor(2) as ex: ims=list(ex.map(g,T))
 s=Image.new('RGB',(8*W,((len(T)+7)//8)*H)); d=ImageDraw.Draw(s)

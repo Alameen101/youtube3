@@ -5,7 +5,7 @@ import numpy as np, cv2
 import look14 as L
 from look14 import W, H, clamp, lerp
 HERE = os.path.dirname(os.path.abspath(__file__)); FPS = 24
-FILM = os.environ.get('FILM_DIR', '/tmp/claude-0/-home-user-youtube3/e25dbb8c-31ee-5f8b-91f1-07105f4c65bc/scratchpad/v14/film'); B = os.environ.get('BUILD14', '/tmp/build14')
+FILM = os.environ.get('FILM_DIR', '/tmp/film14'); B = os.environ.get('BUILD14', '/tmp/build14')
 REELS = {'AD': '2954', 'AC': '2955', 'AM': '78850', 'HU': '85523', 'HO': '32670', 'RO': '84630', 'NA': '84497', 'VE': '85769', 'SY': '84406', 'KW': '83701', 'NO': '86825', 'SU': '83987', 'CU': '85387', 'CM': '84469', 'CL': '87961', 'MB': '80066', 'MN': '87299', 'AR': '83263', 'SD': '86353', 'YO': '85272', 'VN': '86672', 'OR': '85461'}
 HD = {'AD', 'AC'}                        # 1920x1080 at 24 pictures a second with a 4:3 picture inside; the others are 720x480 at 60
 BAL = json.load(open(os.path.join(HERE, 'data', 'balance.json'))) if os.path.exists(os.path.join(HERE, 'data', 'balance.json')) else {}
