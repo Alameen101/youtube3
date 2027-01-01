@@ -9,6 +9,17 @@ import look14 as L, film14 as F, table14 as T
 PH, ST = sys.argv[1], sys.argv[2]; OUT = os.path.join(L.SETS, 'cards'); s2 = lambda m: int(m.split(':')[0]) * 60 + float(m.split(':')[1])
 def save(name, a, d=OUT): os.makedirs(d, exist_ok=True); Image.fromarray(a).save(os.path.join(d, name), quality=93); print(name, a.shape, flush=True)
 STILLS = dict(HAWAII=('HU', '4:55.0', .35), ROTA=('RO', '0:17.0', .30), NAPLES=('VE', '3:30.0', .45), KEYWEST=('KW', '6:02.0', .30), NORFOLK=('NO', '1:10.0', .45), SUBIC=('SU', '7:32.0', .40), CHINALAKE=('CL', '0:20.0', .40), MIDWAY=('MB', '1:03.0', .40), ARGENTIA=None, ADAKFOTO=('AD', '5:20.0', .40), VIETNAM=('VN', '10:05.0', .40))
+def gooney():
+    """The sign of Gooneyville on Midway (reel 80066, 0:46.33 to 0:47.03): the mean of the steady pictures, aligned, with more contrast in the light tones."""
+    import subprocess
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', '46.33', '-t', '0.70', '-i', os.path.join(os.environ.get('FILM_DIR', '/tmp/film14'), '80066.mp4'), '-vf', 'crop=686:468:17:6,scale=1440:1080:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    v = np.frombuffer(raw, np.uint8).reshape(-1, 1080, 1440, 3); gray = lambda f: cv2.cvtColor(f, cv2.COLOR_RGB2GRAY).astype(np.float32); ref = gray(v[len(v) // 2]); win = cv2.createHanningWindow((1440, 1080), cv2.CV_32F); acc, n = np.zeros((1080, 1440, 3), np.float32), 0
+    for f in v:
+        (dx, dy), r = cv2.phaseCorrelate(ref, gray(f), win)
+        if r >= .3 and abs(dx) <= 90 and abs(dy) <= 90: acc += cv2.warpAffine(f, np.float32([[1, 0, -dx], [0, 1, -dy]]), (1440, 1080), borderMode=cv2.BORDER_REPLICATE); n += 1
+    x = np.clip((acc / n - 12) / 184, 0, 1); y = np.clip(x ** 1.45 + 1.25 * (x - cv2.GaussianBlur(x, (0, 0), 26)), 0, 1); g = y.mean(-1, keepdims=True); y = (g + (y - g) * .8) * np.float32([1.03, 1.0, .93])
+    o = cv2.GaussianBlur(cv2.resize(np.clip(y * 255, 0, 255).astype(np.uint8)[60:960, 40:1440], (2800, 1800), interpolation=cv2.INTER_CUBIC), (0, 0), 1.6)
+    return np.clip(o + cv2.GaussianBlur(np.random.default_rng(3).normal(0, 1, (1800, 2800)).astype(np.float32), (0, 0), 1.3)[..., None] * 9, 0, 255).astype(np.uint8)
 if __name__ == '__main__':
     for k, (name, q) in enumerate(STILLS.items(), 1):
         if len(sys.argv) > 3: break
@@ -37,6 +48,6 @@ if __name__ == '__main__':
     for txt, z, x0, y0 in (('NAVY. Do not throw out!', 330, 90, 300),):
         im, bs = L.text(txt, 'reenie-beanie', z, (38, 36, 44)); k = 1.9; im = cv2.resize(im, None, fx=min(k, (w - 180) / im.shape[1]), fy=min(k, (w - 180) / im.shape[1]), interpolation=cv2.INTER_CUBIC); a = cv2.dilate(np.ascontiguousarray(im[..., 3]), np.ones((7, 7), np.uint8)); y = (h - a.shape[0]) // 2; c0 = max(0, -y); a = a[c0:c0 + h]; y = max(0, y); R = b[y:y + a.shape[0], x0:x0 + a.shape[1]]; R[:] = L.mix(R.copy(), np.full_like(R, (40, 38, 48)), np.ascontiguousarray(a))
     Image.fromarray(b).save(os.path.join(OUT, 'tape_note.png')); print('tape_note', b.shape)
-    D = os.path.join(L.SETS, 'photo'); save('sign.jpg', F.still('AR', s2('4:43.6'), z=1.04, y=.45), D)
+    D = os.path.join(L.SETS, 'photo'); save('sign.jpg', F.still('AR', s2('4:43.6'), z=1.04, y=.45), D); save('gooney.jpg', gooney(), D)
     for n, f in (('base.jpg', 'DN-ST-83-11426.jpeg'), ('above.jpg', 'DN-ST-88-03610.jpeg')): save(n, np.asarray(Image.open(os.path.join(PH, f)).convert('RGB')), D)
     for n, f in (('book_page.jpg', '2_inside.jpg'), ('book_cover.jpg', '1_cover.jpg')): save(n, np.asarray(Image.open(os.path.join(ST, f)).convert('RGB')), os.path.join(L.SETS, 'photo'))

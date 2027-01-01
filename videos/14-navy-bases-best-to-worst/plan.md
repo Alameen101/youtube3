@@ -55,6 +55,16 @@ Research: `research/REPORT_2027-01-01_video14_topic.md` (topic, back-test, title
 | 5 | Argentia, 1960: tower 1:14 to 1:44, sign of the Barrier Force 3:43, the welcome sign 4:43, a radar plane takes off 5:12 to 5:42, patrol planes 6:12 to 9:10, Russian ships from above 7:11 to 8:11 | 83263 (428-NPC-29038) |
 | 6 | Adak: the 1943 film from part 1, then photos with their years | 78855 to 78857, photos 166695168, 166693950, 166692186, 651403587 (31 pictures), 222053974 (39 from the air), 6433055 to 6433062 (1987), 276538363 (huts) |
 
+## What the edit shows now (1 January; where it differs from the table above)
+
+- **Added:** 85461 (428-NPC-37479), USS Oriskany, October 1966: a Crusader goes off the deck, for the missile from China Lake. 84469 (428-NPC-35348), Cubi Point, 1965. 85272 (428-NPC-37017), Yokosuka, 1966: destroyers leave, and later two women in kimonos on the pier. 86353 (428-NPC-40046), San Diego, 1968. 86672 (428-NPC-40892), a river boat in Vietnam, 1967, only 9:5x to 10:3x, never the scenes with the sampans.
+- **Not used:** 38957, 83902, 87499, 83950, 84631, 85385, 87302, 87303, 84406.
+- **Second part of the Adak film:** 18-CS-53 has two parts. Our programs call the second part 2955; in the catalog both stand under 2954.
+- **Photos of Adak:** DN-ST-83-11426 (early 1980s), DN-ST-88-03610 (1980s), 022-DP-01223 (12 June 1976, on the postcard).
+- **The sign of Gooneyville** (Midway, 1945) is a still of reel 80066 at 0:46, made clearer from 13 pictures (`edit/art/fronts.py`, `gooney()`).
+- **The ring of Wisdom:** the ring from 1956 was metal and is long gone. The one she wears today is red plastic with the sign Z333 ([A-Z Animals](https://a-z-animals.com/articles/this-albatross-laid-an-egg-when-eisenhower-was-president-shes-back-at-midway-dancing-again/), [Fish and Wildlife Service](https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge)). Our drawn ring says what it is.
+- **Old tunes:** played by our own program (`edit/tunes14.py`), no recording of anybody. All five melodies are free: "Aloha Oe" (1878), "Hail to the Chief" (about 1812), "Home on the Range" (1870s), "Home! Sweet Home!" (1823), "The Blue Danube" (1866). The mandolin of Naples, the guitar of Rota and the bugle call are our own notes.
+
 ## Facts and sources
 
 | Line in the script | Sources |

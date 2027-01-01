@@ -76,7 +76,7 @@ def m(x):
 def rd(v): return [[round(x, 3) if isinstance(x, float) else x for x in q] for q in v]
 def add(t0, kind, lead=LEAD, **kw):
     sh = dict(t0=round(max(0.0, t0 - (lead if SHOTS else 0)), 3), kind=kind, **{k: v for k, v in kw.items() if v is not None}); SHOTS.append(sh); return sh
-GRADE = {'SU': dict(own=True, sat=.8), 'CL': dict(own=True, sat=.75), 'OR': dict(own=True, sat=.85)}          # these reels look natural only when every scene gets its own levels
+GRADE = {'SU': dict(own=True, sat=.8), 'CL': dict(own=True, sat=.75), 'OR': dict(own=True, sat=.85), 'YO': dict(own=True, sat=.75), 'SD': dict(own=True, sat=.8)}          # these reels look natural only when every scene gets its own levels
 def clip(reel, tin, z=(1.03, 1.09), x=.5, y=.40, speed=1.0, win=None, **kw):
     """a piece of archive film: z, x, y = zoom and place of the 16:9 piece in the 4:3 picture, one number or (from, to)"""
     kw = {**GRADE.get(reel, {}), **kw}; return dict(reel=reel, tin=m(tin), speed=speed, win=[m(q) for q in win] if win else None, z=z, x=x, y=y, **{k: v for k, v in kw.items() if v is not None})

@@ -4,6 +4,7 @@ import sys, os, subprocess
 from concurrent.futures import ThreadPoolExecutor
 URL = 'https://catalog.archives.gov/medialz/'
 FILM = {'2954': ('mopix/018/CS/18-cs-53-r1', 162841173),
+        '2955': ('mopix/018/CS/18-cs-53-r2', 35342666),          # our own name for the second part of record 2954
         '78850': ('mopix/428/NPC/428-npc-10182', 144887889),
         '85523': ('mopix/428/NPC/428-npc-37718', 158347621),
         '32670': ('mopix/111/lc/111-lc-54315', 375168770),
