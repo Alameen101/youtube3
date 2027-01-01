@@ -67,7 +67,7 @@ The rules with their numbers are in `channel/VIDEO_FORMULA.md`. The most importa
 
 1. **Video 13 is live** since 31 December, 23:00 UTC. Its end screen shows Video 10. First look at the numbers after a day.
 2. **Bring its viewers:** a new pinned comment with its link under Video 10 (text in `videos/13-navy-7-worst-ships/comment_replies.md`), then the short replies in `ship_replies.md` in the same folder. The end screens of older videos stay as they are.
-3. **The store:** the page of the book is built and hidden. The two PDFs and all texts are in, Duet has checked them as a buyer. The test purchase worked (1 January). Now "publish", then the line in `store/Line for the video descriptions.txt` goes under Videos 10 to 13. See `store/README.md`.
+3. **The store is open** since 1 January 2027: "My Navy Years", $12, https://whop.com/steel-and-strategy/my-navy-years-pdf. The texts for the descriptions of Videos 10 to 13 and for the pinned comment of Video 13 are in `store/Line for the video descriptions.txt`. In Video 14 the book gets a short animation. See `store/README.md`.
 4. **The channel page:** the description on YouTube still said on 29 December that our pictures are AI paintings. The new text is in `channel/CHANNEL_INFO.md`.
 5. **Video 14:** research when the owner says so. It gets the short animation of the book (six to eight seconds, our own 3D).
 6. **At 1,000 subscribers:** we read out the ships of our viewers. Video 13 promises it ("If we reach a thousand subscribers this January, we read them out loud"). The list so far: `channel/ROLL_CALL_SHIPS.md`.

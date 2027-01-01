@@ -82,7 +82,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Captions | Upload `subtitles.en.srt`: Subtitles → English → Upload file → With timing |
 | Tags | US Navy ships, worst Navy ships, Navy veterans, 1960s Navy, Vietnam draft, oiler, attack transport, LST, ammunition ship, USS Pyro, minesweeper, MSO, barracks ship, USS Pueblo, brown water navy, Mekong Delta, tin can sailor, sea stories, Vietnam veterans, Navy history, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
-| **Pinned comment** | "What did your orders say? Write down her name, and the year. At 1,000 subscribers we read your ships out loud, one by one. And if we got her mark wrong, correct it." |
+| **Pinned comment** | "What did your orders say? Write down her name, and the year. At 1,000 subscribers we read your ships out loud, one by one. And if we got her mark wrong, correct it." Since 1 January 2027 with the line about the memory book (`store/Line for the video descriptions.txt`). |
 | End screen | In the upload window, on the page "Video elements", next to "Add an end screen": **Import from video → Video 12**. (Later: Studio → Content → Video 13 → End screen → Import from video.) The two places are the same as in Video 12: the video (Video 10, "7 Worst Places the Navy Sent You") on the painted board at the upper right, Subscribe in the brass ring below the middle. The end card is exactly the last 20 seconds, 11:32 to 11:52, so both fit |
 | Playlist | "The 1960s Navy (Real Footage)", with Videos 8, 10, 11 and 12 |
 
