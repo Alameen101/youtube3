@@ -45,7 +45,7 @@ Sources: HMM-162, the Golden Eagles, several times on USS Saipan between 1980 an
 
 **What this shows for the memory book:** number 3 writes nothing but his years and his ships. That is the cover of his own book.
 
-## 1 January 2027, about 15:15 UTC (two comments)
+## 1 January 2027, 21:55 UTC (two comments)
 
 **5. The boilerman, first class, from Leary, Cecil and Glennon: he had the top rack, and names the two men who slept below him, one after the other**
 
