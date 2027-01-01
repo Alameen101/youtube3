@@ -2,7 +2,7 @@
 
 Video 13 promises: "Write yours in the comments. If we reach a thousand subscribers this January, we read them out loud." This is the list. **After every round of comments: add each new ship and the years.** No names of viewers in here, because everybody can read this project.
 
-Made again on 1 January 2027 from all comment screenshots since 24 December: 43 ships and cutters (the last four added at 22:05 UTC). "Wall" = her name is on the wall of names in Video 13 (0:38 to 0:41).
+Made again on 1 January 2027 from all comment screenshots since 24 December: 43 ships and cutters (the last four added on 1 January, about 22:00 UTC). "Wall" = her name is on the wall of names in Video 13 (0:38 to 0:41).
 
 | Ship | Years the viewer wrote | Who, in a few words | Under video | Wall |
 |---|---|---|---|---|
