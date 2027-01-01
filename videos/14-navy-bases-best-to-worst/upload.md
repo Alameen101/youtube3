@@ -89,7 +89,7 @@ Script researched and written by Steel and Strategy. Narration is a synthetic vo
 | Tags | US Navy bases, Navy shore duty, Adak Alaska, Adak National Forest, Midway Island, gooney birds, Rota Spain, Naples Italy, Key West, Norfolk, Subic Bay, Cubi Point, China Lake, Argentia Newfoundland, Hawaii, 1960s Navy, Vietnam draft, Navy veterans, Vietnam veterans, sea stories, Navy history, real footage |
 | Comments | On; hold potentially inappropriate comments for review |
 | **Pinned comment** | see below |
-| End screen | Last 20 seconds. Video box on the big stamp at the upper right, Subscribe in the postmark at the lower left: the same two places as in Videos 12 and 13, so "Import from video → Video 13" works; then change the video |
+| End screen | Last 20 seconds: "Import from video → Video 13", then save. It brings both parts to the right places: the video box sits on the big stamp, Subscribe in the postmark. The box shows Video 10, "7 Worst Places the Navy Sent You", and that fits the last words: "If you got very different orders, we've got those, too. Right here." The newer Video 13 is linked in the description |
 | Playlist | "The 1960s Navy (Real Footage)" |
 
 ## Pinned comment
