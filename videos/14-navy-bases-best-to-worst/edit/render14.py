@@ -6,7 +6,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('build'); ap.add_argument('--sti
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import numpy as np
 from PIL import Image
-import timeline14 as T, look14 as L, table14 as TB, film14 as F, scenes14 as S, toys14 as Y
+import timeline14 as T, look14 as L, table14 as TB, film14 as F, scenes14 as S, toys14 as Y, tv14 as TV
 W, H, FPS = 1920, 1080, 24; TL = T.build(); SH, OV = TL['shots'], TL['over']
 KIND = {'film': S.FilmShot, 'card': S.CardShot, 'note': S.NoteShot, 'box': S.BoxShot, 'pic': S.StillShot, 'forest': S.ForestShot, 'shoe': S.ShoeShot, 'crater': Y.Crater, 'mount': Y.Mount, 'poles': Y.Poles, 'map': Y.Map, 'year': Y.Year, 'rule': Y.Rule, 'small': Y.Small, 'book': Y.Book, 'end': Y.End}
 def ink(img, t, t0, t1, pen, fade=.15):
@@ -15,7 +15,7 @@ def ink(img, t, t0, t1, pen, fade=.15):
     if k not in ink.p: ink.p[k] = L.Pen(**pen)
     return ink.p[k].draw(img, t, scale=1) if t < t1 - .02 else img
 ink.p = {}
-FN = {'label': L.label, 'ink': ink}
+FN = {'label': L.label, 'ink': ink, 'tv': TV.hint}
 def overlays(img, t, evs):
     for o in evs:
         if o['t0'] - 1e-6 <= t + .5 / FPS < o['t1']: img = FN[o['name']](img, t, o['t0'], o['t1'], **o['kw'])
@@ -24,7 +24,7 @@ def events(a): return sorted((o for o in OV if o['t0'] < a['t1'] and o['t1'] > a
 SRC = {m: open(m.__file__).read() for m in (L, TB, F, S, Y)}
 def key_of(i):
     """a finished shot is used again until its own numbers, its pictures or the code of its kind change"""
-    sh = SH[i]; c = KIND[sh['kind']]; txt = json.dumps([{k: v for k, v in sh.items()}, events(sh)], sort_keys=True, default=str); src = inspect.getsource(c) + inspect.getsource(L) + (SRC[TB] + ''.join(inspect.getsource(getattr(S, k)) for k in ('curled', 'stroke', 'moved')) if sh['kind'] == 'card' else '') + (SRC[F] + json.dumps(F.BAL.get(sh['q']['reel'])) if sh.get('q') else '') + (''.join(inspect.getsource(f) for f in (S.fog, S.Rain, S.field)) if sh.get('fog') or sh.get('rain') or sh.get('white') else '') + (''.join(inspect.getsource(f) for f in (S.state, S.painted, S.falling, S.look_at)) if sh['kind'] == 'box' else '') + (''.join(inspect.getsource(f) for f in (S.taped, S.dried)) if sh['kind'] == 'card' else '')
+    sh = SH[i]; c = KIND[sh['kind']]; txt = json.dumps([{k: v for k, v in sh.items()}, events(sh)], sort_keys=True, default=str); src = inspect.getsource(c) + inspect.getsource(L) + (SRC[TB] + ''.join(inspect.getsource(getattr(S, k)) for k in ('curled', 'stroke', 'moved')) if sh['kind'] == 'card' else '') + (SRC[F] + json.dumps(F.BAL.get(sh['q']['reel'])) if sh.get('q') else '') + (''.join(inspect.getsource(f) for f in (S.fog, S.Rain, S.field)) if sh.get('fog') or sh.get('rain') or sh.get('white') else '') + (''.join(inspect.getsource(f) for f in (S.state, S.painted, S.falling, S.look_at)) if sh['kind'] == 'box' else '') + (''.join(inspect.getsource(f) for f in (S.taped, S.dried)) if sh['kind'] == 'card' else '') + (open(TV.__file__).read() if any(o['name'] == 'tv' for o in events(sh)) else '')
     fs = sorted({v for v in json.loads(json.dumps(list(walk(sh)), default=str)) if isinstance(v, str)}); pics = []
     for d in ('cards', 'draw', 'yard', 'wood', 'ring', 'photo'):
         p = os.path.join(L.SETS, d)

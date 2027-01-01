@@ -2,6 +2,7 @@
 
 ## File
 - `Video14_10_Navy_Bases_final.mp4`: 11:55, 1920×1080, 24 fps.
+- **Second file, 2 January 2027: `Video14_with_TV_help.mp4`.** The same video with one thing more: at the subscribe ask (0:58 to 1:06) and on the end card (from 11:36) a small stamp with a TV remote says "On a TV? Press ▲ then Subscribe". 73% of our hours are watched on a TV, where the Subscribe button is hidden. Voice, sound, length, subtitles and chapters are the same. Code: `edit/tv14.py`. The first file was already uploaded and scheduled by then.
 - Subtitles: `subtitles.en.srt`. Chapters: `chapters.txt`.
 - Every moving picture of bases, ships, planes and people is real film from the U.S. National Archives. No AI images. No scene from Videos 1 to 13 was used again.
 - New in this video: ten big-letter postcards on a table, made by us. The film plays inside the letters and opens to the full picture. A barometer falls with every base. On the back of every card stands a short joke for Mom.

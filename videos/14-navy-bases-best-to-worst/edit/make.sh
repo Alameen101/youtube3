@@ -4,7 +4,7 @@
 #   voice    media/audio/01.mp3 ... 06.mp3: differences with the script, time of every word, shot list with its warnings, cuts inside shots, handwriting that goes too soon
 #   render   picture (4 programs at once) with the sound program beside it
 #   check    four moments of every shot (BUILD_DIR/look_*.jpg), flashes, black or frozen picture, jumps inside a scene, loudness of every sound
-#   final    two passes, right HD colours, under 300 MB
+#   final    two passes, right HD colours, under 300 MB (env OUT: another file name)
 set -e
 E="$(cd "$(dirname "$0")" && pwd)"; V="$(dirname "$E")"; B="$(mkdir -p "$2" && cd "$2" && pwd)"; export FILM_DIR="$3" BUILD14="${BUILD14:-$B}" PYTHONDONTWRITEBYTECODE=1; cd "$E"
 case "$1" in
@@ -18,7 +18,7 @@ check)
   python3 check/flash.py "$B/video14_silent.mp4" & python3 check/spots.py "$B/video14_silent.mp4" & wait
   python3 check/innercuts.py "$E" "$B"; python3 check/levels.py "$E" "$B" ;;
 final)
-  cd "$B"; O=Video14_10_Navy_Bases_final.mp4; D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video14_silent.mp4); R=$(python3 -c "print(int(min(4200, 295*8*1000/$D - 192)))")
+  cd "$B"; O=${OUT:-Video14_10_Navy_Bases_final.mp4}; D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video14_silent.mp4); R=$(python3 -c "print(int(min(4200, 295*8*1000/$D - 192)))")
   F="zscale=matrixin=170m:rangein=limited:matrix=709:range=limited,format=yuv420p"; X="-c:v libx264 -preset slow -b:v ${R}k -maxrate 7500k -bufsize 12000k -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv"; echo "length $D s, $R kb/s, start $(date +%T)"
   ffmpeg -nostdin -v error -y -i video14_silent.mp4 -vf "$F" $X -pass 1 -passlogfile p14 -an -f mp4 /dev/null; echo "pass 1 done $(date +%T)"
   ffmpeg -nostdin -v error -y -i video14_silent.mp4 -i video14_mix.wav -map 0:v -map 1:a -vf "$F" $X -pass 2 -passlogfile p14 -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$O"
