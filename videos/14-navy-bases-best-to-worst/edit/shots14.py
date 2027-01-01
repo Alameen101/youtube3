@@ -150,7 +150,7 @@ def build():
     film(c("it's a desert in"), 'CL', '5:03.6', z=(1.02, 1.05), y=.5, speed=.8)
     t = c('the lake dried up'); a = c('the lake dried up', w=2); z = e('the navy came'); add(t, 'card', name='CHINALAKE', style='there', x=0, y=0, rot=2, pile=pile(6), seal=(7, 0), q=clip('CL', '0:21.0', z=1.02), cam=rd([(t - .1, .0, .004, .176, 1), (z + .3, .0, -.006, .150, 1.4)]), dry=[round(a - .1, 3), round(z + .05, 3)]); fx(a - .1, 'drain', .9, dur=round(z - a + .1, 2))
     film(c('and the ocean is'), 'CL', '5:40.4', z=(1.04, 1.08), y=.5, own=None, sat=.72); film(c('this is the biggest piece'), 'CL', '5:24.5', z=(1.0, 1.06), y=.25); film(c("and there isn't one"), 'CL', '0:41.5', z=(1.05, 1.16), y=.4)
-    film(c('so what is the'), 'CL', '7:53.2', z=(1.04, 1.10), y=.35); t = c('doing here that', w=2); film(t, 'CL', '4:33.55', z=(1.22, 1.34), x=.8, y=.85); fx(t + .75 + .95, 'bang', 1.0)
+    film(c('so what is the'), 'CL', '7:53.2', z=(1.04, 1.10), y=.35); t = c('doing here that', w=2); film(t, 'CL', '4:33.55', z=(1.22, 1.34), x=.8, y=.85); fx(t + .75 + .95, 'bang', 1.5)
     film(c('the sidewinder missile'), 'CL', '1:30.2', z=(1.04, 1.12), y=.4); film(c('pilots carried it'), 'OR', '3:54.45', z=(1.02, 1.06), y=.45, win=('3:48.7', '4:02.4')); film(c('so the missiles went'), 'OR', '4:05.8', z=(1.04, 1.12), y=.45); fx(c('pilots carried it'), 'jetstart', .8, dur=round(c('you went to lunch') - c('pilots carried it'), 2)); film(c('you went to lunch'), 'CL', '2:23.0', z=(1.0, 1.08), y=.55); fx(c('you went to lunch'), 'lunch', .7, dur=1.9)
     note(2, 'CHINALAKE', ('CL', '5:35.8', dict(z=(1.0, 1.04), y=.5, speed=.85)), 'courgette', BROWN, 150, ['No fish yet.'], side='t', rot=-2)
     # ================================================= 5: the birds and the fog
