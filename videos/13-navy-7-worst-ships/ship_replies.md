@@ -35,7 +35,7 @@ A reply sends that viewer a notification. Each one goes under the viewer's own c
 | 8 | Allen M. Sumner | Something for the next reunion: the Allen M. Sumner is in our new video, 39 seconds in. Show it to the family. |
 | 8 | Nicholas | The Nicholas has her place in our new video, 39 seconds in. Pause it there and you'll see her name in gold. |
 | 8 | John R. Craig | We didn't forget the John R. Craig. Her name is in our new video, 39 seconds in. |
-| 8 | Escanaba, Evergreen | Half a tin can or not, the Escanaba and the Evergreen are in our new video, 39 seconds in. They're the only two cutters on the wall! |
+| 8 | Escanaba, Evergreen | **Done on 1 January** under Video 13 (`comment_replies.md`, no. 3). Don't send it twice. |
 | 8 | Biddle | The Biddle is on our wall of ships now. New video, 39 seconds in. And no, we didn't fiddle with her. |
 | 8 | Bainbridge | The Bainbridge has her own place now: on the wall in our new video, 39 seconds in. This time with her name on it. |
 | 10 | Hancock | The Hancock is in our new video, 39 seconds in. Her name is in gold, and you earned it. |

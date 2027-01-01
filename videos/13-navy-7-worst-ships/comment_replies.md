@@ -26,6 +26,18 @@ You're right, and the Navy's own history backs you up: on her first Vietnam crui
 
 Source: [USS Wichita (AOR-1)](https://en.wikipedia.org/wiki/USS_Wichita_(AOR-1)), text taken from the Navy's Dictionary of American Naval Fighting Ships. In the video: the oiler is number seven (3.4), the ammunition ship number four (2.3).
 
+## 1 January 2027, about 22:00 UTC
+
+**3. The Coast Guard sailor of the Evergreen, the Escanaba and the Vigilant (writes under four of our videos now): rolling 45 degrees in winter, three winters on ocean station, six weeks of beach patrol without bikini girls**
+
+```
+Look at 0:39: your Evergreen and your Escanaba are the only two cutters on the wall. The Vigilant goes on our list today, even without the bikini girls! And one thing about the Evergreen: in the mid-sixties the Coast Guard tried out a computer on board, and it passed with flying colors. Was it still running when you rolled 45 degrees all day?
+```
+
+- The computer: [Proceedings, August 1965, "Renaissance of the Coast Guard"](https://www.usni.org/magazines/proceedings/1965/august/renaissance-coast-guard) (from the search extract: tested on board the Evergreen, "passed with flying colors", work went 14 times faster), and [USCGC Evergreen](https://en.wikipedia.org/wiki/USCGC_Evergreen) (1964, a PDP-5).
+- Already asked before, so not again: the biggest iceberg (Video 8), the ocean station (Video 10).
+- This also does the job of his line in group C of `ship_replies.md`.
+
 ## For the top of the comments under Video 10 (new comment, then pin it)
 
 ```
