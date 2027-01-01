@@ -4,7 +4,7 @@
 
 ## In short
 
-[Steel and Strategy](https://www.youtube.com/@TheSteelAndStrategy) shows how men lived and served in the 1960s Navy and Marine Corps, with real film from the U.S. National Archives. Twelve videos are out, the thirteenth is finished. Two videos carry the channel: Video 10 and Video 11. The memory book "My Navy Years" is finished and goes into the store next.
+[Steel and Strategy](https://www.youtube.com/@TheSteelAndStrategy) shows how men lived and served in the 1960s Navy and Marine Corps, with real film from the U.S. National Archives. Thirteen videos are out. Two videos carry the channel: Video 10 and Video 11. The memory book "My Navy Years" is finished and goes into the store next.
 
 ## The numbers
 
@@ -24,7 +24,7 @@
 | 10 | [7 Worst Places the Navy Sent You If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/hVGxXqpAFmo) | 25 Dec, 21:28 | 11:01 | **118,897** |
 | 11 | [Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)](https://youtu.be/ORODUVaWhAM) | 27 Dec, 23:00 | 10:48 | **19,511** |
 | 12 | [9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)](https://youtu.be/L2xvTTkaGoc) | 31 Dec, 00:03 | 11:29 | 263 after 20 hours |
-| 13 | 7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage) | planned: 2 Jan, 00:00 | 11:52 | |
+| 13 | [7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/4t8BHAVz9qs) | 31 Dec, 23:00 | 11:52 | just out |
 
 - Every reading is in `channel/views_log.csv`.
 - **Money from YouTube** needs 1,000 subscribers and 4,000 public watch hours in 12 months. For channels that apply from 1 February 2027 on it is 8,000 hours. The first level (no ad money yet) needs 500 subscribers, 3 uploads in 90 days and 3,000 hours. The hours come with the views; what we need is subscribers. We get about 1.7 to 2 for every 1,000 views.
@@ -65,8 +65,8 @@ The rules with their numbers are in `channel/VIDEO_FORMULA.md`. The most importa
 
 ## What comes next
 
-1. **Video 13:** upload and schedule. Everything is in `videos/13-navy-7-worst-ships/upload.md`. Its end screen shows Video 10.
-2. **When it is live:** a new answer with its link under our pinned comment on Video 10, then the short replies in `videos/13-navy-7-worst-ships/ship_replies.md`. The end screens of older videos stay as they are.
+1. **Video 13 is live** since 31 December, 23:00 UTC. Its end screen shows Video 10. First look at the numbers after a day.
+2. **Bring its viewers:** a new pinned comment with its link under Video 10 (text in `videos/13-navy-7-worst-ships/comment_replies.md`), then the short replies in `ship_replies.md` in the same folder. The end screens of older videos stay as they are.
 3. **The store:** Duet builds the page of the book (hidden). The owner gets it once with a test code on the phone. Then "publish". See `store/README.md`.
 4. **The channel page:** the description on YouTube still said on 29 December that our pictures are AI paintings. The new text is in `channel/CHANNEL_INFO.md`.
 5. **Video 14:** research when the owner says so. It gets the short animation of the book (six to eight seconds, our own 3D).

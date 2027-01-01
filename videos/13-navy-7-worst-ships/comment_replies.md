@@ -1,0 +1,26 @@
+# Video 13: replies to the comments (names left out on purpose)
+
+Live since 31 December 2026, 23:00:14 UTC: https://youtu.be/4t8BHAVz9qs
+
+## 1 January 2027, 00:06 UTC (the first comment, one hour after the start)
+
+**1. The sailor of the Howard W. Gilmore who hoped for the Pueblo, and blames the top brass for sending her out alone**
+
+```
+You called it, she's our number one. On paper her mission was "minimal risk", so no planes stood ready for her. And the captain and his men were never punished: in May 1969 the Secretary of the Navy said, "They have suffered enough." Now look at 0:39, your Howard W. Gilmore is on the wall! Which years were you on board?
+```
+
+- Here "0:39" is right: the comment stands under Video 13 itself, so it jumps to the wall of names.
+- Left out on purpose: everything about North Korea today.
+- No escort and no planes on alert, because the risk was called minimal: [Warfare History Network](https://warfarehistorynetwork.com/article/the-pueblo-incident-the-u-s-navys-grave-miscalculation/), [Operation Formation Star](https://en.wikipedia.org/wiki/Operation_Formation_Star), the captain's own article in [Proceedings, February 1989](https://www.usni.org/magazines/proceedings/1989/february/special-bucher-pueblo).
+- "They have suffered enough", no action against anybody: [The Press, 8 May 1969](https://paperspast.natlib.govt.nz/newspapers/CHP19690508.2.124), [NBC News, 2004](https://www.nbcnews.com/id/wbna4099949). He made no judgment about guilt, so the reply doesn't say that he agreed with anybody.
+- This viewer served in the time of Admiral Zumwalt, in Key West. The years are still open for the roll call.
+
+## For the top of the comments under Video 10 (new comment, then pin it)
+
+```
+These were the 7 worst places. Here are the 7 worst ships: https://youtu.be/4t8BHAVz9qs
+Thirty ships from your comments are in it too, 39 seconds in. If yours is missing, write her name and the year here.
+```
+
+It takes the place of the line with the link to Video 12, because these two videos are brothers. "39 seconds in", never "0:39": under Video 10 that would jump inside the old video.

@@ -6,6 +6,7 @@ At 0:38 thirty ships stand on black ribbons, "From your comments". Every one of 
 - Write "39 seconds in", never "0:39": YouTube turns a time in a comment into a jump inside the OLD video.
 - No link in the replies (many equal links look like spam). All replies are different on purpose.
 - The names of the viewers are left out here.
+- The sailor of the Howard W. Gilmore wrote under Video 13 on 1 January and gets the answer there (`comment_replies.md`).
 
 | Video | Ship | Reply |
 |---|---|---|
@@ -20,7 +21,6 @@ At 0:38 thirty ships stand on black ribbons, "From your comments". Every one of 
 | 10 | Enterprise (the brother) | Your brother's ship is in our new video. Look for the Enterprise, 39 seconds in. |
 | 10 | Anzio (the father) | Your father's Anzio is in our new video, 39 seconds in. We thought she belongs on that wall. |
 | 10 | Ajax | AR-6 is on the wall! The Ajax is in our new video, 39 seconds in. |
-| 11 | Howard W. Gilmore | First the film, now her name: the Howard W. Gilmore is in our new video too, 39 seconds in. |
 | 11 | Long Beach | The Long Beach is on our wall of ships, 39 seconds into the new video. We hope E3 Division is watching. |
 | 11 | John F. Kennedy | The Kennedy is in our new video, 39 seconds in. Your ship looks good in gold. |
 | 11 | Lexington | The Lexington is in our new video, 39 seconds in. You could read her name from the signal bridge. |
