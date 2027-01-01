@@ -53,6 +53,7 @@ REELS = {'AD': ('2954', 'THE SAME PLACE', '1943'), 'AC': ('2955', 'THE ALEUTIANS
          'SD': ('86353', 'SAN DIEGO', 'JUNE 1968'), 'YO': ('85272', 'YOKOSUKA, JAPAN', 'JULY 1966'), 'VN': ('86672', 'VIETNAM', '1967'),
          'OR': ('85461', 'USS ORISKANY', 'OCTOBER 1966')}
 SMALL = set(REELS) - {'AD', 'AC'}
+STILLS = [('80066', 46.0), ('83263', 281.0)]      # pictures made from one moment of a film (the signs of Gooneyville and Argentia), for channel/used_film.py
 NEVER = {'AD': [('0:41.8', '1:56.5'), ('0:00.0', '0:08.0')], 'VN': [('1:39.5', '3:23.7')], 'CL': [('3:31.6', '3:51.7')], 'HO': [('0:00.0', '16:58.0')]}      # bombs, people being searched, fire bombs, film that the Army took elsewhere
 
 PART = 1

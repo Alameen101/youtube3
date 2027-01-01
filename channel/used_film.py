@@ -9,11 +9,11 @@ import sys, json
 sys.path.insert(0, sys.argv[1]); T = __import__(sys.argv[2]); r = T.build(); S = r['shots'] if isinstance(r, dict) else getattr(T, 'SHOTS'); R = getattr(T, 'REELS', None) or getattr(T, 'FILM', {}); out = []
 for i, a in enumerate(S):
     t1 = a.get('t1') or (S[i + 1]['t0'] if i + 1 < len(S) else a['t0'] + 15)
-    for q in (a, a.get('left'), a.get('right')):
+    for q in (a, a.get('left'), a.get('right'), a.get('q')):
         if isinstance(q, dict) and 'reel' in q and 'tin' in q:       # a still made from the film counts as one second of it
             n = R.get(q['reel'], q['reel']); n = n[0] if isinstance(n, (tuple, list)) else n; tin = q['tin']
             if isinstance(tin, (int, float)): out.append([str(n), round(tin, 2), round(tin + (1.0 if a.get('kind') == 'still' else (t1 - a['t0']) * q.get('speed', 1.0)), 2)])
-print('JSON' + json.dumps(out))
+out += [[str(n), tin, tin + 1.0] for n, tin in getattr(T, 'STILLS', [])]; print('JSON' + json.dumps(out))
 '''
 def build():
     used = {}
