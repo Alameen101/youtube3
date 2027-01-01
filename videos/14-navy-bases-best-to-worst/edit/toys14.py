@@ -78,7 +78,9 @@ class Map(Toy):
         if t < sh.get('ring', 1e9) + 4: r = 70 + 16 * math.sin(t * 3); cv2.ellipse(i, ((float(x), float(y)), (2 * r, 1.5 * r), 0), (250, 246, 230), 5, cv2.LINE_AA)
         draw = []
         for j, (e, lag, bow, lost, ph) in enumerate(s.b):
-            if sh.get('one') and j != 2: continue                 # only the one bird that came back again
+            if sh.get('one'):                                     # only the one bird that came back again, in sight all the way
+                if j != 2: continue
+                e, lag, bow = MID + np.array((420., -590.)), 0, 120
             v = ease(clamp((t - a) / (b - a) * 1.25 - lag)); back = 0 if lost else ease(clamp((t - c) / (d - c) * 1.3 - lag * 1.15)); q = v * (1 - back)
             if q <= .002 and t < a: continue
             m = e - MID; nrm = np.array((-m[1], m[0])) / (np.hypot(*m) + 1e-6); f = lambda g: MID + m * g + nrm * bow * math.sin(math.pi * g); p = f(q); p2 = f(min(1, q + .02)) if back == 0 else f(max(0, q - .02)); fl = np.sin(t * 9 + ph); draw.append((p[1], p, (p2 - p)[0] < 0, fl, q, lost, back))

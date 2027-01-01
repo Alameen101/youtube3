@@ -123,7 +123,7 @@ def rule():
 # ---------- your card ----------
 @pic(1760, 1120)
 def ask():
-    c = '#23566e'; b = paper(1760, 1120, '#f6efdc') + txt(880, 116, 'POST CARD', 'playfair-display', 74, c, sp=18) + line([(1168, 176), (1168, 1000)], c, 4) + line([(70, 430), (1110, 430)], c, 5) + line([(70, 790), (1110, 790)], c, 5) + txt(74, 262, 'MY FIRST BASE', 'josefin-sans', 50, '#b0402e', 'start', 6) + txt(74, 622, 'THE YEAR', 'josefin-sans', 50, '#b0402e', 'start', 6)
+    c = '#23566e'; b = paper(1760, 1120, '#f6efdc') + txt(880, 116, 'POST CARD', 'playfair-display', 74, c, sp=18) + line([(1168, 176), (1168, 1000)], c, 4) + ''.join(line([(70, y), (1110, y)], c, 5) for y in (404, 674, 944, 1056)) + txt(74, 262, 'MY FIRST BASE', 'josefin-sans', 50, '#b0402e', 'start', 6) + txt(74, 536, 'THE YEAR', 'josefin-sans', 50, '#b0402e', 'start', 6) + txt(74, 806, 'THE CARD SAID', 'josefin-sans', 50, '#b0402e', 'start', 6)
     b += f'<rect x="1462" y="58" width="226" height="278" fill="none" stroke="{c}" stroke-width="5" stroke-dasharray="14 10"/>' + ''.join(txt(1575, 150 + 52 * k, s, 'josefin-sans', 39, c, sp=2) for k, s in enumerate(('NO', 'STAMP', 'NEEDED'))) + txt(1220, 522, 'TO', 'josefin-sans', 42, c, 'start', 4) + ''.join(line([(1220, 560 + 112 * k), (1690, 560 + 112 * k)], c, 4) for k in range(4)); return b
 # ---------- the small print on the edge of a card ----------
 @pic(560, 315, (590, 812, 560, 315), 2880, 1620)
