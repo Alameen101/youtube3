@@ -7,8 +7,8 @@ import json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); VID = os.path.dirname(HERE); ROOT = os.path.dirname(os.path.dirname(VID))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'data'))
 from spoken import words as toks
-FPS = 24; GAP = .62; LEAD = .07         # pictures change a moment before the word
-MAXP = .30                              # longer pauses of the reading are shortened to this, unless THINK says something else
+FPS = 24; GAP = .60; LEAD = .07         # pictures change a moment before the word
+MAXP = .28                              # longer pauses of the reading are shortened to this, unless THINK says something else
 DRAFT = os.environ.get('DRAFT') == '1'; DATA = os.path.join(HERE, 'data'); SRC = os.path.join(DATA, 'draft') if DRAFT else DATA
 def mp3_len(p): return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout)
 REC = {int(k): v for k, v in json.load(open(os.path.join(SRC, 'dur.json'))).items()} if DRAFT else {s: mp3_len(os.path.join(VID, 'media', 'audio', f'0{s}.mp3')) for s in range(1, 7)}
@@ -26,7 +26,7 @@ THINK = {
     5: [('number eight midway', 1.15), ('near anything', .50), ('them gooney birds', .85), ('washington state', .50), ('fourteen came back', .45), ('in ten days', .60), ('back to midway', .85), ('home from vietnam', .80), ('you were on midway', .95), ('new boyfriend', .90), ('dear mom', .40), ("it's the birds", 1.50), ('argentia in newfoundland', 1.15), ("won't find it", 1.70), ('canada has more', .50), ('look for russians', .55), ('home was gone', .95), ('dear mom', .40, 2), ('of the view', 1.20)],
     6: [('the geographic area', .80), ('number ten adak', 1.20), ('forty men', .60), ('no grass', .42), ('no trees', .42), ('no girls', .80), ('not quite true', .50), ('adak national forest', 1.00), ('counted sixteen trees', .45), ('every one of them', .70), ("didn't take long", 1.20), ('then the rain', .60), ('more rainy days', .50), ("that's our number one", .95), ('about the rain', .80), ('same rock', .30), ('wife with him', .60), ('talked about it', .80),
         ("he'd made it", .80), ('his next orders', 1.60), ('next orders vietnam', 1.50), ('stayed on it', .95), ("he doesn't say", .45), ('story he wrote', 1.30), ('first card home say', .60), ("we'll wait", 1.60), ('ever stationed you wrote', .60), ('tell us', .80), ('write home subscribe', .90)]}
-TIGHT = .74; LONG = {'for the water', 'doing here that', 'the plane go back', 'even this', 'into the bay'}      # all pauses a little shorter, only these stay as they are
+TIGHT = .66; LONG = {'for the water', 'doing here that', 'the plane go back', 'even this', 'into the bay', 'send money', "don't tell dad", "don't worry", 'walk on it', 'to get fixed', 'no fish yet', 'of the view'}      # all pauses a little shorter, only these stay as they are (a joke needs a moment)
 AUD, DUR = {}, {}          # AUD: pieces of each recording (from, to, place in the part)
 for s in range(1, 7):
     ws = [w for w, _, _ in AL[s]]; want = {}
@@ -44,7 +44,7 @@ for s in range(1, 7):
         new[i + 1][1] = round(b + shift, 3); new[i + 1][2] = round(AL[s][i + 1][2] + shift, 3)
     AUD[s].append((round(start, 3), round(REC[s], 3), round(start + shift, 3))); AL[s] = new; DUR[s] = REC[s] + shift
 OFF = {1: 0.30}
-for s in range(2, 7): OFF[s] = round(OFF[s - 1] + AL[s - 1][-1][2] + GAP - AL[s][0][1] + {3: 0, 6: 0}.get(s, 0), 3)          # every part starts GAP after the last word of the part before
+for s in range(2, 7): OFF[s] = round(OFF[s - 1] + AL[s - 1][-1][2] + GAP - AL[s][0][1] + {2: .30, 3: .25, 5: .25, 6: .45}.get(s, 0), 3)          # every part starts GAP after the last word of the part before, a little later after a joke
 
 #        archive number   place, date: on the paper strip
 REELS = {'AD': ('2954', 'THE SAME PLACE', '1943'), 'AC': ('2955', 'THE ALEUTIANS', '1943'), 'AM': ('78850', 'ADAK, ALASKA', '1943'), 'HU': ('85523', 'WAIKIKI, HAWAII', 'DECEMBER 1966'), 'HO': ('32670', 'HONOLULU AIRPORT', 'APRIL 1969'), 'RO': ('84630', 'ROTA, SPAIN', 'AUGUST 1965'),
