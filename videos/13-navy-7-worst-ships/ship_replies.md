@@ -10,7 +10,7 @@ A reply sends that viewer a notification. Each one goes under the viewer's own c
 
 | Video | Who | Reply |
 |---|---|---|
-| 10 | Coral Sea, the draft notice | You're in our new video! 5 minutes and 37 seconds in, we tell about your draft notice, while the bombs come aboard the Coral Sea. That film is from May 1965. Which years were you on board? |
+| 10 | Coral Sea, the draft notice | You're in our new video! 5 minutes and 37 seconds in, we tell about your draft notice, and you see the Coral Sea at sea in May 1965. Which years were you on board? |
 | 10 | the replenishment ship | You're in our new video! 2 minutes and 6 seconds in, we say that one of you refueled the Kitty Hawk. That's you. What was the name of your ship? She belongs on our list. |
 | 12 | Enterprise and Midway | We said: look for the Enterprise. She's in our new video, 39 seconds in. And a minute later your Midway comes alongside an oiler, filmed on 25 May 1965. Were you on board yet? |
 | 12 | Holland | Promise kept: the Holland is in our new video, 39 seconds in. |
