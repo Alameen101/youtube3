@@ -10,7 +10,7 @@ def four(i):
     n = int(round(SH[i]['t1'] * T.FPS)) - int(round(SH[i]['t0'] * T.FPS)); pk = [int(n * q) for q in (.08, .36, .64, .93)]
     raw = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-threads', '1', '-i', p, '-vf', "select='" + '+'.join(f'eq(n,{k})' for k in pk) + f"',scale={W}:{H}:flags=area", '-fps_mode', 'passthrough', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], capture_output=True).stdout
     return [Image.frombytes('RGB', (W, H), raw[k * W * H * 3:(k + 1) * W * H * 3]) for k in range(len(raw) // (W * H * 3))]
-todo = [i for i in range(int(a), min(int(z), len(SH)))]
+todo = [int(v) for v in a.split(',')] if ',' in a else [i for i in range(int(a), min(int(z), len(SH)))]          # FROM may also be a list: 3,5,9 0
 with ThreadPoolExecutor(3) as ex: res = dict(zip(todo, ex.map(four, todo)))
 todo = [i for i in todo if res[i]]; sheets = 0
 for k in range(0, len(todo), 24):

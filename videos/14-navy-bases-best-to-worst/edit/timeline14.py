@@ -47,7 +47,7 @@ OFF = {1: 0.30}
 for s in range(2, 7): OFF[s] = round(OFF[s - 1] + AL[s - 1][-1][2] + GAP - AL[s][0][1] + {3: 0, 6: 0}.get(s, 0), 3)          # every part starts GAP after the last word of the part before
 
 #        archive number   place, date: on the paper strip
-REELS = {'AD': ('2954', 'THE SAME PLACE', '1943'), 'AC': ('2955', 'ADAK, ALASKA', '1943'), 'AM': ('78850', 'ADAK, ALASKA', '1943'), 'HU': ('85523', 'WAIKIKI, HAWAII', 'DECEMBER 1966'), 'HO': ('32670', 'HONOLULU AIRPORT', 'APRIL 1969'), 'RO': ('84630', 'ROTA, SPAIN', 'AUGUST 1965'),
+REELS = {'AD': ('2954', 'THE SAME PLACE', '1943'), 'AC': ('2955', 'THE ALEUTIANS', '1943'), 'AM': ('78850', 'ADAK, ALASKA', '1943'), 'HU': ('85523', 'WAIKIKI, HAWAII', 'DECEMBER 1966'), 'HO': ('32670', 'HONOLULU AIRPORT', 'APRIL 1969'), 'RO': ('84630', 'ROTA, SPAIN', 'AUGUST 1965'),
          'NA': ('84497', 'NAPLES, ITALY', 'JULY 4, 1965'), 'VE': ('85769', 'NAPLES, ITALY', '1967'), 'SY': ('84406', 'USS SYLVANIA, NAPLES', '1965'), 'KW': ('83701', 'KEY WEST, FLORIDA', 'NOVEMBER 1962'), 'NO': ('86825', 'NORFOLK, VIRGINIA', 'OCTOBER 24, 1968'), 'SU': ('83987', 'SUBIC BAY', 'MAY 1964'),
          'CU': ('85387', 'CUBI POINT, SUBIC BAY', 'AUGUST 1966'), 'CM': ('84469', 'CUBI POINT, SUBIC BAY', '1965'), 'CL': ('87961', 'CHINA LAKE, CALIFORNIA', 'JUNE 7, 1963'), 'MB': ('80066', 'MIDWAY', '1945'), 'MN': ('87299', 'MIDWAY', 'JUNE 8, 1969'), 'AR': ('83263', 'ARGENTIA, NEWFOUNDLAND', 'SEPTEMBER 1960'),
          'SD': ('86353', 'SAN DIEGO', 'JUNE 1968'), 'YO': ('85272', 'YOKOSUKA, JAPAN', 'JULY 1966'), 'VN': ('86672', 'VIETNAM', '1967'),
@@ -76,7 +76,7 @@ def m(x):
 def rd(v): return [[round(x, 3) if isinstance(x, float) else x for x in q] for q in v]
 def add(t0, kind, lead=LEAD, **kw):
     sh = dict(t0=round(max(0.0, t0 - (lead if SHOTS else 0)), 3), kind=kind, **{k: v for k, v in kw.items() if v is not None}); SHOTS.append(sh); return sh
-GRADE = {'SU': dict(own=True, sat=.8), 'CL': dict(own=True, sat=.75), 'OR': dict(own=True, sat=.85), 'YO': dict(own=True, sat=.75), 'SD': dict(own=True, sat=.8)}          # these reels look natural only when every scene gets its own levels
+GRADE = {**{k: dict(own=True, sat=v) for k, v in dict(SU=.8, CL=.75, OR=.85, YO=.75, SD=.8, VN=.7, HO=.85, CU=.75, NO=.7, AR=.8, MB=.7).items()}, 'RO': dict(sat=.85, sky=1.0)}; GRADE['CL']['sky'] = GRADE['AR']['sky'] = 1.0          # these reels look natural only when every scene gets its own levels
 def clip(reel, tin, z=(1.03, 1.09), x=.5, y=.40, speed=1.0, win=None, **kw):
     """a piece of archive film: z, x, y = zoom and place of the 16:9 piece in the 4:3 picture, one number or (from, to)"""
     kw = {**GRADE.get(reel, {}), **kw}; return dict(reel=reel, tin=m(tin), speed=speed, win=[m(q) for q in win] if win else None, z=z, x=x, y=y, **{k: v for k, v in kw.items() if v is not None})

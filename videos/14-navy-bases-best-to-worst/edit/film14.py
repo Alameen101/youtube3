@@ -49,9 +49,10 @@ def levels(q, dur):
         for g in np.arange(1.0, .54, -.03):
             cv = [curve(lo, hi, g * m) for (lo, hi), m in zip(ends, md)]
             if float(np.mean([np.interp(v, x, k).mean() for v, k in zip(src, cv)])) >= lift: break
+        if q.get('shade'): cv = [k * (1 + q['shade'] * (1 - np.clip(k, 0, 255) / 255) ** 2) for k in cv]          # men against a bright sky: more light in the dark parts
         if q.get('soft'): cv = [k * (1 - q['soft']) + x * q['soft'] for k in cv]
         return [[int(v) for v in np.clip(k, 0, 255)] for k in cv]
-    k = [q['reel'], round(q['tin'], 2), round(dur, 2), floor, lift, q.get('soft'), q.get('gain'), q.get('own'), bal]; return np.uint8(keep(os.path.join(B, 'levels', 'lv_' + hashlib.md5(json.dumps(k).encode()).hexdigest()[:14] + '.json'), make)).T[None]
+    k = [q['reel'], round(q['tin'], 2), round(dur, 2), floor, lift, q.get('soft'), q.get('gain'), q.get('own'), q.get('shade'), bal]; return np.uint8(keep(os.path.join(B, 'levels', 'lv_' + hashlib.md5(json.dumps(k).encode()).hexdigest()[:14] + '.json'), make)).T[None]
 def chain(q, picks):
     sp = q['speed']; vf = 'setpts=PTS-STARTPTS,fps=24' if q['reel'] in HD else "select='" + '+'.join(f'eq(n,{i})' for i in picks) + "',setpts=N/24/TB"; return vf + ('' if abs(sp - 1) < 1e-3 else f",setpts=PTS/{sp:.5f}," + (f'minterpolate=fps={FPS}:mi_mode=blend' if sp < .93 else f'fps={FPS}'))
 def flashes(q, n, picks):
@@ -69,16 +70,21 @@ def flashes(q, n, picks):
         return bad
     return set(keep(os.path.join(B, 'levels', f"flash_{q['reel']}_{q['tin']:.3f}_{q['speed']:.4f}_{n}.json"), make))
 def matrix(sat, tone=(1.01, 1.0, .985)): k = (1 - sat) / 3; return np.float32([[v * g for v in row] for g, row in zip(tone, ((sat + k, k, k), (k, sat + k, k), (k, k, sat + k)))])
+def sky(a, k=.8):
+    """old color film turns blue into violet: where blue is the strongest and red stands above green, the red goes back; from .9 on, deep blue also gets some green, so that a sky looks like a sky"""
+    r, g, b = cv2.split(a); r = cv2.subtract(r, cv2.convertScaleAbs(cv2.min(cv2.subtract(r, g), cv2.subtract(b, r)), alpha=k))
+    if k > .9: g = cv2.add(g, cv2.convertScaleAbs(cv2.subtract(b, cv2.max(r, g)), alpha=.24))
+    return cv2.merge([r, g, b])
 class Reel:
     """streams the finished (balanced) 4:3 pictures of one scene"""
     def __init__(s, q, n, dur, at=None):
-        q = dict(speed=1.0, **{k: v for k, v in q.items() if k != 'speed'}) if not q.get('speed') else q; s.lut = levels(q, dur); s.m = matrix((BAL.get(q['reel']) or [0, 0, 0, 1.0])[3] * q.get('sat', 1.0)); picks = cadence(q, dur); s.bad = set() if at is not None else flashes(q, n, picks); s.last, s.k = None, 0
+        q = dict(speed=1.0, **{k: v for k, v in q.items() if k != 'speed'}) if not q.get('speed') else q; s.lut = levels(q, dur); s.m = matrix((BAL.get(q['reel']) or [0, 0, 0, 1.0])[3] * q.get('sat', 1.0)); picks = cadence(q, dur); s.bad = set() if at is not None else flashes(q, n, picks); s.last, s.k, s.sky = None, 0, q.get('sky', .8) if q['reel'] not in HD else 0
         if at is not None: k = int(at * q['speed'] * 24); q = dict(q, tin=q['tin'] + (k / 24 if picks is None else picks[min(k, len(picks) - 1)] / 60), speed=1.0); picks, n = [0], 1
         hd = q['reel'] in HD; secs = n / FPS * q['speed'] + (.4 if hd else .6); dn = 'hqdn3d=0.8:0.8:2:2' if hd else 'hqdn3d=1.4:1.4:3:3'; sc = '' if hd else ',scale=1440:1080:flags=lanczos'
         s.p = subprocess.Popen(['ffmpeg', '-nostdin', '-loglevel', 'error', '-ss', f"{q['tin']:.3f}", '-t', f'{secs:.3f}', '-i', path(q['reel']), '-vf', f"{chain(q, picks)},{dn},{cut(q['reel'])}{sc},unsharp=5:5:{.45 if hd else .7}:5:5:0", '-r', str(FPS), '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE, bufsize=1 << 22)
     def read(s):
         raw = s.p.stdout.read(SW * SHH * 3); k = s.k; s.k += 1
-        if len(raw) == SW * SHH * 3 and not (k in s.bad and s.last is not None): s.last = cv2.transform(cv2.LUT(np.frombuffer(raw, np.uint8).reshape(SHH, SW, 3), s.lut), s.m)
+        if len(raw) == SW * SHH * 3 and not (k in s.bad and s.last is not None): s.last = cv2.transform(cv2.LUT(np.frombuffer(raw, np.uint8).reshape(SHH, SW, 3), s.lut), s.m); s.last = sky(s.last, s.sky) if s.sky else s.last
         if s.last is None: raise SystemExit('no film pictures')
         return s.last
     def close(s): s.p.stdout.close(); s.p.wait()
