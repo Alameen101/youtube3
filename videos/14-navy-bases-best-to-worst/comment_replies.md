@@ -7,7 +7,7 @@ Live since 1 January 2027, 23:00 UTC: https://youtu.be/lslaWWshUJ4. The pinned c
 **1. The sailor of the Howard W. Gilmore, two years in Key West (1971 to 1972): tropical hours, live turtles, the bars, and a beating outside the gate**
 
 ```
-You just wrote the card we should have put on that table. Liberty at one o'clock, turtles as big as a bathtub, and a wallet with a dollar ten that you held on to the hard way. You were there just in time, too: in 1973 the Gilmore moved to Italy. Did your mother ever hear about that night at the gate, or did the card home only mention the turtles?
+You just wrote the card we should have put on that table. Liberty at one o'clock, turtles as big as a bathtub, and a wallet with a dollar ten that you held on to the hard way. You were there just in time, too: in 1973 the Gilmore moved to Italy. Did your mother ever hear what happened outside that gate, or did the card home only mention the turtles?
 ```
 
 - Detail used: from 1973 on the home port of USS Howard W. Gilmore was La Maddalena in Italy ([Wikipedia](https://en.wikipedia.org/wiki/USS_Howard_W._Gilmore), [NavSource](https://navsource.org/archives/09/36/3616.htm)).
