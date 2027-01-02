@@ -1,0 +1,21 @@
+VIDEO 5 - PART 01: CHRISTMAS EVE  (6 images)
+Make each image in 16:9. Save it with the name shown, for example 01_001.png.
+Copy only the prompt text under each name.
+
+01_001   (line: "Every Christmas Eve, one of the most serious...")
+A large modern military operations room at night on Christmas Eve, long rows of desks with telephones and computer screens, small strings of Christmas lights along the walls, volunteers in uniforms and sweaters seen from behind. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_002   (line: "more than a thousand volunteers...")
+Close view of hands picking up telephone receivers along a row of desks, headsets and notepads, a small Christmas ornament on one desk, warm desk lamps. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_003   (line: "where is Santa right now?...")
+A small child in pyjamas seen from behind, standing at a frosted window at night, looking up at a snowy starlit sky over quiet suburban rooftops. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_004   (line: "its job is to watch the skies...")
+A large white radar dome and a rotating radar antenna on a snowy mountain ridge at night, under a clear sky full of stars. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_005   (line: "A red emergency phone. A newspaper misprint....")
+A red 1950s rotary telephone alone on a grey steel military desk under a single desk lamp, dark room behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_006   (line: "the newspapers of 1955 tell it a little differently...")
+A stack of old 1950s newspapers tied with string on a wooden archive table, yellowed paper, a magnifying glass on top, the headlines blurred and unreadable. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

@@ -1,0 +1,27 @@
+VIDEO 4 - PART 02: THE PROBLEM  (8 images)
+Make each image in 16:9. Save it with the name shown, for example 02_001.png.
+Copy only the prompt text under each name.
+
+02_001   (line: "In the 1960s, the Soviet Union began building submarines...")
+A 1970s Soviet ballistic missile submarine with a long black hull, a sail set far forward with diving planes on it and a long raised flat missile deck behind the sail, no numbers, leaving a snowy northern naval base at dusk, tugboats beside it, dark water, snow-covered hills. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_002   (line: "the submarines had to cross the ocean...")
+A 1970s Soviet ballistic missile submarine with a long black hull, a sail set far forward with diving planes on it and a long raised flat missile deck behind the sail, no numbers, on the surface in a heavy Atlantic swell at night, spray over its deck, a stormy sky with a little moonlight. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_003   (line: "a secret network called SOSUS...")
+The dark ocean floor far below the surface, a long armoured cable running across the sand to a row of large cylindrical listening devices, faint blue light from far above, small fish. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_004   (line: "Early Soviet submarines were noisy....")
+A 1970s US Navy listening station: sailors at long rows of consoles watching paper chart recorders print dark streaky lines, green screen glow, headphones, a dim windowless room. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_005   (line: "could find them and follow them...")
+Deep underwater in dark blue water, two submarines in a line, a sleek American attack submarine following a larger Soviet missile submarine at a distance, a faint trail of bubbles. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_006   (line: "the Barents Sea in the north...")
+A Soviet naval base in a snowy fjord on the Arctic coast, several black missile submarines moored at long piers, low hills, a pale winter sun on the horizon. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_007   (line: "Under the ice, no aircraft could drop sonar buoys...")
+A 1980s four-engine propeller maritime patrol aircraft flying low over endless broken sea ice, grey sky, no markings. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+02_008   (line: "cracking and grinding...")
+Close view of Arctic pack ice: huge white slabs pushed against each other and tilted up into a jagged ridge, dark water in the cracks, blowing snow. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

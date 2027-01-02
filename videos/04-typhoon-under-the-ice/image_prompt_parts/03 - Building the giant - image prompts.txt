@@ -1,0 +1,24 @@
+VIDEO 4 - PART 03: BUILDING THE GIANT  (7 images)
+Make each image in 16:9. Save it with the name shown, for example 03_001.png.
+Copy only the prompt text under each name.
+
+03_001   (line: "The job went to Severodvinsk...")
+A vast Soviet shipyard on a frozen northern bay at dusk in winter, an enormous construction hall with tall gates, cranes, snow on the roofs, lights coming on. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_002   (line: "laid the keel of something new...")
+Inside an enormous submarine construction hall, giant curved black steel hull sections on supports, welders' sparks, tiny workers on scaffolding showing the huge scale, haze in the air. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_003   (line: "The reason was inside....")
+A cutaway painting of a giant submarine seen from the front at an angle, showing two long cylindrical inner hulls side by side inside one very wide outer hull, a smaller compartment between and above them, technical illustration style. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_004   (line: "large and solid-fuelled...")
+On a snowy pier in winter, a large crane lowering a long, thick, dark grey missile canister into an open hatch on the wide deck of a giant submarine, sailors guiding it. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_005   (line: "And it was built for the ice....")
+The tall sail of a gigantic 1980s Soviet ballistic missile submarine with an enormously wide, blunt, rounded black hull, a broad flat deck in front of the sail with two rows of missile hatch covers, a tall streamlined sail set well back toward the stern, no numbers, no markings, rising up through thick Arctic ice, slabs of ice sliding off its wide black deck, snow in the air, cold blue light. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_006   (line: "a sauna, and even a small swimming pool...")
+Inside a submarine: a small tiled swimming pool in a narrow compartment with wooden wall panels, a curved ceiling with pipes and lamps, calm water, no people. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_007   (line: "In 1980, the first Typhoon was launched....")
+A gigantic 1980s Soviet ballistic missile submarine with an enormously wide, blunt, rounded black hull, a broad flat deck in front of the sail with two rows of missile hatch covers, a tall streamlined sail set well back toward the stern, no numbers, no markings, floating out of the gates of a huge construction hall onto dark water, tugboats beside it, a winter evening, shipyard lights reflected in the water. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

@@ -1,0 +1,15 @@
+VIDEO 4 - PART 06: ENDING  (4 images)
+Make each image in 16:9. Save it with the name shown, for example 06_001.png.
+Copy only the prompt text under each name.
+
+06_001   (line: "On the machine itself, the CIA was close....")
+An archive table under a desk lamp: a stack of large black-and-white overhead photographs, a ruler, a magnifier and a closed folder, dust in the light, dark room. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_002   (line: "Not one Typhoon ever fired a missile in war....")
+The long wide deck of a giant black submarine with two rows of closed round missile hatches, covered in a thin layer of snow, quiet grey light, no people. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_003   (line: "The ice is still there....")
+The Arctic sea ice at dawn, endless white pressure ridges under a pale pink and blue sky, total stillness, no people, no ships. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+06_004   (line: "And submarines still move beneath it...")
+View from beneath the Arctic ice: a ceiling of ice glowing pale blue-green, and far away in the dark water the faint silhouette of a submarine passing. Painted documentary illustration in a 1980s defence-report gouache and acrylic style, cold Arctic palette of ice blue, steel grey, deep navy and faded red, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

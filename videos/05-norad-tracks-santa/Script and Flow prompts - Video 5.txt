@@ -1,0 +1,255 @@
+NORAD'S SANTA TRACKER: THE COLD WAR STORY BEHIND THE LEGEND
+Video 5: script with Flow image prompts
+1286 words, about 9.5 minutes finished. 42 images.
+
+How to use this file: the narration is in plain text. After each paragraph, the pictures for it are listed as
+[IMAGE 01_001] followed by the prompt. Make each image in Flow at 16:9 and save it with that name (01_001.png).
+For recording, use voiceover.md (the same narration, split into the six audio files).
+
+======================================================================
+PART 01: CHRISTMAS EVE
+======================================================================
+
+Every Christmas Eve, one of the most serious military commands in the world does something strange.
+
+[IMAGE 01_001]
+A large modern military operations room at night on Christmas Eve, long rows of desks with telephones and computer screens, small strings of Christmas lights along the walls, volunteers in uniforms and sweaters seen from behind. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+In Colorado, more than a thousand volunteers, American and Canadian, sit down at rows of telephones. Over Christmas Eve, they will answer more than a hundred thousand calls, from children all over the world. And every one of those children is asking the same question: where is Santa right now?
+
+[IMAGE 01_002]
+Close view of hands picking up telephone receivers along a row of desks, headsets and notepads, a small Christmas ornament on one desk, warm desk lamps. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+[IMAGE 01_003]
+A small child in pyjamas seen from behind, standing at a frosted window at night, looking up at a snowy starlit sky over quiet suburban rooftops. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+The command is NORAD, the North American Aerospace Defense Command. On every other night of the year, its job is to watch the skies over North America for threats: aircraft and missiles.
+
+[IMAGE 01_004]
+A large white radar dome and a rotating radar antenna on a snowy mountain ridge at night, under a clear sky full of stars. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+So how did a Cold War defence command end up tracking Santa Claus?
+
+There is a famous answer. A red emergency phone. A newspaper misprint. A stern colonel who picked up the receiver, heard a small voice, and decided to play along.
+
+[IMAGE 01_005]
+A red 1950s rotary telephone alone on a grey steel military desk under a single desk lamp, dark room behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+It's a good story. But the newspapers of 1955 tell it a little differently. And the real version says even more about the Cold War than the legend does.
+
+[IMAGE 01_006]
+A stack of old 1950s newspapers tied with string on a wooden archive table, yellowed paper, a magnifying glass on top, the headlines blurred and unreadable. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+If you like Cold War stories told from the real records, subscribe. There's a new one every week.
+
+======================================================================
+PART 02: THE COMMAND
+======================================================================
+
+Colorado Springs, 1955.
+
+[IMAGE 02_001]
+A small American city at the foot of snowy mountains on a winter night in 1955, streetlights, 1950s cars on a snowy street, the mountains pale under the moon. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+Ten years after the Second World War, the United States and the Soviet Union are locked in a new kind of conflict. Both sides have nuclear weapons. And the Soviet Union is building long-range bombers that could, in a war, carry them toward North America.
+
+[IMAGE 02_002]
+Large 1950s long-range jet bombers with swept wings, silver with no markings, parked in a row on a snowy airfield at dusk, under a heavy grey sky. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+The shortest way from the Soviet Union to the United States is not across an ocean. It's over the top of the world, across the North Pole.
+
+[IMAGE 02_003]
+An old 1950s desk globe tilted to show the North Pole and the Arctic from above, on a dark wooden desk, a lamp lighting the white polar cap. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+So in Colorado Springs, a new organisation keeps watch: the Continental Air Defense Command, known as CONAD. Its job is to spot an air attack coming, and raise the alarm.
+
+[IMAGE 02_004]
+A 1950s air defence operations centre, officers in US Air Force uniforms at long consoles with round radar screens, a balcony above, dim blue light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+Inside its operations centre stands a giant board: a map of North America on a huge sheet of plexiglass. On it, the command plots unidentified aircraft.
+
+[IMAGE 02_005]
+A huge transparent plexiglass plotting board showing an outline map of North America, airmen standing behind it marking positions with grease pencils, glowing edges, seen from the room in front. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+And on the desks, there are telephones. Some of their numbers are unlisted, never meant for the public. In a crisis, these are the lines that would ring.
+
+[IMAGE 02_006]
+A row of black 1950s desk telephones and one red telephone on a long operations desk, a duty log book and a coffee cup beside them. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+One of the officers on duty in those rooms was Colonel Harry Shoup, a career Air Force officer with a reputation for being stern, serious, and by the book.
+
+[IMAGE 02_007]
+A 1950s US Air Force colonel in a service uniform standing in an operations room, seen from behind, looking up at the big plotting board. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+In late 1955, one of those phones rang.
+
+[IMAGE 02_008]
+Close view of a red 1950s telephone ringing on a steel desk, the receiver trembling slightly, a hand reaching toward it from the edge of the frame. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+======================================================================
+PART 03: THE LEGEND
+======================================================================
+
+Here is the story as Harry Shoup told it, many years later.
+
+[IMAGE 03_001]
+A quiet living room in the late 1990s, an old man in a cardigan seen from behind in an armchair, a reporter's tape recorder on the coffee table, framed old photographs on the wall, no faces visible. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+The phone that rang was a red one, a line kept for emergencies. Shoup grabbed it, expecting the worst. Instead, he heard a very small voice.
+
+[IMAGE 03_002]
+A man's hand in a 1950s uniform sleeve grabbing a red telephone receiver, tense, the operations room blurred behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+The caller was a child, asking for Santa Claus.
+
+[IMAGE 03_003]
+A 1950s family kitchen in winter, a small child standing on tiptoe at a wall-mounted telephone, seen from behind, snow outside the window, warm light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+In 1999, Shoup described the moment to the Associated Press. The boy started reading out a Christmas wish list, he said, then stopped and told him: "Hey, you're not Santa."
+
+[IMAGE 03_004]
+A child's handwritten Christmas list in pencil on a kitchen table next to a telephone, the writing blurred and unreadable, a cookie on a plate, 1950s kitchen. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+Shoup said he decided an explanation would be lost on someone that young. So he put on a deep, jolly voice and answered, "Ho, ho, ho! Yes, I am Santa Claus. Have you been a good boy?"
+
+[IMAGE 03_005]
+A 1950s US Air Force officer in an operations room laughing into a red telephone, shoulders shaking, seen from behind and in shadow, radar screens glowing. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+According to Shoup and his family, he then spoke to the child's mother. She explained where the number had come from: an advertisement in the local newspaper, placed by the Sears department store, inviting children to call Santa directly. But the number in the ad was wrong. Instead of Santa's line, it rang inside the air defence centre.
+
+[IMAGE 03_006]
+A young 1950s mother in an apron seen from behind, holding a folded local newspaper and the telephone receiver in a kitchen, a child holding her skirt. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+And the calls kept coming. More children rang the same number. So, the story goes, Shoup told his staff to give any child who called an update on where Santa was.
+
+[IMAGE 03_007]
+Several 1950s telephones ringing at once on a long operations desk, two airmen reaching for them, half amused, half puzzled, seen from behind. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+That's the legend. It's been repeated on television, in books, and by NORAD itself.
+
+But the newspapers of 1955 recorded something a little different.
+
+======================================================================
+PART 04: THE RECORD
+======================================================================
+
+The first call came on the thirtieth of November, 1955. Not on Christmas Eve, more than three weeks before it.
+
+[IMAGE 04_001]
+A low 1950s military headquarters building in the morning after a snowfall, a flagpole, a few parked 1950s cars, mountains behind, late autumn light. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+The next day, the first of December, a news agency, the International News Service, sent a short story out to newspapers across the country. One of them, the Pasadena Independent, printed it.
+
+[IMAGE 04_002]
+A 1950s teletype machine in a busy newsroom printing a long strip of paper, a reporter in shirt sleeves reading it, seen from behind, cigarette smoke in the lamplight. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+[IMAGE 04_003]
+A 1950s newspaper printing press with fresh newspapers rolling off in a long stream, ink-stained workers seen from behind, warm industrial light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+According to that story, the child had not reached the command because of a misprint. The child had reversed two digits of the number in the Sears advertisement.
+
+[IMAGE 04_004]
+Close view of a small child's finger turning the dial of a black 1950s rotary telephone, the dial blurred, warm kitchen light. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+And Colonel Shoup's answer, as the reporter recorded it, was not a jolly "Ho, ho, ho." The child asked whether there was a Santa Claus at the North Pole. And Shoup replied: "There may be a guy called Santa Claus at the North Pole, but he's not the one I worry about coming from that direction."
+
+[IMAGE 04_005]
+A large 1950s long-range jet bomber with no markings flying low over endless Arctic sea ice at night, green northern lights in the sky above. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+That's a Cold War answer. From the North Pole, the thing Shoup worried about was not a sleigh. It was a Soviet bomber.
+
+So which version is true? A misprint, or a misdial? A warm "Ho, ho, ho," or a gruff remark about the Soviets?
+
+[IMAGE 04_006]
+Two old newspapers laid side by side on a desk under a lamp with a magnifying glass between them, headlines blurred and unreadable, a cold cup of coffee, archive boxes behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+Even now, the sources don't fully agree. Shoup's children have said it was a misprinted ad. The 1955 news story says a child dialled the digits the wrong way round. Writers who have dug into it say it's still not clear.
+
+But the basic story holds up: a child trying to reach Santa reached a Cold War command instead. And what the colonel did next is well documented.
+
+======================================================================
+PART 05: THE MAP
+======================================================================
+
+Back in the operations centre, someone on Shoup's staff did something that was not in any manual.
+
+[IMAGE 05_001]
+An airman standing behind a huge transparent plexiglass plotting board, drawing with a grease pencil, seen from the front through the glass so his face is hidden by reflections, operations room in blue light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+On the giant plexiglass map, the one used to plot unknown aircraft, they drew a little figure near the top of the world: Santa Claus and his sleigh, over the North Pole.
+
+[IMAGE 05_002]
+Close view of a transparent plexiglass map near the top of North America, a small hand-drawn grease-pencil sketch of a sleigh pulled by reindeer among simple aircraft plot marks, no text. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+It stayed.
+
+He had seen an opportunity. Shoup was used to dealing with the public and the press. In 1955, people were frightened of nuclear war. Here was a chance to show the country a friendlier face of the men watching the skies.
+
+[IMAGE 05_003]
+A 1950s American family in a living room watching a small black-and-white television in the evening, seen from behind, the screen glowing, a Christmas tree in the corner. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+So Shoup brought in the command's public affairs office, and the story went out to the news agencies.
+
+[IMAGE 05_004]
+A 1950s military press office, an officer handing a typed press release to two reporters with notebooks and hats, all seen from behind or side-on in shadow. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+On the twenty-third of December, 1955, the Associated Press sent this from Colorado Springs:
+
+[IMAGE 05_005]
+A 1950s newsroom at night before Christmas, a teletype machine clattering, a Christmas wreath on the wall, snow falling outside the dark windows. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+"Note to the kiddies: Santa Claus Friday was assured safe passage into the United States by the Continental Air Defense Command."
+
+The command, the story said, would guard Santa against possible attack "from those who do not believe in Christmas."
+
+[IMAGE 05_006]
+Two 1950s US Air Force jet interceptors with no markings flying side by side over snowy mountains at dusk, a crescent moon, condensation trails. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+Nobody needed to ask who that meant.
+
+It was Christmas fun. But it was also a message, at the height of the Cold War: the skies over North America were being watched, and even Santa was being protected.
+
+[IMAGE 05_007]
+A rotating radar antenna on a snowy ridge at night, beams of a searchlight, a small guard hut with a warm window, stars above. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+======================================================================
+PART 06: SEVENTY YEARS
+======================================================================
+
+From then on, the command tracked Santa every Christmas.
+
+In 1958, the United States and Canada joined their air defences into a single command: NORAD. And NORAD took over the Santa watch.
+
+[IMAGE 06_001]
+Two late-1950s air force officers in American and Canadian uniforms studying a large wall map of North America together, seen from behind, an operations room around them. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+In the 1960s, NORAD sent updates on Santa's position to radio stations. In the 1970s, it made short films for television, showing radar operators spotting Santa on their screens and fighter jets flying out to escort him. In the 1990s, it launched a website. Today, there are apps, social media, and a phone line that runs all day on Christmas Eve.
+
+[IMAGE 06_002]
+A 1960s radio studio at night, a large microphone, a turntable with a vinyl record, a disc jockey seen from behind in headphones, a small Christmas tree on the desk. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+[IMAGE 06_003]
+A 1970s radar operator in a dark room watching a round green radar scope with a single bright moving dot, seen from behind, the glow on his shoulders. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+[IMAGE 06_004]
+Two 1970s fighter jets with no markings flying over a snowy northern forest at night under a full moon, wingtip lights glowing. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+[IMAGE 06_005]
+A modern smartphone lying on a wooden table beside a lit Christmas tree, its screen glowing with a soft blue globe, no text on the screen, a mug of cocoa beside it. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+Harry Shoup retired from the Air Force and lived to see all of it. For the rest of his life, he received letters from people all over the world, thanking him for his sense of humour. He's still remembered as the "Santa Colonel." He died in 2009.
+
+[IMAGE 06_006]
+An old man's writing desk covered with envelopes and letters from many countries, colourful stamps, a reading lamp, an old Air Force cap on the shelf, the writing unreadable. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+The Soviet Union is gone. The bombers it built never came over the Pole. But the command that was set up to watch for them is still there, and once a year, it still makes room for a sleigh.
+
+[IMAGE 06_007]
+An empty snow-covered Arctic airfield at dawn, an old radar tower standing alone, pale pink light on the snow, silence. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+[IMAGE 06_008]
+Snowy mountains on a clear Christmas Eve night, a radar dome glowing softly on a ridge, stars and faint northern lights over the peaks, a quiet town's lights in the valley below. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+It all began with one wrong number in the winter of 1955.
+
+If you want to see how the Cold War played out beneath the Arctic ice, watch our story of the Soviet Typhoon submarine. It's on screen now. And if you enjoyed this one, subscribe.

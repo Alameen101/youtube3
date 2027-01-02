@@ -1,0 +1,39 @@
+VIDEO 2 - PART 01: COLD OPEN  (12 images)
+Make each image in 16:9. Save it with the name shown, for example 01_001.png.
+Copy only the prompt text under each name.
+
+01_001   (line: "Sixteen miles above the ground...")
+High above the Earth, a long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, flying level, the curved horizon below, the sky above it deep blue fading to almost black, a thin glow of atmosphere on the horizon. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_002   (line: "Far below, you can see the curve...")
+The view down from extreme altitude: the curve of the Earth, scattered white clouds and brown land far below, a deep dark-blue sky at the top of the frame. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_003   (line: "In the back seat of a long black jet...")
+Inside a cramped 1970s jet cockpit, the back seat, rows of round dials and switches, one small red warning lamp glowing, the gloved hand of a crew member in a bulky golden-brown full pressure suit and a round sealed helmet, like an astronaut's reaching toward it. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_004   (line: "Somewhere down there, a missile...")
+Rugged mountains far below at dusk seen from very high, a thin white smoke trail rising from a valley into the sky. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_005   (line: "The crew does not dive....")
+A pilot in a bulky golden-brown full pressure suit and a round sealed helmet, like an astronaut's, seen from behind and to the side, gloved hand pushing the throttle levers forward, glowing instruments ahead. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_006   (line: "That was the standard answer....")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, racing ahead with glowing engine exhausts, a thin missile smoke trail far behind and below it, curving down and falling short. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_007   (line: "The aircraft was the Lockheed SR-71...")
+Side view of a long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings parked on a long runway at sunset, a few ground crew standing small beside it, showing its great length. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_008   (line: "Only thirty-two were ever built....")
+A row of identical long, flat, matte-black spy planes with pointed noses and inward-leaning tail fins, parked in a line on an airfield at dawn, no markings. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_009   (line: "It flew so fast that its skin...")
+Extreme close-up of dark titanium aircraft skin in flight, rivets and panel seams, heat haze shimmering over the surface, a hint of orange glow on the leading edge. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_010   (line: "It leaked fuel while it sat on the runway....")
+Close-up under the belly of a matte-black jet on a concrete runway, drops of fuel falling from the seams and forming shiny puddles that reflect the morning sky. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_011   (line: "Its crews dressed like astronauts....")
+Two aircrew in a bulky golden-brown full pressure suit and a round sealed helmet, like an astronaut's walking side by side across a hangar floor toward a black jet, seen from behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+01_012   (line: "This is the story of how the Blackbird...")
+A long, flat, matte-black Cold War spy plane with a sharply pointed nose, sharp ridged edges running along both sides of its body, two large engines set into thin delta wings, each engine with a pointed cone at the front, and two black tail fins leaning inwards, no markings, taking off at dusk with two long orange afterburner flames, the runway lights streaking past. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

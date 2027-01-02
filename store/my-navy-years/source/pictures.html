@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Store pictures</title><style>
+@font-face{font-family:Gothic;src:url(../src/fonts/league-gothic-latin-400-normal.woff2)}
+@font-face{font-family:Source;src:url(../src/fonts/source-serif-4-latin-400-normal.woff2)}
+@font-face{font-family:Source;font-style:italic;src:url(../src/fonts/source-serif-4-latin-400-italic.woff2)}
+@font-face{font-family:Source;font-weight:600;src:url(../src/fonts/source-serif-4-latin-600-normal.woff2)}
+@font-face{font-family:Franklin;font-weight:700;src:url(../src/fonts/libre-franklin-latin-700-normal.woff2)}
+@font-face{font-family:Franklin;font-weight:600;src:url(../src/fonts/libre-franklin-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#444}
+.pic{position:relative;width:1920px;height:1080px;overflow:hidden;margin-bottom:20px;color:#fff;background:#0d1a36 center/cover}
+h1{font:400 200px/186px Gothic;text-transform:uppercase;letter-spacing:.006em}
+.tag{display:inline-block;background:#FFCE26;color:#0d1a36;font:700 46px/50px Franklin;padding:16px 28px 17px;border-radius:5px}
+.sub{font:italic 400 58px/74px Source}
+.top{position:absolute;left:0;right:0;top:0;height:236px;background:linear-gradient(#0a1630 62%,#0a1630d8 78%,#0a163000);text-align:center;padding-top:22px}.top h1{font-size:152px;line-height:152px}
+.ex{position:absolute;left:34px;bottom:28px;background:#0a1630e6;font:600 34px/40px Franklin;padding:9px 18px 10px;border-radius:5px}
+#k1{background-image:linear-gradient(90deg,#0a1630f5 0%,#0a1630ea 34%,#0a163090 48%,#0a163000 57%),url(out/closed.png)}
+#k1 .txt{position:absolute;left:84px;top:84px;width:900px}#k1 h1{font-size:212px;line-height:196px}#k1 .sub{margin:30px 0 0;font-size:51px;line-height:66px}#k1 .tag{position:absolute;left:84px;bottom:84px;font-size:50px;line-height:54px}
+#k2{background-image:url(out/open.png)}#k5{background-image:url(out/family.png)}
+.top.two{height:316px}.top.two .sub{font-size:52px;line-height:62px;margin-top:2px}
+#k3{background:#13254a}#k3 .row{position:absolute;left:33px;display:flex;gap:24px}#k3 .row img{width:289px;height:374px;box-shadow:0 8px 22px #0009}#k3 .r1{top:286px}#k3 .r2{top:684px}#k3 .top{height:270px;background:none}
+#k4{display:flex;background:#0d1a36}#k4 .half{width:960px;height:1080px;position:relative;overflow:hidden}#k4 .l{background:url(out/chief.png) center/cover}#k4 .r{background:linear-gradient(160deg,#dfe5ee,#b9c3d3)}
+#k4 .lap{position:absolute;left:92px;top:266px;width:776px;height:600px;background:#15181e;border-radius:26px 26px 6px 6px;padding:26px 26px 30px}#k4 .scr{width:100%;height:100%;background:#5b6069;overflow:hidden;position:relative}#k4 .scr img{position:absolute;left:54px;top:22px;width:616px}
+#k4 .base{position:absolute;left:22px;top:866px;width:916px;height:34px;background:linear-gradient(#aab0ba,#6d737d);border-radius:4px 4px 26px 26px}#k4 .base:after{content:"";position:absolute;left:378px;top:0;width:160px;height:11px;background:#858b95;border-radius:0 0 12px 12px}
+#k4 .top{height:250px}#k4 .both{position:absolute;left:0;right:0;bottom:44px;text-align:center}
+#k6{background:radial-gradient(circle at 24% 20%,#1d3568,#0a1630 72%);padding:70px 90px}#k6 h1{font-size:176px;line-height:170px}#k6 ul{list-style:none;margin-top:28px}#k6 li{font:600 64px/82px Source;padding-left:100px;position:relative;margin-bottom:26px}#k6 li small{display:block;font:400 50px/62px Source;color:#d6deee}
+#k6 li i{position:absolute;left:0;top:9px;width:60px;height:60px;border:5px solid #FFCE26;border-radius:6px}#k6 li i:after{content:"";position:absolute;left:14px;top:-8px;width:22px;height:42px;border:solid #FFCE26;border-width:0 9px 9px 0;transform:rotate(42deg)}
+#k6 .not{position:absolute;left:0;right:0;bottom:0;background:#FFCE26;color:#0d1a36;padding:30px 90px 34px;font:700 60px/72px Franklin}#k6 .cov{position:absolute;right:96px;top:84px;width:530px;transform:rotate(3deg);box-shadow:0 20px 50px #000a}
+</style></head><body>
+<div class="pic" id="k1"><div class="txt"><h1>Who had<br>the rack<br>above yours?</h1><p class="sub">Your ship. Your chief. Your shipmates.<br>Write it down for your family.</p></div><span class="tag">PDF. You print it yourself.</span></div>
+<div class="pic" id="k2"><div class="top"><h1>Short questions. Your answers.</h1></div><span class="ex">Example answers</span></div>
+<div class="pic" id="k3"><div class="row r1">@@ROW1@@</div><div class="row r2">@@ROW2@@</div><div class="top two"><h1>48 pages. More than 240 questions.</h1><p class="sub">From the day you signed to the day you came home</p></div></div>
+<div class="pic" id="k4"><div class="half l"></div><div class="half r"><div class="lap"><div class="scr"><img src="tex/typed26.png"></div></div><div class="base"></div></div><div class="top" style="right:960px"><h1>Write by hand</h1></div><div class="top" style="left:960px"><h1>Or type</h1></div><p class="both"><span class="tag">You get both files</span></p><span class="ex">Example answers</span></div>
+<div class="pic" id="k5"><div class="top two"><h1>For sons and daughters too</h1><p class="sub">What to ask. And where to look if your sailor isn’t here anymore.</p></div></div>
+<div class="pic" id="k6"><img class="cov" src="tex/page01.png"><h1>What you get</h1><ul><li><i></i>2 PDF files, 48 pages each<small>US Letter paper, large print</small></li><li><i></i>One to print and fill in by hand<small>24 sheets, black and white is fine</small></li><li><i></i>One to fill in on your computer<small>with the free Adobe Acrobat Reader</small></li></ul><p class="not">It is not a printed book. Nothing comes in the mail.</p></div>
+</body></html>

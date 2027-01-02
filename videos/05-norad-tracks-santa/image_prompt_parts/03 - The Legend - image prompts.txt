@@ -1,0 +1,24 @@
+VIDEO 5 - PART 03: THE LEGEND  (7 images)
+Make each image in 16:9. Save it with the name shown, for example 03_001.png.
+Copy only the prompt text under each name.
+
+03_001   (line: "Here is the story as Harry Shoup told it, many years later....")
+A quiet living room in the late 1990s, an old man in a cardigan seen from behind in an armchair, a reporter's tape recorder on the coffee table, framed old photographs on the wall, no faces visible. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_002   (line: "Shoup grabbed it, expecting the worst....")
+A man's hand in a 1950s uniform sleeve grabbing a red telephone receiver, tense, the operations room blurred behind. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_003   (line: "The caller was a child, asking for Santa Claus....")
+A 1950s family kitchen in winter, a small child standing on tiptoe at a wall-mounted telephone, seen from behind, snow outside the window, warm light. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_004   (line: "started reading out a Christmas wish list...")
+A child's handwritten Christmas list in pencil on a kitchen table next to a telephone, the writing blurred and unreadable, a cookie on a plate, 1950s kitchen. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_005   (line: "Ho, ho, ho! Yes, I am Santa Claus....")
+A 1950s US Air Force officer in an operations room laughing into a red telephone, shoulders shaking, seen from behind and in shadow, radar screens glowing. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_006   (line: "She explained where the number had come from...")
+A young 1950s mother in an apron seen from behind, holding a folded local newspaper and the telephone receiver in a kitchen, a child holding her skirt. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.
+
+03_007   (line: "More children rang the same number....")
+Several 1950s telephones ringing at once on a long operations desk, two airmen reaching for them, half amused, half puzzled, seen from behind. Faces in shadow, hidden or turned away, no recognisable real person. Painted documentary illustration in a mid-century gouache style, muted Cold War palette of steel blue, slate grey, faded red and warm sepia, visible brushstrokes, soft cinematic light, wide 16:9 composition, no text, no letters, no numbers, no logos.

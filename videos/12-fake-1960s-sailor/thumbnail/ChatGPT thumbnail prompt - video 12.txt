@@ -1,0 +1,29 @@
+VIDEO 12 THUMBNAIL: PROMPT FOR CHATGPT
+Video: "9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)"
+
+ChatGPT makes the PICTURE only. Claude adds the words. No upload needed.
+The two men must be invented people. No real person, no famous face.
+
+======================================================================
+PROMPT (copy everything between the lines)
+======================================================================
+Photorealistic 16:9 landscape photo, like a frame from an expensive movie. Night in an old American diner. Two invented
+men in their late seventies sit side by side at the counter, seen from the front, from behind the counter, chest up.
+Their faces are big, close to the camera, sharp and brightly lit by a warm lamp over each man.
+Both men look equally honest. Both wear exactly the same plain dark navy blue baseball cap with "U.S. NAVY" in simple
+gold letters, straight and easy to read, and nothing else on the cap. Both wear a plain dark jacket.
+LEFT man: clean shaven, looks straight into the camera, calm, with a very small smile.
+RIGHT man: short gray beard, looks at the left man out of the corner of his eye, one eyebrow slightly raised.
+In front of each man stands the same white diner mug with black coffee, close to the bottom edge of the picture.
+There is a clear gap between the two men. Behind them, dark and out of focus: a diner window at night with small lights.
+Leave the top 25% of the picture dark and empty, with no cap and no lamp in it.
+Realistic old skin, wrinkles, real eyes, natural hands or no hands. No medals, no pins, no badges, no flags, no uniforms.
+No other text, no numbers, no logos, no watermark, no border.
+
+======================================================================
+WORDS CLAUDE WILL PUT ON (don't put them in ChatGPT)
+======================================================================
+"ONE IS A FAKE" (FAKE in yellow)
+
+CHECK BEFORE WE USE IT: the caps say U.S. NAVY without a spelling mistake, both caps are the same, five fingers on every
+hand, both faces are sharp. No "REAL FOOTAGE" on this picture, because it is not footage.

@@ -1,0 +1,30 @@
+VIDEO 14 THUMBNAIL: PROMPT FOR CHATGPT
+Video: "10 Navy Bases That Kept You Out of Vietnam, Ranked Best to Worst (Real Footage)"
+
+ChatGPT makes the PICTURE only. Claude adds the words. No upload needed.
+The sailor must be an invented man. No real person, no famous face.
+
+======================================================================
+PROMPT (copy everything between the lines)
+======================================================================
+Photorealistic 16:9 landscape photo, like a color slide from 1966. Bright daylight, strong natural colors, very sharp.
+
+A young American Navy sailor, an invented man about 20 years old, stands in a snowstorm on a bare, frozen island, dressed for Hawaii. He is on the LEFT side of the picture, seen from the waist up, close to the camera. His face is big, about one third of the height of the picture, and brightly lit. He wears a white round "Dixie cup" sailor hat, low and level, two fingers above the eyebrows. He has a very short 1960s military haircut and is clean shaven. He wears a bright red short-sleeved Hawaiian shirt with big white flowers, and a white T-shirt shows at the neck. His bare arms are wrapped tightly around his body because he is freezing, and his hands are hidden under his arms. Snow lies on his hat and on his shoulders. His nose and cheeks are red from the cold. He looks straight into the camera with a serious, stunned face, like a man who asked for Hawaii and has just understood where the Navy sent him.
+
+Behind him, on the RIGHT side and a little out of focus: two or three rounded steel military huts from the Second World War (Quonset huts), half buried in deep snow, and low white hills. There is not one tree anywhere. Snow blows sideways through the picture.
+
+The red shirt is the only warm color. Everything else is white, gray and cold blue.
+
+Leave the top 25% of the picture empty: only pale gray-blue sky and snow, with no hat, no roof and no pole in it. Keep the bottom right corner free of anything important.
+
+Real skin, real eyes. Nobody else in the picture. No trees, no palm trees, no guns, no flag, no tattoos, no beard, no sunglasses.
+No text, no letters and no numbers anywhere, also not on the hat, the shirt or the huts. No logos, no watermark, no border.
+
+======================================================================
+WORDS CLAUDE WILL PUT ON (don't put them in ChatGPT)
+======================================================================
+"HE ASKED FOR HAWAII" or "NOT HAWAII" on a bar at the top. Decide at phone size when the picture is here.
+
+CHECK BEFORE WE USE IT: hat low and level, very short hair, white T-shirt at the neck, no tree in the picture (Adak has none), no strange
+letters, the face is sharp. No "REAL FOOTAGE" on this picture, because it is not footage.
+If we use it: change the sentence in the description that says the thumbnail is real film ("also on the thumbnail (Waikiki 1966, Adak 1943)").
