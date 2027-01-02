@@ -4,7 +4,7 @@
 
 ## In short
 
-[Steel and Strategy](https://www.youtube.com/@TheSteelAndStrategy) shows how men lived and served in the 1960s Navy and Marine Corps, with real film from the U.S. National Archives. Thirteen videos are out. Two videos carry the channel: Video 10 and Video 11. The memory book "My Navy Years" is on sale since 1 January 2027.
+[Steel and Strategy](https://www.youtube.com/@TheSteelAndStrategy) shows how men lived and served in the 1960s Navy and Marine Corps, with real film from the U.S. National Archives. Fourteen videos are out. Two videos carry the channel: Video 10 and Video 11. The memory book "My Navy Years" is on sale since 1 January 2027.
 
 ## The numbers
 
@@ -25,6 +25,7 @@
 | 11 | [Why Sailors Feared the Chief on a 1960s Navy Ship (Real Footage)](https://youtu.be/ORODUVaWhAM) | 27 Dec, 23:00 | 10:48 | **22,000** |
 | 12 | [9 Questions That Give Away a Fake 1960s Navy Sailor (Real Footage)](https://youtu.be/L2xvTTkaGoc) | 31 Dec, 00:03 | 11:29 | 719 |
 | 13 | [7 Worst Navy Ships You Could Get If You Joined to Beat the Vietnam Draft (Real Footage)](https://youtu.be/4t8BHAVz9qs) | 31 Dec, 23:00 | 11:52 | 869 after 24 hours |
+| 14 | [10 Navy Bases That Kept You Out of Vietnam, Ranked Best to Worst (Real Footage)](https://youtu.be/lslaWWshUJ4) | 1 Jan, 23:00 | 11:55 | 88 after 5 hours |
 
 - Every reading is in `channel/views_log.csv`.
 - **Money from YouTube** needs 1,000 subscribers and 4,000 public watch hours in 12 months. For channels that apply from 1 February 2027 on it is 8,000 hours. The first level (no ad money yet) needs 500 subscribers, 3 uploads in 90 days and 3,000 hours. On 1 January, 22:52 UTC, Studio showed 5.0K watch hours for the last 28 days. That number includes the second person on the sofa; without them it is about 4,100 (our estimate). Only the Earn page in Studio shows the hours that count, and we have not seen it yet, so the 4,000 are **not** sure. What we need most is subscribers: we get 1.6 for every 1,000 views, the middle of 20 small military channels gets 2.5.
@@ -69,7 +70,7 @@ The rules with their numbers are in `channel/VIDEO_FORMULA.md`. The most importa
 2. **Bring its viewers:** a new pinned comment with its link under Video 10 (text in `videos/13-navy-7-worst-ships/comment_replies.md`), then the short replies in `ship_replies.md` in the same folder. The end screens of older videos stay as they are.
 3. **The store is open** since 1 January 2027: "My Navy Years", $12, https://whop.com/steel-and-strategy/my-navy-years-pdf. The texts for the descriptions of Videos 10 to 13 and for the pinned comment of Video 13 are in `store/Line for the video descriptions.txt`. In Video 14 the book gets a short animation. See `store/README.md`.
 4. **The channel page:** on 1 January, 02:46 UTC, the description on YouTube still said that our pictures are AI paintings. The owner has the new text with the line for the book (`channel/CHANNEL_INFO.md`).
-5. **Video 14 is finished** (1 January 2027): "10 Navy Bases That Kept You Out of Vietnam, Ranked Best to Worst (Real Footage)", 11:55. It goes online in the night from 2 to 3 January (23:00 UTC). Folder `videos/14-navy-bases-best-to-worst/`: script, the six recordings, `plan.md` (film with seconds, all sources, rules, new tricks), `edit/`, `subtitles.en.srt`, `thumbnail/`, `upload.md` (title, description, tags, pinned comment, end screen). Why this topic: `research/REPORT_2027-01-01_video14_topic.md`. After it is live: answer every comment, write down the bases and years (no names of viewers), look at the numbers after a day.
+5. **Video 14 is live** since 1 January 2027, 23:00 UTC, one day earlier than planned: "10 Navy Bases That Kept You Out of Vietnam, Ranked Best to Worst (Real Footage)", 11:55. Video 15 is due in the night from 3 to 4 January (23:00 UTC); it is the first one with the TV help at the subscribe ask. Folder `videos/14-navy-bases-best-to-worst/`: script, the six recordings, `plan.md` (film with seconds, all sources, rules, new tricks), `edit/`, `subtitles.en.srt`, `thumbnail/`, `upload.md` (title, description, tags, pinned comment, end screen). Why this topic: `research/REPORT_2027-01-01_video14_topic.md`. Now: answer every comment, write down the bases and years (no names of viewers), look at the numbers after a day.
 6. **At 1,000 subscribers:** we read out the ships of our viewers. Video 13 promises it ("If we reach a thousand subscribers this January, we read them out loud"). The list so far: `channel/ROLL_CALL_SHIPS.md`.
 
 ## Where everything is

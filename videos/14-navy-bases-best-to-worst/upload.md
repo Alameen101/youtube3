@@ -1,8 +1,16 @@
 # Video 14: title, thumbnail, description and upload settings
 
+**Live since 1 January 2027, 23:00 UTC** (2 January, 12:00 AM for the owner, one day earlier than planned): https://youtu.be/lslaWWshUJ4. It is the first file, without the TV help.
+
+| Age | Views | Shown | Clicks | Watched | New subscribers |
+|---|---|---|---|---|---|
+| 4 h 46 min (Studio) | 88 | 391 times | 6.1% | 3.9 hours | 0 |
+
+391 showings at 6.1% are only about 24 clicks; most of the other views started in another way. YouTube says itself that the click rate of the first hours is often too high ([YouTube Help](https://support.google.com/youtube/answer/16767369?hl=en)). Same age, earlier videos: Video 10 10 views after 7 hours, Video 11 732 after 6½, Video 12 71 after 5½, Video 13 338 after 7½. That it came one day after Video 13 is not the reason: on 133 small channels, videos one day and two days after the last one did the same (0.92 and 0.88 times the channel's middle), and YouTube finds no link either ([YouTube Help](https://support.google.com/youtube/answer/141805?hl=en)).
+
 ## File
 - `Video14_10_Navy_Bases_final.mp4`: 11:55, 1920×1080, 24 fps.
-- **Second file, 2 January 2027: `Video14_with_TV_help.mp4`.** The same video with one thing more: at the subscribe ask (0:58 to 1:06) and on the end card (from 11:36) a small stamp with a TV remote says "On a TV? Press ▲ then Subscribe". 73% of our hours are watched on a TV, where the Subscribe button is hidden. Voice, sound, length, subtitles and chapters are the same. Code: `edit/tv14.py`. The first file was already uploaded and scheduled by then.
+- **Second file, 2 January 2027: `Video14_with_TV_help.mp4`.** The same video with one thing more: at the subscribe ask (0:58 to 1:06) and on the end card (from 11:36) a small stamp with a TV remote says "On a TV? Press ▲ then Subscribe". 73% of our hours are watched on a TV, where the Subscribe button is hidden. Voice, sound, length, subtitles and chapters are the same. Code: `edit/tv14.py`. It came too late: the first file was already online. So the TV help starts with Video 15, and this file must not go online as a second copy.
 - Subtitles: `subtitles.en.srt`. Chapters: `chapters.txt`.
 - Every moving picture of bases, ships, planes and people is real film from the U.S. National Archives. No AI images. No scene from Videos 1 to 13 was used again.
 - New in this video: ten big-letter postcards on a table, made by us. The film plays inside the letters and opens to the full picture. A barometer falls with every base. On the back of every card stands a short joke for Mom.
