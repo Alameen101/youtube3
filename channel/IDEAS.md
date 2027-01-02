@@ -11,6 +11,16 @@ Nothing here is planned. The owner says when.
 - **What it needs first:** a yes in writing from each person for the story and the photo, because a comment belongs to the person who wrote it. A place to send stories and photos to (a form or an e-mail address for the channel). Many more viewers.
 - **Careful:** the Navy's old cruise books are often copyrighted, so nothing is copied from them. National Archives film and photos are fine.
 
+## Topics that lost against Video 15, kept for later (2 January 2027)
+Numbers and reasons are in `research/REPORT_2027-01-02_video15_topic.md`.
+
+- **9 things Navy veterans still do (and their families never knew why).** The best title of all in the first test (97%). A channel made it for Vietnam veterans: 157,000 views in 11 days, and a copy of it 115,291 in 23 days. But the results of the whole group are very uneven, and we need film of life at home (a kitchen, a bed made tight, a man who sits with his back to the wall). Look for that film first.
+- **7 lies the Navy recruiter told you in the 1960s.** Three times the normal of the channel, 3 of 6 over 10,000, but only 6 examples. Film of recruiters is thin.
+- **How to read a sailor's sleeve.** Views yes, few subscribers. Parts of it are in Video 15 (the badges).
+- **Real voices of veterans:** still the strongest signal (4.5 times the normal). The National Archives catalog has no sound recordings of sailors of those years that we can use (13 searches on 2 January). The other places in the list below are still open.
+- **One job alone** (only the signalman, only the boilerman): 48 views in 21 days where it was tried. Only as part of a list.
+- **Coast Guard:** 0 of 13 videos over 10,000. Not now.
+
 ## Topics that lost against Video 14, kept for later (1 January 2027)
 Numbers and reasons are in `research/REPORT_2027-01-01_video14_topic.md`.
 
