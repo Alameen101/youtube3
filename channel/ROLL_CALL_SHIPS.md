@@ -30,7 +30,7 @@ Made again on 1 January 2027 from all comment screenshots since 24 December: 46 
 | USS Hancock | not said, joined in January 1962 | plane captain on the flight deck, VF-213 | 10 | yes |
 | USS Hayler (DD-997) | 1989 to 1992 | | 11 | **no** |
 | USS Holland (AS-32) | not said | came aboard during general quarters; also two submarines, names not said yet | 12 | yes |
-| USS Howard W. Gilmore (AS-16) | not said, in the years of Admiral Zumwalt | Key West | 11, 13 | yes |
+| USS Howard W. Gilmore (AS-16) | 1971 to 1972 | Key West, 17 and 18 years old | 11, 13, 14 | yes |
 | USS Hunley | not said | senior chief with nine ships | 11 | yes |
 | USS Independence | World War II | the viewer's father, boilers | 10 | yes |
 | USS John F. Kennedy (CV-67) | 1976 | a second viewer was there with VF-32 | 11, 10 | yes |
